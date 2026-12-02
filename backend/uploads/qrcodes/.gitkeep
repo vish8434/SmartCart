@@ -1,0 +1,4 @@
+## QR Codes Directory
+
+Generated product QR code images are stored under `uploads/qrcodes/`.
+This file exists to keep the empty folder tracked in version control.

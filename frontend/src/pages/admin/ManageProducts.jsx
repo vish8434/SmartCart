@@ -1,0 +1,256 @@
+import React, { useEffect, useState } from 'react';
+import {
+  Box,
+  Typography,
+  Button,
+  Dialog,
+  DialogTitle,
+  DialogContent,
+  DialogActions,
+  TextField,
+  MenuItem,
+  IconButton,
+  Avatar,
+  Tooltip,
+} from '@mui/material';
+import { DataGrid } from '@mui/x-data-grid';
+import AddIcon from '@mui/icons-material/Add';
+import EditIcon from '@mui/icons-material/Edit';
+import DeleteIcon from '@mui/icons-material/Delete';
+import QrCode2Icon from '@mui/icons-material/QrCode2';
+import { toast } from 'react-toastify';
+import Loader from '../../components/Loader';
+import { productService } from '../../services/productService';
+import { categoryService } from '../../services/categoryService';
+import { getDiscount } from '../../utils/pricing';
+
+const emptyForm = {
+  name: '',
+  description: '',
+  price: '',
+  mrp: '',
+  gst_percent: 5,
+  stock: '',
+  category_id: '',
+  sku: '',
+  image: null,
+};
+
+export default function ManageProducts() {
+  const [products, setProducts] = useState([]);
+  const [categories, setCategories] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [dialogOpen, setDialogOpen] = useState(false);
+  const [editingId, setEditingId] = useState(null);
+  const [form, setForm] = useState(emptyForm);
+  const [qrDialog, setQrDialog] = useState(null);
+
+  const loadProducts = () => {
+    setLoading(true);
+    productService
+      .getProducts({ limit: 100 })
+      .then((res) => setProducts(res.products))
+      .finally(() => setLoading(false));
+  };
+
+  useEffect(() => {
+    loadProducts();
+    categoryService.getCategories().then((res) => setCategories(res.categories));
+  }, []);
+
+  const openCreateDialog = () => {
+    setForm(emptyForm);
+    setEditingId(null);
+    setDialogOpen(true);
+  };
+
+  const openEditDialog = (product) => {
+    setForm({
+      name: product.name,
+      description: product.description || '',
+      price: product.price,
+      mrp: product.mrp || '',
+      gst_percent: product.gst_percent,
+      stock: product.stock,
+      category_id: product.category_id || '',
+      sku: product.sku,
+      image: null,
+    });
+    setEditingId(product.id);
+    setDialogOpen(true);
+  };
+
+  const handleChange = (e) => setForm({ ...form, [e.target.name]: e.target.value });
+  const handleFileChange = (e) => setForm({ ...form, image: e.target.files[0] });
+
+  const handleSubmit = async () => {
+    const formData = new FormData();
+    Object.entries(form).forEach(([key, value]) => {
+      if (value !== null && value !== '') formData.append(key, value);
+    });
+
+    try {
+      if (editingId) {
+        await productService.updateProduct(editingId, formData);
+        toast.success('Product updated');
+      } else {
+        await productService.createProduct(formData);
+        toast.success('Product created with QR code');
+      }
+      setDialogOpen(false);
+      loadProducts();
+    } catch (err) {
+      toast.error(err.response?.data?.message || 'Failed to save product');
+    }
+  };
+
+  const handleDelete = async (id) => {
+    if (!window.confirm('Delete this product?')) return;
+    try {
+      await productService.deleteProduct(id);
+      toast.success('Product deleted');
+      loadProducts();
+    } catch (err) {
+      toast.error(err.response?.data?.message || 'Failed to delete product');
+    }
+  };
+
+  const columns = [
+    {
+      field: 'image',
+      headerName: '',
+      width: 60,
+      sortable: false,
+      renderCell: (params) => <Avatar variant="rounded" src={params.value} />,
+    },
+    { field: 'name', headerName: 'Name', flex: 1 },
+    { field: 'sku', headerName: 'SKU', width: 130 },
+    { field: 'category_name', headerName: 'Category', width: 130 },
+    { field: 'price', headerName: 'Price (₹)', width: 100, type: 'number' },
+    { field: 'stock', headerName: 'Stock', width: 90, type: 'number' },
+    {
+      field: 'mrp',
+      headerName: 'MRP',
+      width: 90,
+      type: 'number',
+      valueFormatter: (value) => value ?? '—',
+    },
+    {
+      field: 'discount',
+      headerName: 'Discount',
+      width: 100,
+      sortable: false,
+      valueGetter: (value, row) => (getDiscount(row) ? `${getDiscount(row)}% off` : '—'),
+    },
+    {
+      field: 'rating',
+      headerName: 'Rating',
+      width: 130,
+      type: 'number',
+      valueGetter: (value, row) => row.rating || 0,
+      renderCell: (params) =>
+        params.row.rating_count ? `${params.row.rating.toFixed(1)} ★ (${params.row.rating_count})` : 'No reviews',
+    },
+    {
+      field: 'actions',
+      headerName: 'Actions',
+      width: 160,
+      sortable: false,
+      renderCell: (params) => (
+        <Box>
+          <Tooltip title="View QR Code">
+            <IconButton size="small" onClick={() => setQrDialog(params.row.qr_code)}>
+              <QrCode2Icon fontSize="small" />
+            </IconButton>
+          </Tooltip>
+          <Tooltip title="Edit">
+            <IconButton size="small" onClick={() => openEditDialog(params.row)}>
+              <EditIcon fontSize="small" />
+            </IconButton>
+          </Tooltip>
+          <Tooltip title="Delete">
+            <IconButton size="small" color="error" onClick={() => handleDelete(params.row.id)}>
+              <DeleteIcon fontSize="small" />
+            </IconButton>
+          </Tooltip>
+        </Box>
+      ),
+    },
+  ];
+
+  if (loading) return <Loader />;
+
+  return (
+    <Box>
+      <Box display="flex" justifyContent="space-between" alignItems="center" mb={3}>
+        <Typography variant="h5" fontWeight={700}>
+          Manage Products
+        </Typography>
+        <Button variant="contained" startIcon={<AddIcon />} onClick={openCreateDialog}>
+          Add Product
+        </Button>
+      </Box>
+
+      <Box sx={{ height: 560, bgcolor: 'background.paper' }}>
+        <DataGrid
+          rows={products}
+          columns={columns}
+          pageSizeOptions={[10, 25, 50]}
+          initialState={{ pagination: { paginationModel: { pageSize: 10 } } }}
+        />
+      </Box>
+
+      <Dialog open={dialogOpen} onClose={() => setDialogOpen(false)} fullWidth maxWidth="sm">
+        <DialogTitle>{editingId ? 'Edit Product' : 'Add Product'}</DialogTitle>
+        <DialogContent sx={{ display: 'flex', flexDirection: 'column', gap: 2, mt: 1 }}>
+          <TextField label="Name" name="name" value={form.name} onChange={handleChange} required />
+          <TextField label="Description" name="description" value={form.description} onChange={handleChange} multiline rows={2} />
+          <Box display="flex" gap={2}>
+            <TextField label="Price (₹)" name="price" type="number" value={form.price} onChange={handleChange} required fullWidth />
+            <TextField label="GST %" name="gst_percent" type="number" value={form.gst_percent} onChange={handleChange} fullWidth />
+          </Box>
+          <Box display="flex" gap={2}>
+            <TextField label="MRP (original price, optional)" name="mrp" type="number" value={form.mrp} onChange={handleChange} fullWidth helperText="Set above the price to show a discount" />
+          </Box>
+          <Box display="flex" gap={2}>
+            <TextField label="Stock" name="stock" type="number" value={form.stock} onChange={handleChange} required fullWidth />
+            <TextField select label="Category" name="category_id" value={form.category_id} onChange={handleChange} fullWidth>
+              <MenuItem value="">None</MenuItem>
+              {categories.map((c) => (
+                <MenuItem key={c.id} value={c.id}>
+                  {c.name}
+                </MenuItem>
+              ))}
+            </TextField>
+          </Box>
+          <TextField
+            label="SKU"
+            name="sku"
+            value={form.sku}
+            onChange={handleChange}
+            required
+            disabled={Boolean(editingId)}
+          />
+          <Button variant="outlined" component="label">
+            Upload Image
+            <input type="file" hidden accept="image/*" onChange={handleFileChange} />
+          </Button>
+          {form.image && <Typography variant="caption">{form.image.name}</Typography>}
+        </DialogContent>
+        <DialogActions>
+          <Button onClick={() => setDialogOpen(false)}>Cancel</Button>
+          <Button variant="contained" onClick={handleSubmit}>
+            {editingId ? 'Update' : 'Create'}
+          </Button>
+        </DialogActions>
+      </Dialog>
+
+      <Dialog open={Boolean(qrDialog)} onClose={() => setQrDialog(null)}>
+        <DialogTitle>Product QR Code</DialogTitle>
+        <DialogContent sx={{ textAlign: 'center', pb: 3 }}>
+          {qrDialog && <img src={qrDialog} alt="Product QR" style={{ width: 250, height: 250 }} />}
+        </DialogContent>
+      </Dialog>
+    </Box>
+  );
+}

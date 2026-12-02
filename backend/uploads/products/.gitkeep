@@ -1,0 +1,4 @@
+## Uploads Directory
+
+Uploaded product images are stored under `uploads/products/`.
+This file exists to keep the empty folder tracked in version control.

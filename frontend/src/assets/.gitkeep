@@ -1,0 +1,2 @@
+Place static frontend assets (logo, icons, images) in this folder.
+Import them in components as: import logo from '../assets/logo.png';

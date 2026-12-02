@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "order_id": 1,
+    "payment_method": "upi",
+    "payment_status": "success",
+    "transaction_id": "TXN-DUMMY-1001",
+    "amount": 960.75,
+    "created_at": "2026-11-26T08:58:30.304Z"
+  },
+  {
+    "id": 2,
+    "order_id": 2,
+    "payment_method": "card",
+    "payment_status": "success",
+    "transaction_id": "TXN-DUMMY-1002",
+    "amount": 306.8,
+    "created_at": "2026-11-28T08:58:30.306Z"
+  },
+  {
+    "id": 3,
+    "order_id": 3,
+    "payment_method": "cash",
+    "payment_status": "pending",
+    "transaction_id": null,
+    "amount": 284.2,
+    "created_at": "2026-11-30T08:58:30.306Z"
+  },
+  {
+    "id": 4,
+    "order_id": 4,
+    "payment_method": "wallet",
+    "payment_status": "success",
+    "transaction_id": "TXN-DUMMY-2001",
+    "amount": 730.8,
+    "created_at": "2026-11-24T08:58:30.306Z"
+  },
+  {
+    "id": 5,
+    "order_id": 5,
+    "payment_method": "upi",
+    "payment_status": "success",
+    "transaction_id": "TXN-DUMMY-2002",
+    "amount": 346.8,
+    "created_at": "2026-11-29T08:58:30.306Z"
+  },
+  {
+    "id": 6,
+    "order_id": 6,
+    "payment_method": "upi",
+    "payment_status": "refunded",
+    "transaction_id": "TXN-1796117801912",
+    "amount": 10769.5,
+    "created_at": "2026-12-01T09:36:41.914Z"
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "name": "Admin User",
+    "email": "admin@smartcart.com",
+    "password": "$2b$10$RVfNNl8Y27tJRYRiWebohe4ZNCNCRkUZNRlXSKLzX5ZBTTtOj41WG",
+    "phone": "9999999999",
+    "address": "Head Office, Pune",
+    "role": "admin",
+    "is_active": 1,
+    "created_at": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "name": "Vishal Jadhav",
+    "email": "vishal@example.com",
+    "password": "$2b$10$RVfNNl8Y27tJRYRiWebohe4ZNCNCRkUZNRlXSKLzX5ZBTTtOj41WG",
+    "phone": "9724552526",
+    "address": "Vadodara, Gujarat, India",
+    "role": "admin",
+    "is_active": 1,
+    "created_at": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "name": "Test User",
+    "email": "testuser@example.com",
+    "password": "$2b$10$na0gDYjVWIbUpW24Ajby7OjmNeWyVHxhkatN7KqqiX.KjDJh8KJ0G",
+    "phone": null,
+    "address": null,
+    "role": "customer",
+    "is_active": 1,
+    "created_at": "2026-11-15T07:59:45.467Z"
+  },
+  {
+    "id": 4,
+    "name": "Swati More",
+    "email": "swati@example.com",
+    "password": "$2b$10$QIkEl40pgl33u5T1dvwxQ.Pbnt4wTjA46l.aJ.Up.5qBABiPPDMDm",
+    "phone": null,
+    "address": "Vadodara, Gujarat, India",
+    "role": "customer",
+    "is_active": 1,
+    "created_at": "2026-11-18T06:59:22.851Z"
+  }
+]

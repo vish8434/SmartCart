@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "name": "Groceries",
+    "description": "Daily essential grocery items"
+  },
+  {
+    "id": 2,
+    "name": "Beverages",
+    "description": "Soft drinks, juices and water"
+  },
+  {
+    "id": 3,
+    "name": "Snacks",
+    "description": "Packaged snacks and namkeen"
+  },
+  {
+    "id": 4,
+    "name": "Dairy",
+    "description": "Milk, cheese and dairy products"
+  },
+  {
+    "id": 5,
+    "name": "Personal Care",
+    "description": "Soaps, shampoos and hygiene products"
+  },
+  {
+    "id": 7,
+    "name": "Electronic",
+    "description": "Ele Items"
+  },
+  {
+    "id": 8,
+    "name": "Fashion",
+    "description": "Clothing, footwear and accessories"
+  },
+  {
+    "id": 9,
+    "name": "Home & Kitchen",
+    "description": "Kitchenware and home essentials"
+  },
+  {
+    "id": 10,
+    "name": "Books & Stationery",
+    "description": "Books, notebooks and stationery"
+  },
+  {
+    "id": 11,
+    "name": "Toys & Games",
+    "description": "Toys, games and kids items"
+  },
+  {
+    "id": 12,
+    "name": "Sports & Fitness",
+    "description": "Sports gear and fitness accessories"
+  }
+]

@@ -1,0 +1,120 @@
+import React, { useEffect, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
+import {
+  Box,
+  Typography,
+  Paper,
+  Button,
+  Divider,
+  RadioGroup,
+  FormControlLabel,
+  Radio,
+  List,
+  ListItem,
+  ListItemText,
+} from '@mui/material';
+import { toast } from 'react-toastify';
+import Loader from '../../components/Loader';
+import { useCart } from '../../hooks/useCart';
+import { orderService } from '../../services/orderService';
+
+export default function Checkout() {
+  const { cart, summary, loading, refreshCart, clearLocalCart } = useCart();
+  const [paymentMethod, setPaymentMethod] = useState('card');
+  const [placing, setPlacing] = useState(false);
+  const navigate = useNavigate();
+
+  useEffect(() => {
+    refreshCart();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const handlePlaceOrder = async () => {
+    setPlacing(true);
+    try {
+      const res = await orderService.createOrder(paymentMethod);
+      clearLocalCart();
+      toast.success('Order placed successfully!');
+      navigate(`/orders/${res.order.id}/invoice`);
+    } catch (err) {
+      toast.error(err.response?.data?.message || 'Failed to place order');
+    } finally {
+      setPlacing(false);
+    }
+  };
+
+  if (loading) return <Loader />;
+
+  if (cart.length === 0) {
+    return (
+      <Paper sx={{ p: 4, textAlign: 'center' }}>
+        <Typography color="text.secondary" mb={2}>
+          Your cart is empty. Add products before checking out.
+        </Typography>
+        <Button variant="contained" onClick={() => navigate('/products')}>
+          Browse Products
+        </Button>
+      </Paper>
+    );
+  }
+
+  return (
+    <Box display="flex" flexDirection={{ xs: 'column', md: 'row' }} gap={3}>
+      <Box flex={2}>
+        <Paper sx={{ p: 3, mb: 3 }}>
+          <Typography variant="h6" fontWeight={700} mb={2}>
+            Order Items
+          </Typography>
+          <List disablePadding>
+            {cart.map((item) => (
+              <ListItem key={item.cart_id} disableGutters>
+                <ListItemText
+                  primary={`${item.name} x ${item.quantity}`}
+                  secondary={`₹${Number(item.subtotal).toFixed(2)}`}
+                />
+              </ListItem>
+            ))}
+          </List>
+        </Paper>
+
+        <Paper sx={{ p: 3 }}>
+          <Typography variant="h6" fontWeight={700} mb={2}>
+            Payment Method
+          </Typography>
+          <RadioGroup value={paymentMethod} onChange={(e) => setPaymentMethod(e.target.value)}>
+            <FormControlLabel value="card" control={<Radio />} label="Credit / Debit Card" />
+            <FormControlLabel value="upi" control={<Radio />} label="UPI" />
+            <FormControlLabel value="wallet" control={<Radio />} label="Wallet" />
+            <FormControlLabel value="cash" control={<Radio />} label="Cash on Pickup" />
+          </RadioGroup>
+        </Paper>
+      </Box>
+
+      <Box flex={1}>
+        <Paper sx={{ p: 3 }}>
+          <Typography variant="h6" fontWeight={700} mb={2}>
+            Bill Summary
+          </Typography>
+          <Box display="flex" justifyContent="space-between" mb={1}>
+            <Typography>Subtotal</Typography>
+            <Typography>₹{summary.totalAmount.toFixed(2)}</Typography>
+          </Box>
+          <Box display="flex" justifyContent="space-between" mb={1}>
+            <Typography>GST</Typography>
+            <Typography>₹{summary.gstAmount.toFixed(2)}</Typography>
+          </Box>
+          <Divider sx={{ my: 1 }} />
+          <Box display="flex" justifyContent="space-between" mb={2}>
+            <Typography variant="h6">Grand Total</Typography>
+            <Typography variant="h6" color="primary.main">
+              ₹{summary.grandTotal.toFixed(2)}
+            </Typography>
+          </Box>
+          <Button fullWidth variant="contained" size="large" disabled={placing} onClick={handlePlaceOrder}>
+            {placing ? 'Placing Order...' : 'Place Order'}
+          </Button>
+        </Paper>
+      </Box>
+    </Box>
+  );
+}

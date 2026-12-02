@@ -1,0 +1,9 @@
+[
+  { "product_id": 1, "recommended_product_id": 2, "score": 8.5 },
+  { "product_id": 1, "recommended_product_id": 3, "score": 7.2 },
+  { "product_id": 4, "recommended_product_id": 5, "score": 9.0 },
+  { "product_id": 4, "recommended_product_id": 6, "score": 6.8 },
+  { "product_id": 7, "recommended_product_id": 8, "score": 7.5 },
+  { "product_id": 9, "recommended_product_id": 10, "score": 8.0 },
+  { "product_id": 11, "recommended_product_id": 12, "score": 7.8 }
+]

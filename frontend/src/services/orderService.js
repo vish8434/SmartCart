@@ -1,0 +1,11 @@
+import api from './api';
+
+export const orderService = {
+  createOrder: (payment_method) => api.post('/orders/create', { payment_method }).then((res) => res.data),
+  getHistory: () => api.get('/orders/history').then((res) => res.data),
+  getOrderById: (id) => api.get(`/orders/${id}`).then((res) => res.data),
+  getAllOrders: (params) => api.get('/orders', { params }).then((res) => res.data),
+  updateOrderStatus: (id, status) => api.put(`/orders/${id}/status`, { status }).then((res) => res.data),
+  cancelOrder: (id, reason) => api.put(`/orders/${id}/cancel`, { reason }).then((res) => res.data),
+  downloadInvoiceUrl: (id) => `${api.defaults.baseURL}/orders/${id}/invoice`,
+};
