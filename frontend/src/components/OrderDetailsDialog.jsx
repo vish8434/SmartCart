@@ -18,6 +18,7 @@ import {
 } from '@mui/material';
 import Loader from './Loader';
 import { orderService } from '../services/orderService';
+import { formatAddress } from '../utils/address';
 
 const statusColors = {
   pending: 'warning',
@@ -74,8 +75,27 @@ export default function OrderDetailsDialog({ orderId, onClose }) {
             </Typography>
             <Typography variant="body2" color="text.secondary" mb={1}>
               {order.customer_name} ({order.customer_email})
-              {order.customer_address ? ` · ${order.customer_address}` : ''}
             </Typography>
+
+            <Box my={1.5} p={1.5} borderRadius={2} bgcolor="action.hover">
+              <Typography variant="subtitle2" fontWeight={700}>
+                Shipping Address{order.shipping_address ? ` (${order.shipping_address.type})` : ''}
+              </Typography>
+              {order.shipping_address ? (
+                <>
+                  <Typography variant="body2" fontWeight={600}>
+                    {order.shipping_address.full_name} · {order.shipping_address.phone}
+                  </Typography>
+                  <Typography variant="body2" color="text.secondary">
+                    {formatAddress(order.shipping_address)}
+                  </Typography>
+                </>
+              ) : (
+                <Typography variant="body2" color="text.secondary">
+                  {order.customer_address || 'No address recorded'}
+                </Typography>
+              )}
+            </Box>
 
             {order.status === 'cancelled' && (
               <Alert severity="error" sx={{ my: 1 }}>

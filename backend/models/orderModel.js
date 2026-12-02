@@ -18,7 +18,7 @@ async function withCustomer(order) {
   };
 }
 
-async function createOrder({ orderNumber, userId, totalAmount, gstAmount, grandTotal }) {
+async function createOrder({ orderNumber, userId, totalAmount, gstAmount, grandTotal, shippingAddress = null }) {
   const orders = readJSON(DATA_FILE);
   const id = nextId(orders);
   const now = new Date().toISOString();
@@ -26,6 +26,7 @@ async function createOrder({ orderNumber, userId, totalAmount, gstAmount, grandT
     id,
     order_number: orderNumber,
     user_id: Number(userId),
+    shipping_address: shippingAddress,
     total_amount: Number(totalAmount.toFixed(2)),
     gst_amount: Number(gstAmount.toFixed(2)),
     grand_total: Number(grandTotal.toFixed(2)),

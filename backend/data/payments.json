@@ -52,5 +52,23 @@
     "transaction_id": "TXN-1796117801912",
     "amount": 10769.5,
     "created_at": "2026-12-01T09:36:41.914Z"
+  },
+  {
+    "id": 7,
+    "order_id": 7,
+    "payment_method": "cash",
+    "payment_status": "success",
+    "transaction_id": "TXN-1796215231812",
+    "amount": 28796.22,
+    "created_at": "2026-12-02T12:40:31.813Z"
+  },
+  {
+    "id": 8,
+    "order_id": 8,
+    "payment_method": "card",
+    "payment_status": "success",
+    "transaction_id": "TXN-1796215824466",
+    "amount": 387.8,
+    "created_at": "2026-12-02T12:50:24.466Z"
   }
 ]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "user_id": 3,
+    "full_name": "Vishal Jadhav",
+    "phone": "9876789876",
+    "pincode": "123356",
+    "line1": "New Raod",
+    "line2": "Near TownHall",
+    "landmark": "",
+    "city": "Vadodara",
+    "state": "Gujarat",
+    "type": "Home",
+    "is_default": true
+  },
+  {
+    "id": 2,
+    "user_id": 4,
+    "full_name": "Swati More",
+    "phone": "9876789764",
+    "pincode": "345678",
+    "line1": "Old Road",
+    "line2": "Near Ship Road",
+    "landmark": "",
+    "city": "Vadodara",
+    "state": "Gujarat",
+    "type": "Home",
+    "is_default": true
+  }
+]

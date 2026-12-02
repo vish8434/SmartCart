@@ -1,4 +1,5 @@
 const cartModel = require('../models/cartModel');
+const addressModel = require('../models/addressModel');
 const productModel = require('../models/productModel');
 const orderModel = require('../models/orderModel');
 const orderDetailModel = require('../models/orderDetailModel');
@@ -11,9 +12,25 @@ function generateOrderNumber() {
   return `SC-${timestamp}-${random}`;
 }
 
-// @route POST /api/orders/create
+// @route POST /api/orders/create  (body: payment_method, address_id)
 async function createOrder(req, res, next) {
   try {
+    const address = await addressModel.findById(req.body.address_id);
+    if (!address || address.user_id !== req.user.id) {
+      return res.status(400).json({ success: false, message: 'Please select a delivery address' });
+    }
+    const shippingAddress = {
+      full_name: address.full_name,
+      phone: address.phone,
+      pincode: address.pincode,
+      line1: address.line1,
+      line2: address.line2,
+      landmark: address.landmark,
+      city: address.city,
+      state: address.state,
+      type: address.type,
+    };
+
     const cartItems = await cartModel.getCartByUser(req.user.id);
     if (cartItems.length === 0) {
       return res.status(400).json({ success: false, message: 'Cart is empty' });
@@ -41,6 +58,7 @@ async function createOrder(req, res, next) {
       totalAmount,
       gstAmount,
       grandTotal,
+      shippingAddress,
     });
 
     for (const item of cartItems) {

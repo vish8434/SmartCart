@@ -15,6 +15,7 @@ import {
 } from '@mui/material';
 import { toast } from 'react-toastify';
 import Loader from '../../components/Loader';
+import AddressPicker from '../../components/AddressPicker';
 import { useCart } from '../../hooks/useCart';
 import { orderService } from '../../services/orderService';
 
@@ -22,6 +23,7 @@ export default function Checkout() {
   const { cart, summary, loading, refreshCart, clearLocalCart } = useCart();
   const [paymentMethod, setPaymentMethod] = useState('card');
   const [placing, setPlacing] = useState(false);
+  const [addressId, setAddressId] = useState(null);
   const navigate = useNavigate();
 
   useEffect(() => {
@@ -30,9 +32,13 @@ export default function Checkout() {
   }, []);
 
   const handlePlaceOrder = async () => {
+    if (!addressId) {
+      toast.error('Please select or add a delivery address');
+      return;
+    }
     setPlacing(true);
     try {
-      const res = await orderService.createOrder(paymentMethod);
+      const res = await orderService.createOrder(paymentMethod, addressId);
       clearLocalCart();
       toast.success('Order placed successfully!');
       navigate(`/orders/${res.order.id}/invoice`);
@@ -61,6 +67,8 @@ export default function Checkout() {
   return (
     <Box display="flex" flexDirection={{ xs: 'column', md: 'row' }} gap={3}>
       <Box flex={2}>
+        <AddressPicker selectedId={addressId} onSelect={setAddressId} />
+
         <Paper sx={{ p: 3, mb: 3 }}>
           <Typography variant="h6" fontWeight={700} mb={2}>
             Order Items

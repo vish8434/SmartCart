@@ -1,7 +1,8 @@
 import api from './api';
 
 export const orderService = {
-  createOrder: (payment_method) => api.post('/orders/create', { payment_method }).then((res) => res.data),
+  createOrder: (payment_method, address_id) =>
+    api.post('/orders/create', { payment_method, address_id }).then((res) => res.data),
   getHistory: () => api.get('/orders/history').then((res) => res.data),
   getOrderById: (id) => api.get(`/orders/${id}`).then((res) => res.data),
   getAllOrders: (params) => api.get('/orders', { params }).then((res) => res.data),
