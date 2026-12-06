@@ -61,8 +61,26 @@ async function getProfile(req, res, next) {
 // @route PUT /api/auth/profile
 async function updateProfile(req, res, next) {
   try {
-    const { name, phone, address } = req.body;
-    await userModel.updateUser(req.user.id, { name, phone, address });
+    const { name, phone, address, gender, email } = req.body;
+    if (name !== undefined && !String(name).trim()) {
+      return res.status(400).json({ success: false, message: 'Name cannot be empty' });
+    }
+    if (phone && !/^\+?\d{10,13}$/.test(String(phone).replace(/\s/g, ''))) {
+      return res.status(400).json({ success: false, message: 'Enter a valid mobile number' });
+    }
+    if (gender !== undefined && !['Male', 'Female', ''].includes(gender)) {
+      return res.status(400).json({ success: false, message: 'Invalid gender value' });
+    }
+    if (email !== undefined) {
+      if (!/^\S+@\S+\.\S+$/.test(email)) {
+        return res.status(400).json({ success: false, message: 'Enter a valid email address' });
+      }
+      const existing = await userModel.findUserByEmail(email);
+      if (existing && existing.id !== req.user.id) {
+        return res.status(409).json({ success: false, message: 'Email already in use' });
+      }
+    }
+    await userModel.updateUser(req.user.id, { name: name?.trim(), phone, address, gender, email });
     const user = await userModel.findUserById(req.user.id);
     res.json({ success: true, message: 'Profile updated', user });
   } catch (err) {

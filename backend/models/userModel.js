@@ -51,13 +51,15 @@ async function findUserById(id) {
   return user ? stripPassword(user) : undefined;
 }
 
-async function updateUser(id, { name, phone, address }) {
+async function updateUser(id, { name, phone, address, gender, email }) {
   const users = readUsers();
   const user = users.find((u) => u.id === Number(id));
   if (!user) return;
-  user.name = name;
-  user.phone = phone;
-  user.address = address;
+  if (name !== undefined) user.name = name;
+  if (phone !== undefined) user.phone = phone;
+  if (address !== undefined) user.address = address;
+  if (gender !== undefined) user.gender = gender;
+  if (email !== undefined) user.email = email;
   writeUsers(users);
 }
 

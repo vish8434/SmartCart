@@ -105,6 +105,9 @@ export default function Navbar() {
                 <MenuItem component={RouterLink} to="/profile" onClick={() => setAnchorEl(null)}>
                   Profile
                 </MenuItem>
+                <MenuItem component={RouterLink} to="/profile/addresses" onClick={() => setAnchorEl(null)}>
+                  Manage Addresses
+                </MenuItem>
                 <MenuItem component={RouterLink} to="/orders" onClick={() => setAnchorEl(null)}>
                   My Orders
                 </MenuItem>

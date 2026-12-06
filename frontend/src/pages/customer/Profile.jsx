@@ -1,61 +1,83 @@
-import React, { useState } from 'react';
-import { Box, Paper, Typography, TextField, Button, Avatar, Alert } from '@mui/material';
-import { toast } from 'react-toastify';
+import React from 'react';
+import { NavLink, useLocation } from 'react-router-dom';
+import { Box, Paper, Typography, Avatar, List, ListItemButton, ListItemIcon, ListItemText, Divider } from '@mui/material';
+import ReceiptLongIcon from '@mui/icons-material/ReceiptLong';
+import PersonIcon from '@mui/icons-material/Person';
+import ChevronRightIcon from '@mui/icons-material/ChevronRight';
+import ProfileInfo from '../../components/ProfileInfo';
+import AddressManager from '../../components/AddressManager';
 import { useAuth } from '../../hooks/useAuth';
-import { authService } from '../../services/authService';
+
+const subLinks = [
+  { label: 'Profile Information', to: '/profile' },
+  { label: 'Manage Addresses', to: '/profile/addresses' },
+];
 
 export default function Profile() {
-  const { user, updateUser } = useAuth();
-  const [form, setForm] = useState({
-    name: user?.name || '',
-    phone: user?.phone || '',
-    address: user?.address || '',
-  });
-  const [saving, setSaving] = useState(false);
-  const [error, setError] = useState('');
+  const { user } = useAuth();
+  const { pathname } = useLocation();
 
-  const handleChange = (e) => setForm({ ...form, [e.target.name]: e.target.value });
-
-  const handleSubmit = async (e) => {
-    e.preventDefault();
-    setError('');
-    setSaving(true);
-    try {
-      const res = await authService.updateProfile(form);
-      updateUser(res.user);
-      toast.success('Profile updated successfully');
-    } catch (err) {
-      setError(err.response?.data?.message || 'Failed to update profile');
-    } finally {
-      setSaving(false);
-    }
-  };
+  // The admin panel reuses this page without the storefront sidebar.
+  if (pathname.startsWith('/admin')) {
+    return (
+      <Paper sx={{ p: 4, maxWidth: 800 }}>
+        <ProfileInfo />
+      </Paper>
+    );
+  }
 
   return (
-    <Box display="flex" justifyContent="center">
-      <Paper sx={{ p: 4, width: '100%', maxWidth: 480 }}>
-        <Box display="flex" flexDirection="column" alignItems="center" mb={3}>
-          <Avatar sx={{ width: 72, height: 72, bgcolor: 'primary.main', fontSize: 28, mb: 1 }}>
+    <Box display="flex" gap={2} flexDirection={{ xs: 'column', md: 'row' }} alignItems="flex-start">
+      <Box width={{ xs: '100%', md: 300 }} flexShrink={0}>
+        <Paper sx={{ p: 2, mb: 2, display: 'flex', alignItems: 'center', gap: 2 }}>
+          <Avatar sx={{ width: 52, height: 52, bgcolor: 'primary.main', fontSize: 22 }}>
             {user?.name?.charAt(0).toUpperCase()}
           </Avatar>
-          <Typography variant="h6" fontWeight={700}>
-            {user?.email}
-          </Typography>
-          <Typography variant="caption" color="text.secondary" textTransform="uppercase">
-            {user?.role}
-          </Typography>
-        </Box>
+          <Box>
+            <Typography variant="caption">Hello,</Typography>
+            <Typography fontWeight={700}>{user?.name}</Typography>
+          </Box>
+        </Paper>
 
-        {error && <Alert severity="error" sx={{ mb: 2 }}>{error}</Alert>}
+        <Paper>
+          <List disablePadding>
+            <ListItemButton component={NavLink} to="/orders" sx={{ py: 2 }}>
+              <ListItemIcon sx={{ minWidth: 40, color: 'primary.main' }}>
+                <ReceiptLongIcon />
+              </ListItemIcon>
+              <ListItemText primary="MY ORDERS" primaryTypographyProps={{ fontWeight: 600, color: 'text.secondary' }} />
+              <ChevronRightIcon color="action" />
+            </ListItemButton>
+            <Divider />
+            <ListItemButton disabled sx={{ py: 2, opacity: '1 !important' }}>
+              <ListItemIcon sx={{ minWidth: 40, color: 'primary.main' }}>
+                <PersonIcon />
+              </ListItemIcon>
+              <ListItemText primary="ACCOUNT SETTINGS" primaryTypographyProps={{ fontWeight: 600, color: 'text.secondary' }} />
+            </ListItemButton>
+            {subLinks.map((l) => {
+              const active = pathname === l.to;
+              return (
+                <ListItemButton
+                  key={l.to}
+                  component={NavLink}
+                  to={l.to}
+                  end
+                  sx={{ pl: 7, py: 1.3, bgcolor: active ? 'rgba(13,148,136,0.08)' : 'transparent' }}
+                >
+                  <ListItemText
+                    primary={l.label}
+                    primaryTypographyProps={{ color: active ? 'primary.main' : 'text.primary', fontWeight: active ? 600 : 400, fontSize: 14 }}
+                  />
+                </ListItemButton>
+              );
+            })}
+          </List>
+        </Paper>
+      </Box>
 
-        <Box component="form" onSubmit={handleSubmit} display="flex" flexDirection="column" gap={2}>
-          <TextField label="Full Name" name="name" value={form.name} onChange={handleChange} required />
-          <TextField label="Phone" name="phone" value={form.phone} onChange={handleChange} />
-          <TextField label="Address" name="address" multiline rows={2} value={form.address} onChange={handleChange} />
-          <Button type="submit" variant="contained" size="large" disabled={saving}>
-            {saving ? 'Saving...' : 'Save Changes'}
-          </Button>
-        </Box>
+      <Paper sx={{ flex: 1, minWidth: 0, p: { xs: 2, md: 4 }, width: '100%' }}>
+        {pathname === '/profile/addresses' ? <AddressManager /> : <ProfileInfo />}
       </Paper>
     </Box>
   );
