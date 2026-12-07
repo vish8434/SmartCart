@@ -5,6 +5,7 @@ import MainLayout from '../layouts/MainLayout';
 import AdminLayout from '../layouts/AdminLayout';
 import ProtectedRoute from './ProtectedRoute';
 import AdminRoute from './AdminRoute';
+import ScrollToTop from '../components/ScrollToTop';
 
 import Login from '../pages/public/Login';
 import Register from '../pages/public/Register';
@@ -28,7 +29,9 @@ import Reports from '../pages/admin/Reports';
 
 export default function AppRoutes() {
   return (
-    <Routes>
+    <>
+      <ScrollToTop />
+      <Routes>
       {/* Public + customer routes share the main storefront layout */}
       <Route element={<MainLayout />}>
         <Route path="/" element={<Home />} />
@@ -105,6 +108,7 @@ export default function AppRoutes() {
         <Route path="reports" element={<Reports />} />
         <Route path="profile" element={<Profile />} />
       </Route>
-    </Routes>
+      </Routes>
+    </>
   );
 }

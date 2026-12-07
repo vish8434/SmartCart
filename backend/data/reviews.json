@@ -18,5 +18,5285 @@
     "comment": "It's Good but not best",
     "created_at": "2026-12-01T13:11:07.491Z",
     "updated_at": "2026-12-01T13:11:07.491Z"
+  },
+  {
+    "id": 3,
+    "product_id": 1,
+    "user_id": 1000,
+    "user_name": "Riya Kapoor",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again.",
+    "created_at": "2026-11-24T03:30:05.796Z",
+    "updated_at": "2026-11-24T03:30:05.796Z"
+  },
+  {
+    "id": 4,
+    "product_id": 1,
+    "user_id": 1001,
+    "user_name": "Manish Yadav",
+    "rating": 3,
+    "comment": "Average quality. It works, but I expected a little more.",
+    "created_at": "2026-10-17T05:26:45.217Z",
+    "updated_at": "2026-10-17T05:26:45.217Z"
+  },
+  {
+    "id": 5,
+    "product_id": 1,
+    "user_id": 1002,
+    "user_name": "Tanvi Jain",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Cooks well and tastes great.",
+    "created_at": "2026-11-15T13:55:57.957Z",
+    "updated_at": "2026-11-15T13:55:57.957Z"
+  },
+  {
+    "id": 6,
+    "product_id": 2,
+    "user_id": 1003,
+    "user_name": "Ananya Iyer",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Good quantity for the price.",
+    "created_at": "2026-11-12T11:53:14.416Z",
+    "updated_at": "2026-11-12T11:53:14.416Z"
+  },
+  {
+    "id": 7,
+    "product_id": 2,
+    "user_id": 1004,
+    "user_name": "Vikram Singh",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again.",
+    "created_at": "2026-10-23T07:50:26.346Z",
+    "updated_at": "2026-10-23T07:50:26.346Z"
+  },
+  {
+    "id": 8,
+    "product_id": 2,
+    "user_id": 1005,
+    "user_name": "Sneha Kulkarni",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Fresh and clean, no adulteration.",
+    "created_at": "2026-10-24T21:25:26.447Z",
+    "updated_at": "2026-10-24T21:25:26.447Z"
+  },
+  {
+    "id": 9,
+    "product_id": 2,
+    "user_id": 1006,
+    "user_name": "Arjun Nair",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Cooks well and tastes great.",
+    "created_at": "2026-11-23T02:21:00.841Z",
+    "updated_at": "2026-11-23T02:21:00.841Z"
+  },
+  {
+    "id": 10,
+    "product_id": 3,
+    "user_id": 1007,
+    "user_name": "Karan Malhotra",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. Fresh and clean, no adulteration.",
+    "created_at": "2026-10-09T13:18:49.125Z",
+    "updated_at": "2026-10-09T13:18:49.125Z"
+  },
+  {
+    "id": 11,
+    "product_id": 3,
+    "user_id": 1008,
+    "user_name": "Pooja Deshmukh",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Cooks well and tastes great.",
+    "created_at": "2026-09-26T06:27:18.046Z",
+    "updated_at": "2026-09-26T06:27:18.046Z"
+  },
+  {
+    "id": 12,
+    "product_id": 3,
+    "user_id": 1009,
+    "user_name": "Rahul Verma",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Good quantity for the price.",
+    "created_at": "2026-10-17T01:00:57.962Z",
+    "updated_at": "2026-10-17T01:00:57.962Z"
+  },
+  {
+    "id": 13,
+    "product_id": 4,
+    "user_id": 1010,
+    "user_name": "Kavya Menon",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it.",
+    "created_at": "2026-10-29T01:16:35.229Z",
+    "updated_at": "2026-10-29T01:16:35.229Z"
+  },
+  {
+    "id": 14,
+    "product_id": 4,
+    "user_id": 1011,
+    "user_name": "Nikhil Bansal",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price.",
+    "created_at": "2026-09-25T16:33:32.043Z",
+    "updated_at": "2026-09-25T16:33:32.043Z"
+  },
+  {
+    "id": 15,
+    "product_id": 4,
+    "user_id": 1012,
+    "user_name": "Divya Chauhan",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Tastes just right, not too sweet.",
+    "created_at": "2026-11-05T02:43:54.907Z",
+    "updated_at": "2026-11-05T02:43:54.907Z"
+  },
+  {
+    "id": 16,
+    "product_id": 4,
+    "user_id": 1013,
+    "user_name": "Amit Shah",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Sealed properly and fresh.",
+    "created_at": "2026-10-11T06:44:41.249Z",
+    "updated_at": "2026-10-11T06:44:41.249Z"
+  },
+  {
+    "id": 17,
+    "product_id": 5,
+    "user_id": 1014,
+    "user_name": "Aditya Rao",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Tastes just right, not too sweet.",
+    "created_at": "2026-11-16T01:37:07.500Z",
+    "updated_at": "2026-11-16T01:37:07.500Z"
+  },
+  {
+    "id": 18,
+    "product_id": 5,
+    "user_id": 1015,
+    "user_name": "Kavya Menon",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed.",
+    "created_at": "2026-11-28T21:22:16.548Z",
+    "updated_at": "2026-11-28T21:22:16.548Z"
+  },
+  {
+    "id": 19,
+    "product_id": 5,
+    "user_id": 1016,
+    "user_name": "Nikhil Bansal",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better.",
+    "created_at": "2026-09-23T14:27:33.968Z",
+    "updated_at": "2026-09-23T14:27:33.968Z"
+  },
+  {
+    "id": 20,
+    "product_id": 6,
+    "user_id": 1017,
+    "user_name": "Amit Shah",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Sealed properly and fresh.",
+    "created_at": "2026-10-01T04:40:40.800Z",
+    "updated_at": "2026-10-01T04:40:40.800Z"
+  },
+  {
+    "id": 21,
+    "product_id": 6,
+    "user_id": 1018,
+    "user_name": "Riya Kapoor",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-10-29T15:13:06.763Z",
+    "updated_at": "2026-10-29T15:13:06.763Z"
+  },
+  {
+    "id": 22,
+    "product_id": 6,
+    "user_id": 1019,
+    "user_name": "Manish Yadav",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Chilled and refreshing.",
+    "created_at": "2026-11-29T00:10:44.490Z",
+    "updated_at": "2026-11-29T00:10:44.490Z"
+  },
+  {
+    "id": 23,
+    "product_id": 7,
+    "user_id": 1020,
+    "user_name": "Tanvi Jain",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Perfect for tea time.",
+    "created_at": "2026-11-21T22:44:50.427Z",
+    "updated_at": "2026-11-21T22:44:50.427Z"
+  },
+  {
+    "id": 24,
+    "product_id": 7,
+    "user_id": 1021,
+    "user_name": "Aarav Sharma",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Crispy and tasty, finished in a day!",
+    "created_at": "2026-12-01T21:35:29.068Z",
+    "updated_at": "2026-12-01T21:35:29.068Z"
+  },
+  {
+    "id": 25,
+    "product_id": 7,
+    "user_id": 1022,
+    "user_name": "Priya Patel",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Fresh, and the pack was sealed well.",
+    "created_at": "2026-10-13T14:50:43.288Z",
+    "updated_at": "2026-10-13T14:50:43.288Z"
+  },
+  {
+    "id": 26,
+    "product_id": 7,
+    "user_id": 1023,
+    "user_name": "Rohan Mehta",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Perfect for tea time.",
+    "created_at": "2026-09-26T08:56:52.112Z",
+    "updated_at": "2026-09-26T08:56:52.112Z"
+  },
+  {
+    "id": 27,
+    "product_id": 8,
+    "user_id": 1024,
+    "user_name": "Manish Yadav",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again.",
+    "created_at": "2026-10-18T10:55:59.366Z",
+    "updated_at": "2026-10-18T10:55:59.366Z"
+  },
+  {
+    "id": 28,
+    "product_id": 8,
+    "user_id": 1025,
+    "user_name": "Tanvi Jain",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Perfect for tea time.",
+    "created_at": "2026-10-07T10:01:17.011Z",
+    "updated_at": "2026-10-07T10:01:17.011Z"
+  },
+  {
+    "id": 29,
+    "product_id": 8,
+    "user_id": 1026,
+    "user_name": "Aarav Sharma",
+    "rating": 3,
+    "comment": "Decent product, but nothing special. Okay for the price.",
+    "created_at": "2026-10-15T01:11:26.796Z",
+    "updated_at": "2026-10-15T01:11:26.796Z"
+  },
+  {
+    "id": 30,
+    "product_id": 8,
+    "user_id": 1027,
+    "user_name": "Priya Patel",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-10-31T06:20:22.452Z",
+    "updated_at": "2026-10-31T06:20:22.452Z"
+  },
+  {
+    "id": 31,
+    "product_id": 8,
+    "user_id": 1028,
+    "user_name": "Rohan Mehta",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better.",
+    "created_at": "2026-09-23T23:43:35.036Z",
+    "updated_at": "2026-09-23T23:43:35.036Z"
+  },
+  {
+    "id": 32,
+    "product_id": 9,
+    "user_id": 1029,
+    "user_name": "Sneha Kulkarni",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Within expiry and well packed.",
+    "created_at": "2026-09-25T02:24:34.019Z",
+    "updated_at": "2026-09-25T02:24:34.019Z"
+  },
+  {
+    "id": 33,
+    "product_id": 9,
+    "user_id": 1030,
+    "user_name": "Arjun Nair",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Fresh and creamy.",
+    "created_at": "2026-11-05T18:52:46.759Z",
+    "updated_at": "2026-11-05T18:52:46.759Z"
+  },
+  {
+    "id": 34,
+    "product_id": 9,
+    "user_id": 1031,
+    "user_name": "Neha Gupta",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended.",
+    "created_at": "2026-10-25T19:32:12.071Z",
+    "updated_at": "2026-10-25T19:32:12.071Z"
+  },
+  {
+    "id": 35,
+    "product_id": 10,
+    "user_id": 1032,
+    "user_name": "Vikram Singh",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Within expiry and well packed.",
+    "created_at": "2026-11-27T16:00:04.641Z",
+    "updated_at": "2026-11-27T16:00:04.641Z"
+  },
+  {
+    "id": 36,
+    "product_id": 10,
+    "user_id": 1033,
+    "user_name": "Sneha Kulkarni",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Fresh and creamy.",
+    "created_at": "2026-11-11T10:03:47.332Z",
+    "updated_at": "2026-11-11T10:03:47.332Z"
+  },
+  {
+    "id": 37,
+    "product_id": 10,
+    "user_id": 1034,
+    "user_name": "Arjun Nair",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Within expiry and well packed.",
+    "created_at": "2026-10-18T21:34:28.285Z",
+    "updated_at": "2026-10-18T21:34:28.285Z"
+  },
+  {
+    "id": 38,
+    "product_id": 10,
+    "user_id": 1035,
+    "user_name": "Neha Gupta",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Fresh and creamy.",
+    "created_at": "2026-10-06T23:27:44.065Z",
+    "updated_at": "2026-10-06T23:27:44.065Z"
+  },
+  {
+    "id": 39,
+    "product_id": 10,
+    "user_id": 1036,
+    "user_name": "Karan Malhotra",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Good taste, was delivered cold.",
+    "created_at": "2026-09-25T11:14:15.422Z",
+    "updated_at": "2026-09-25T11:14:15.422Z"
+  },
+  {
+    "id": 40,
+    "product_id": 11,
+    "user_id": 1037,
+    "user_name": "Ananya Iyer",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Good results after a week of use.",
+    "created_at": "2026-10-04T01:02:17.743Z",
+    "updated_at": "2026-10-04T01:02:17.743Z"
+  },
+  {
+    "id": 41,
+    "product_id": 11,
+    "user_id": 1038,
+    "user_name": "Vikram Singh",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Gentle on skin and smells nice.",
+    "created_at": "2026-10-19T17:21:28.258Z",
+    "updated_at": "2026-10-19T17:21:28.258Z"
+  },
+  {
+    "id": 42,
+    "product_id": 11,
+    "user_id": 1039,
+    "user_name": "Sneha Kulkarni",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended.",
+    "created_at": "2026-11-21T00:55:37.344Z",
+    "updated_at": "2026-11-21T00:55:37.344Z"
+  },
+  {
+    "id": 43,
+    "product_id": 12,
+    "user_id": 1040,
+    "user_name": "Aarav Sharma",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Lasts longer than my previous brand.",
+    "created_at": "2026-09-28T14:28:27.846Z",
+    "updated_at": "2026-09-28T14:28:27.846Z"
+  },
+  {
+    "id": 44,
+    "product_id": 12,
+    "user_id": 1041,
+    "user_name": "Priya Patel",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Good results after a week of use.",
+    "created_at": "2026-10-10T19:57:44.381Z",
+    "updated_at": "2026-10-10T19:57:44.381Z"
+  },
+  {
+    "id": 45,
+    "product_id": 12,
+    "user_id": 1042,
+    "user_name": "Rohan Mehta",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-09-22T12:56:26.287Z",
+    "updated_at": "2026-09-22T12:56:26.287Z"
+  },
+  {
+    "id": 46,
+    "product_id": 12,
+    "user_id": 1043,
+    "user_name": "Ananya Iyer",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again.",
+    "created_at": "2026-11-19T01:13:35.599Z",
+    "updated_at": "2026-11-19T01:13:35.599Z"
+  },
+  {
+    "id": 47,
+    "product_id": 13,
+    "user_id": 1044,
+    "user_name": "Nikhil Bansal",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Battery life is impressive.",
+    "created_at": "2026-10-04T02:48:15.512Z",
+    "updated_at": "2026-10-04T02:48:15.512Z"
+  },
+  {
+    "id": 48,
+    "product_id": 13,
+    "user_id": 1045,
+    "user_name": "Divya Chauhan",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Battery life is impressive.",
+    "created_at": "2026-10-28T06:56:06.344Z",
+    "updated_at": "2026-10-28T06:56:06.344Z"
+  },
+  {
+    "id": 49,
+    "product_id": 13,
+    "user_id": 1046,
+    "user_name": "Amit Shah",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Easy to set up and works smoothly.",
+    "created_at": "2026-09-28T21:56:40.260Z",
+    "updated_at": "2026-09-28T21:56:40.260Z"
+  },
+  {
+    "id": 50,
+    "product_id": 13,
+    "user_id": 1047,
+    "user_name": "Riya Kapoor",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price.",
+    "created_at": "2026-11-20T04:41:29.751Z",
+    "updated_at": "2026-11-20T04:41:29.751Z"
+  },
+  {
+    "id": 51,
+    "product_id": 14,
+    "user_id": 1048,
+    "user_name": "Nikhil Bansal",
+    "rating": 3,
+    "comment": "Decent product, but nothing special. Okay for the price.",
+    "created_at": "2026-11-29T14:59:31.976Z",
+    "updated_at": "2026-11-29T14:59:31.976Z"
+  },
+  {
+    "id": 52,
+    "product_id": 14,
+    "user_id": 1049,
+    "user_name": "Divya Chauhan",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Cooks well and tastes great.",
+    "created_at": "2026-10-17T04:16:12.467Z",
+    "updated_at": "2026-10-17T04:16:12.467Z"
+  },
+  {
+    "id": 53,
+    "product_id": 14,
+    "user_id": 1050,
+    "user_name": "Amit Shah",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. Fresh and clean, no adulteration.",
+    "created_at": "2026-11-23T21:25:14.321Z",
+    "updated_at": "2026-11-23T21:25:14.321Z"
+  },
+  {
+    "id": 54,
+    "product_id": 15,
+    "user_id": 1051,
+    "user_name": "Manish Yadav",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. Good quantity for the price.",
+    "created_at": "2026-11-28T14:06:45.941Z",
+    "updated_at": "2026-11-28T14:06:45.941Z"
+  },
+  {
+    "id": 55,
+    "product_id": 15,
+    "user_id": 1052,
+    "user_name": "Tanvi Jain",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Fresh and clean, no adulteration.",
+    "created_at": "2026-10-05T20:40:18.668Z",
+    "updated_at": "2026-10-05T20:40:18.668Z"
+  },
+  {
+    "id": 56,
+    "product_id": 15,
+    "user_id": 1053,
+    "user_name": "Aarav Sharma",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Fresh and clean, no adulteration.",
+    "created_at": "2026-11-12T13:37:25.266Z",
+    "updated_at": "2026-11-12T13:37:25.266Z"
+  },
+  {
+    "id": 57,
+    "product_id": 16,
+    "user_id": 1054,
+    "user_name": "Siddharth Joshi",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Fresh and clean, no adulteration.",
+    "created_at": "2026-09-23T18:18:56.506Z",
+    "updated_at": "2026-09-23T18:18:56.506Z"
+  },
+  {
+    "id": 58,
+    "product_id": 16,
+    "user_id": 1055,
+    "user_name": "Meera Pillai",
+    "rating": 3,
+    "comment": "Decent product, but nothing special. Okay for the price.",
+    "created_at": "2026-10-12T11:05:49.973Z",
+    "updated_at": "2026-10-12T11:05:49.973Z"
+  },
+  {
+    "id": 59,
+    "product_id": 16,
+    "user_id": 1056,
+    "user_name": "Aditya Rao",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Cooks well and tastes great.",
+    "created_at": "2026-11-14T07:15:42.793Z",
+    "updated_at": "2026-11-14T07:15:42.793Z"
+  },
+  {
+    "id": 60,
+    "product_id": 16,
+    "user_id": 1057,
+    "user_name": "Kavya Menon",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Cooks well and tastes great.",
+    "created_at": "2026-10-30T08:13:13.156Z",
+    "updated_at": "2026-10-30T08:13:13.156Z"
+  },
+  {
+    "id": 61,
+    "product_id": 16,
+    "user_id": 1058,
+    "user_name": "Nikhil Bansal",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Fresh and clean, no adulteration.",
+    "created_at": "2026-10-28T05:48:43.261Z",
+    "updated_at": "2026-10-28T05:48:43.261Z"
+  },
+  {
+    "id": 62,
+    "product_id": 17,
+    "user_id": 1059,
+    "user_name": "Rahul Verma",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Good quantity for the price.",
+    "created_at": "2026-09-22T21:52:52.743Z",
+    "updated_at": "2026-09-22T21:52:52.743Z"
+  },
+  {
+    "id": 63,
+    "product_id": 17,
+    "user_id": 1060,
+    "user_name": "Isha Reddy",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Fresh and clean, no adulteration.",
+    "created_at": "2026-10-27T06:47:21.083Z",
+    "updated_at": "2026-10-27T06:47:21.083Z"
+  },
+  {
+    "id": 64,
+    "product_id": 17,
+    "user_id": 1061,
+    "user_name": "Siddharth Joshi",
+    "rating": 3,
+    "comment": "Decent product, but nothing special. Okay for the price.",
+    "created_at": "2026-11-05T14:00:44.288Z",
+    "updated_at": "2026-11-05T14:00:44.288Z"
+  },
+  {
+    "id": 65,
+    "product_id": 17,
+    "user_id": 1062,
+    "user_name": "Meera Pillai",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Fresh and clean, no adulteration.",
+    "created_at": "2026-11-09T00:35:32.860Z",
+    "updated_at": "2026-11-09T00:35:32.860Z"
+  },
+  {
+    "id": 66,
+    "product_id": 17,
+    "user_id": 1063,
+    "user_name": "Aditya Rao",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall.",
+    "created_at": "2026-11-05T00:23:53.112Z",
+    "updated_at": "2026-11-05T00:23:53.112Z"
+  },
+  {
+    "id": 67,
+    "product_id": 18,
+    "user_id": 1064,
+    "user_name": "Aarav Sharma",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Cooks well and tastes great.",
+    "created_at": "2026-10-01T10:27:41.538Z",
+    "updated_at": "2026-10-01T10:27:41.538Z"
+  },
+  {
+    "id": 68,
+    "product_id": 18,
+    "user_id": 1065,
+    "user_name": "Priya Patel",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Cooks well and tastes great.",
+    "created_at": "2026-11-26T21:28:50.155Z",
+    "updated_at": "2026-11-26T21:28:50.155Z"
+  },
+  {
+    "id": 69,
+    "product_id": 18,
+    "user_id": 1066,
+    "user_name": "Rohan Mehta",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-11-16T19:34:39.552Z",
+    "updated_at": "2026-11-16T19:34:39.552Z"
+  },
+  {
+    "id": 70,
+    "product_id": 19,
+    "user_id": 1067,
+    "user_name": "Sneha Kulkarni",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Fresh and clean, no adulteration.",
+    "created_at": "2026-10-03T15:22:26.838Z",
+    "updated_at": "2026-10-03T15:22:26.838Z"
+  },
+  {
+    "id": 71,
+    "product_id": 19,
+    "user_id": 1068,
+    "user_name": "Arjun Nair",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Fresh and clean, no adulteration.",
+    "created_at": "2026-10-14T03:14:21.926Z",
+    "updated_at": "2026-10-14T03:14:21.926Z"
+  },
+  {
+    "id": 72,
+    "product_id": 19,
+    "user_id": 1069,
+    "user_name": "Neha Gupta",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-11-06T17:53:09.738Z",
+    "updated_at": "2026-11-06T17:53:09.738Z"
+  },
+  {
+    "id": 73,
+    "product_id": 19,
+    "user_id": 1070,
+    "user_name": "Karan Malhotra",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Good quantity for the price.",
+    "created_at": "2026-10-13T12:56:55.355Z",
+    "updated_at": "2026-10-13T12:56:55.355Z"
+  },
+  {
+    "id": 74,
+    "product_id": 19,
+    "user_id": 1071,
+    "user_name": "Pooja Deshmukh",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price.",
+    "created_at": "2026-11-29T17:13:45.243Z",
+    "updated_at": "2026-11-29T17:13:45.243Z"
+  },
+  {
+    "id": 75,
+    "product_id": 20,
+    "user_id": 1072,
+    "user_name": "Aarav Sharma",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price!",
+    "created_at": "2026-10-06T06:07:24.620Z",
+    "updated_at": "2026-10-06T06:07:24.620Z"
+  },
+  {
+    "id": 76,
+    "product_id": 20,
+    "user_id": 1073,
+    "user_name": "Priya Patel",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again.",
+    "created_at": "2026-09-28T02:54:16.545Z",
+    "updated_at": "2026-09-28T02:54:16.545Z"
+  },
+  {
+    "id": 77,
+    "product_id": 20,
+    "user_id": 1074,
+    "user_name": "Rohan Mehta",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Good quantity for the price.",
+    "created_at": "2026-11-29T22:15:55.977Z",
+    "updated_at": "2026-11-29T22:15:55.977Z"
+  },
+  {
+    "id": 78,
+    "product_id": 20,
+    "user_id": 1075,
+    "user_name": "Ananya Iyer",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Fresh and clean, no adulteration.",
+    "created_at": "2026-09-23T07:07:57.748Z",
+    "updated_at": "2026-09-23T07:07:57.748Z"
+  },
+  {
+    "id": 79,
+    "product_id": 21,
+    "user_id": 1076,
+    "user_name": "Vikram Singh",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again.",
+    "created_at": "2026-11-26T09:32:53.861Z",
+    "updated_at": "2026-11-26T09:32:53.861Z"
+  },
+  {
+    "id": 80,
+    "product_id": 21,
+    "user_id": 1077,
+    "user_name": "Sneha Kulkarni",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Good quantity for the price.",
+    "created_at": "2026-10-02T09:43:06.681Z",
+    "updated_at": "2026-10-02T09:43:06.681Z"
+  },
+  {
+    "id": 81,
+    "product_id": 21,
+    "user_id": 1078,
+    "user_name": "Arjun Nair",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Fresh and clean, no adulteration.",
+    "created_at": "2026-10-03T11:06:52.497Z",
+    "updated_at": "2026-10-03T11:06:52.497Z"
+  },
+  {
+    "id": 82,
+    "product_id": 21,
+    "user_id": 1079,
+    "user_name": "Neha Gupta",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Fresh and clean, no adulteration.",
+    "created_at": "2026-10-29T16:23:27.500Z",
+    "updated_at": "2026-10-29T16:23:27.500Z"
+  },
+  {
+    "id": 83,
+    "product_id": 21,
+    "user_id": 1080,
+    "user_name": "Karan Malhotra",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed.",
+    "created_at": "2026-09-29T14:05:54.419Z",
+    "updated_at": "2026-09-29T14:05:54.419Z"
+  },
+  {
+    "id": 84,
+    "product_id": 22,
+    "user_id": 1081,
+    "user_name": "Vikram Singh",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again.",
+    "created_at": "2026-11-06T12:11:40.045Z",
+    "updated_at": "2026-11-06T12:11:40.045Z"
+  },
+  {
+    "id": 85,
+    "product_id": 22,
+    "user_id": 1082,
+    "user_name": "Sneha Kulkarni",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price.",
+    "created_at": "2026-11-23T19:45:55.234Z",
+    "updated_at": "2026-11-23T19:45:55.234Z"
+  },
+  {
+    "id": 86,
+    "product_id": 22,
+    "user_id": 1083,
+    "user_name": "Arjun Nair",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Fresh and clean, no adulteration.",
+    "created_at": "2026-11-22T16:54:24.900Z",
+    "updated_at": "2026-11-22T16:54:24.900Z"
+  },
+  {
+    "id": 87,
+    "product_id": 22,
+    "user_id": 1084,
+    "user_name": "Neha Gupta",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better.",
+    "created_at": "2026-11-23T23:56:19.584Z",
+    "updated_at": "2026-11-23T23:56:19.584Z"
+  },
+  {
+    "id": 88,
+    "product_id": 23,
+    "user_id": 1085,
+    "user_name": "Divya Chauhan",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it.",
+    "created_at": "2026-10-11T18:48:15.195Z",
+    "updated_at": "2026-10-11T18:48:15.195Z"
+  },
+  {
+    "id": 89,
+    "product_id": 23,
+    "user_id": 1086,
+    "user_name": "Amit Shah",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Fresh and clean, no adulteration.",
+    "created_at": "2026-10-16T01:25:25.468Z",
+    "updated_at": "2026-10-16T01:25:25.468Z"
+  },
+  {
+    "id": 90,
+    "product_id": 23,
+    "user_id": 1087,
+    "user_name": "Riya Kapoor",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Good quantity for the price.",
+    "created_at": "2026-09-24T10:01:39.849Z",
+    "updated_at": "2026-09-24T10:01:39.849Z"
+  },
+  {
+    "id": 91,
+    "product_id": 24,
+    "user_id": 1088,
+    "user_name": "Rahul Verma",
+    "rating": 3,
+    "comment": "Average quality. It works, but I expected a little more.",
+    "created_at": "2026-11-28T17:03:17.211Z",
+    "updated_at": "2026-11-28T17:03:17.211Z"
+  },
+  {
+    "id": 92,
+    "product_id": 24,
+    "user_id": 1089,
+    "user_name": "Isha Reddy",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Tastes just right, not too sweet.",
+    "created_at": "2026-11-17T00:08:58.705Z",
+    "updated_at": "2026-11-17T00:08:58.705Z"
+  },
+  {
+    "id": 93,
+    "product_id": 24,
+    "user_id": 1090,
+    "user_name": "Siddharth Joshi",
+    "rating": 3,
+    "comment": "Decent product, but nothing special. Okay for the price.",
+    "created_at": "2026-10-14T07:51:24.954Z",
+    "updated_at": "2026-10-14T07:51:24.954Z"
+  },
+  {
+    "id": 94,
+    "product_id": 24,
+    "user_id": 1091,
+    "user_name": "Meera Pillai",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Chilled and refreshing.",
+    "created_at": "2026-11-12T02:04:57.567Z",
+    "updated_at": "2026-11-12T02:04:57.567Z"
+  },
+  {
+    "id": 95,
+    "product_id": 25,
+    "user_id": 1092,
+    "user_name": "Rahul Verma",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it.",
+    "created_at": "2026-09-22T11:43:07.501Z",
+    "updated_at": "2026-09-22T11:43:07.501Z"
+  },
+  {
+    "id": 96,
+    "product_id": 25,
+    "user_id": 1093,
+    "user_name": "Isha Reddy",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-09-30T23:41:32.879Z",
+    "updated_at": "2026-09-30T23:41:32.879Z"
+  },
+  {
+    "id": 97,
+    "product_id": 25,
+    "user_id": 1094,
+    "user_name": "Siddharth Joshi",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-11-17T01:56:44.607Z",
+    "updated_at": "2026-11-17T01:56:44.607Z"
+  },
+  {
+    "id": 98,
+    "product_id": 26,
+    "user_id": 1095,
+    "user_name": "Aditya Rao",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Sealed properly and fresh.",
+    "created_at": "2026-12-01T16:07:47.642Z",
+    "updated_at": "2026-12-01T16:07:47.642Z"
+  },
+  {
+    "id": 99,
+    "product_id": 26,
+    "user_id": 1096,
+    "user_name": "Kavya Menon",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Sealed properly and fresh.",
+    "created_at": "2026-10-27T07:14:33.483Z",
+    "updated_at": "2026-10-27T07:14:33.483Z"
+  },
+  {
+    "id": 100,
+    "product_id": 26,
+    "user_id": 1097,
+    "user_name": "Nikhil Bansal",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Chilled and refreshing.",
+    "created_at": "2026-11-10T02:42:45.056Z",
+    "updated_at": "2026-11-10T02:42:45.056Z"
+  },
+  {
+    "id": 101,
+    "product_id": 26,
+    "user_id": 1098,
+    "user_name": "Divya Chauhan",
+    "rating": 3,
+    "comment": "Average quality. It works, but I expected a little more.",
+    "created_at": "2026-11-10T22:23:47.798Z",
+    "updated_at": "2026-11-10T22:23:47.798Z"
+  },
+  {
+    "id": 102,
+    "product_id": 26,
+    "user_id": 1099,
+    "user_name": "Amit Shah",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better.",
+    "created_at": "2026-11-10T02:27:53.448Z",
+    "updated_at": "2026-11-10T02:27:53.448Z"
+  },
+  {
+    "id": 103,
+    "product_id": 27,
+    "user_id": 1100,
+    "user_name": "Divya Chauhan",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price.",
+    "created_at": "2026-10-03T20:50:36.500Z",
+    "updated_at": "2026-10-03T20:50:36.500Z"
+  },
+  {
+    "id": 104,
+    "product_id": 27,
+    "user_id": 1101,
+    "user_name": "Amit Shah",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-11-11T09:36:44.081Z",
+    "updated_at": "2026-11-11T09:36:44.081Z"
+  },
+  {
+    "id": 105,
+    "product_id": 27,
+    "user_id": 1102,
+    "user_name": "Riya Kapoor",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Chilled and refreshing.",
+    "created_at": "2026-10-29T19:10:47.319Z",
+    "updated_at": "2026-10-29T19:10:47.319Z"
+  },
+  {
+    "id": 106,
+    "product_id": 28,
+    "user_id": 1103,
+    "user_name": "Priya Patel",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price!",
+    "created_at": "2026-11-26T08:56:33.749Z",
+    "updated_at": "2026-11-26T08:56:33.749Z"
+  },
+  {
+    "id": 107,
+    "product_id": 28,
+    "user_id": 1104,
+    "user_name": "Rohan Mehta",
+    "rating": 3,
+    "comment": "Average quality. It works, but I expected a little more.",
+    "created_at": "2026-11-18T13:51:11.800Z",
+    "updated_at": "2026-11-18T13:51:11.800Z"
+  },
+  {
+    "id": 108,
+    "product_id": 28,
+    "user_id": 1105,
+    "user_name": "Ananya Iyer",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-11-11T09:59:34.851Z",
+    "updated_at": "2026-11-11T09:59:34.851Z"
+  },
+  {
+    "id": 109,
+    "product_id": 28,
+    "user_id": 1106,
+    "user_name": "Vikram Singh",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price!",
+    "created_at": "2026-09-26T20:54:16.358Z",
+    "updated_at": "2026-09-26T20:54:16.358Z"
+  },
+  {
+    "id": 110,
+    "product_id": 29,
+    "user_id": 1107,
+    "user_name": "Siddharth Joshi",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Chilled and refreshing.",
+    "created_at": "2026-11-07T14:03:39.328Z",
+    "updated_at": "2026-11-07T14:03:39.328Z"
+  },
+  {
+    "id": 111,
+    "product_id": 29,
+    "user_id": 1108,
+    "user_name": "Meera Pillai",
+    "rating": 3,
+    "comment": "Decent product, but nothing special. Okay for the price.",
+    "created_at": "2026-11-08T22:09:12.247Z",
+    "updated_at": "2026-11-08T22:09:12.247Z"
+  },
+  {
+    "id": 112,
+    "product_id": 29,
+    "user_id": 1109,
+    "user_name": "Aditya Rao",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Tastes just right, not too sweet.",
+    "created_at": "2026-11-22T01:00:03.625Z",
+    "updated_at": "2026-11-22T01:00:03.625Z"
+  },
+  {
+    "id": 113,
+    "product_id": 30,
+    "user_id": 1110,
+    "user_name": "Rohan Mehta",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Chilled and refreshing.",
+    "created_at": "2026-11-17T21:38:28.565Z",
+    "updated_at": "2026-11-17T21:38:28.565Z"
+  },
+  {
+    "id": 114,
+    "product_id": 30,
+    "user_id": 1111,
+    "user_name": "Ananya Iyer",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-09-23T00:47:43.144Z",
+    "updated_at": "2026-09-23T00:47:43.144Z"
+  },
+  {
+    "id": 115,
+    "product_id": 30,
+    "user_id": 1112,
+    "user_name": "Vikram Singh",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended.",
+    "created_at": "2026-10-18T13:30:53.538Z",
+    "updated_at": "2026-10-18T13:30:53.538Z"
+  },
+  {
+    "id": 116,
+    "product_id": 30,
+    "user_id": 1113,
+    "user_name": "Sneha Kulkarni",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Chilled and refreshing.",
+    "created_at": "2026-11-16T18:16:10.463Z",
+    "updated_at": "2026-11-16T18:16:10.463Z"
+  },
+  {
+    "id": 117,
+    "product_id": 31,
+    "user_id": 1114,
+    "user_name": "Priya Patel",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it.",
+    "created_at": "2026-09-29T15:04:28.414Z",
+    "updated_at": "2026-09-29T15:04:28.414Z"
+  },
+  {
+    "id": 118,
+    "product_id": 31,
+    "user_id": 1115,
+    "user_name": "Rohan Mehta",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. Chilled and refreshing.",
+    "created_at": "2026-10-04T20:00:43.624Z",
+    "updated_at": "2026-10-04T20:00:43.624Z"
+  },
+  {
+    "id": 119,
+    "product_id": 31,
+    "user_id": 1116,
+    "user_name": "Ananya Iyer",
+    "rating": 3,
+    "comment": "Average quality. It works, but I expected a little more.",
+    "created_at": "2026-10-04T18:19:21.442Z",
+    "updated_at": "2026-10-04T18:19:21.442Z"
+  },
+  {
+    "id": 120,
+    "product_id": 32,
+    "user_id": 1117,
+    "user_name": "Isha Reddy",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Tastes just right, not too sweet.",
+    "created_at": "2026-10-12T14:49:36.764Z",
+    "updated_at": "2026-10-12T14:49:36.764Z"
+  },
+  {
+    "id": 121,
+    "product_id": 32,
+    "user_id": 1118,
+    "user_name": "Siddharth Joshi",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-11-24T04:55:34.937Z",
+    "updated_at": "2026-11-24T04:55:34.937Z"
+  },
+  {
+    "id": 122,
+    "product_id": 32,
+    "user_id": 1119,
+    "user_name": "Meera Pillai",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price.",
+    "created_at": "2026-10-16T10:50:03.592Z",
+    "updated_at": "2026-10-16T10:50:03.592Z"
+  },
+  {
+    "id": 123,
+    "product_id": 32,
+    "user_id": 1120,
+    "user_name": "Aditya Rao",
+    "rating": 3,
+    "comment": "Decent product, but nothing special. Okay for the price.",
+    "created_at": "2026-11-06T21:48:52.060Z",
+    "updated_at": "2026-11-06T21:48:52.060Z"
+  },
+  {
+    "id": 124,
+    "product_id": 33,
+    "user_id": 1121,
+    "user_name": "Pooja Deshmukh",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Chilled and refreshing.",
+    "created_at": "2026-10-17T02:41:04.619Z",
+    "updated_at": "2026-10-17T02:41:04.619Z"
+  },
+  {
+    "id": 125,
+    "product_id": 33,
+    "user_id": 1122,
+    "user_name": "Rahul Verma",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. Sealed properly and fresh.",
+    "created_at": "2026-10-14T20:45:18.666Z",
+    "updated_at": "2026-10-14T20:45:18.666Z"
+  },
+  {
+    "id": 126,
+    "product_id": 33,
+    "user_id": 1123,
+    "user_name": "Isha Reddy",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-10-10T03:00:22.636Z",
+    "updated_at": "2026-10-10T03:00:22.636Z"
+  },
+  {
+    "id": 127,
+    "product_id": 33,
+    "user_id": 1124,
+    "user_name": "Siddharth Joshi",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-11-14T00:23:28.434Z",
+    "updated_at": "2026-11-14T00:23:28.434Z"
+  },
+  {
+    "id": 128,
+    "product_id": 34,
+    "user_id": 1125,
+    "user_name": "Neha Gupta",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Perfect for tea time.",
+    "created_at": "2026-10-26T14:59:17.810Z",
+    "updated_at": "2026-10-26T14:59:17.810Z"
+  },
+  {
+    "id": 129,
+    "product_id": 34,
+    "user_id": 1126,
+    "user_name": "Karan Malhotra",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price.",
+    "created_at": "2026-10-12T06:04:07.804Z",
+    "updated_at": "2026-10-12T06:04:07.804Z"
+  },
+  {
+    "id": 130,
+    "product_id": 34,
+    "user_id": 1127,
+    "user_name": "Pooja Deshmukh",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed.",
+    "created_at": "2026-11-05T04:12:20.516Z",
+    "updated_at": "2026-11-05T04:12:20.516Z"
+  },
+  {
+    "id": 131,
+    "product_id": 35,
+    "user_id": 1128,
+    "user_name": "Arjun Nair",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Crispy and tasty, finished in a day!",
+    "created_at": "2026-11-21T09:59:20.110Z",
+    "updated_at": "2026-11-21T09:59:20.110Z"
+  },
+  {
+    "id": 132,
+    "product_id": 35,
+    "user_id": 1129,
+    "user_name": "Neha Gupta",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Crispy and tasty, finished in a day!",
+    "created_at": "2026-10-14T09:35:16.180Z",
+    "updated_at": "2026-10-14T09:35:16.180Z"
+  },
+  {
+    "id": 133,
+    "product_id": 35,
+    "user_id": 1130,
+    "user_name": "Karan Malhotra",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Fresh, and the pack was sealed well.",
+    "created_at": "2026-10-28T11:10:14.103Z",
+    "updated_at": "2026-10-28T11:10:14.103Z"
+  },
+  {
+    "id": 134,
+    "product_id": 36,
+    "user_id": 1131,
+    "user_name": "Isha Reddy",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Fresh, and the pack was sealed well.",
+    "created_at": "2026-09-30T03:41:05.963Z",
+    "updated_at": "2026-09-30T03:41:05.963Z"
+  },
+  {
+    "id": 135,
+    "product_id": 36,
+    "user_id": 1132,
+    "user_name": "Siddharth Joshi",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Perfect for tea time.",
+    "created_at": "2026-11-14T12:57:00.522Z",
+    "updated_at": "2026-11-14T12:57:00.522Z"
+  },
+  {
+    "id": 136,
+    "product_id": 36,
+    "user_id": 1133,
+    "user_name": "Meera Pillai",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better.",
+    "created_at": "2026-11-08T14:57:41.572Z",
+    "updated_at": "2026-11-08T14:57:41.572Z"
+  },
+  {
+    "id": 137,
+    "product_id": 36,
+    "user_id": 1134,
+    "user_name": "Aditya Rao",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Crispy and tasty, finished in a day!",
+    "created_at": "2026-10-03T21:03:41.614Z",
+    "updated_at": "2026-10-03T21:03:41.614Z"
+  },
+  {
+    "id": 138,
+    "product_id": 36,
+    "user_id": 1135,
+    "user_name": "Kavya Menon",
+    "rating": 3,
+    "comment": "Decent product, but nothing special. Okay for the price.",
+    "created_at": "2026-10-13T10:03:45.048Z",
+    "updated_at": "2026-10-13T10:03:45.048Z"
+  },
+  {
+    "id": 139,
+    "product_id": 37,
+    "user_id": 1136,
+    "user_name": "Vikram Singh",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again.",
+    "created_at": "2026-11-28T04:56:10.693Z",
+    "updated_at": "2026-11-28T04:56:10.693Z"
+  },
+  {
+    "id": 140,
+    "product_id": 37,
+    "user_id": 1137,
+    "user_name": "Sneha Kulkarni",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price.",
+    "created_at": "2026-12-01T12:25:41.983Z",
+    "updated_at": "2026-12-01T12:25:41.983Z"
+  },
+  {
+    "id": 141,
+    "product_id": 37,
+    "user_id": 1138,
+    "user_name": "Arjun Nair",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Perfect for tea time.",
+    "created_at": "2026-10-28T07:26:20.102Z",
+    "updated_at": "2026-10-28T07:26:20.102Z"
+  },
+  {
+    "id": 142,
+    "product_id": 37,
+    "user_id": 1139,
+    "user_name": "Neha Gupta",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed.",
+    "created_at": "2026-10-09T10:19:03.695Z",
+    "updated_at": "2026-10-09T10:19:03.695Z"
+  },
+  {
+    "id": 143,
+    "product_id": 37,
+    "user_id": 1140,
+    "user_name": "Karan Malhotra",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Perfect for tea time.",
+    "created_at": "2026-10-12T09:20:15.064Z",
+    "updated_at": "2026-10-12T09:20:15.064Z"
+  },
+  {
+    "id": 144,
+    "product_id": 38,
+    "user_id": 1141,
+    "user_name": "Ananya Iyer",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Perfect for tea time.",
+    "created_at": "2026-10-14T11:32:50.536Z",
+    "updated_at": "2026-10-14T11:32:50.536Z"
+  },
+  {
+    "id": 145,
+    "product_id": 38,
+    "user_id": 1142,
+    "user_name": "Vikram Singh",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Crispy and tasty, finished in a day!",
+    "created_at": "2026-10-06T09:32:48.738Z",
+    "updated_at": "2026-10-06T09:32:48.738Z"
+  },
+  {
+    "id": 146,
+    "product_id": 38,
+    "user_id": 1143,
+    "user_name": "Sneha Kulkarni",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Crispy and tasty, finished in a day!",
+    "created_at": "2026-11-27T12:40:43.483Z",
+    "updated_at": "2026-11-27T12:40:43.483Z"
+  },
+  {
+    "id": 147,
+    "product_id": 38,
+    "user_id": 1144,
+    "user_name": "Arjun Nair",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Crispy and tasty, finished in a day!",
+    "created_at": "2026-10-14T00:18:26.964Z",
+    "updated_at": "2026-10-14T00:18:26.964Z"
+  },
+  {
+    "id": 148,
+    "product_id": 39,
+    "user_id": 1145,
+    "user_name": "Riya Kapoor",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall.",
+    "created_at": "2026-10-21T08:34:54.460Z",
+    "updated_at": "2026-10-21T08:34:54.460Z"
+  },
+  {
+    "id": 149,
+    "product_id": 39,
+    "user_id": 1146,
+    "user_name": "Manish Yadav",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Fresh, and the pack was sealed well.",
+    "created_at": "2026-11-27T12:52:20.680Z",
+    "updated_at": "2026-11-27T12:52:20.680Z"
+  },
+  {
+    "id": 150,
+    "product_id": 39,
+    "user_id": 1147,
+    "user_name": "Tanvi Jain",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Perfect for tea time.",
+    "created_at": "2026-11-30T02:18:16.873Z",
+    "updated_at": "2026-11-30T02:18:16.873Z"
+  },
+  {
+    "id": 151,
+    "product_id": 39,
+    "user_id": 1148,
+    "user_name": "Aarav Sharma",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Crispy and tasty, finished in a day!",
+    "created_at": "2026-11-20T04:41:40.934Z",
+    "updated_at": "2026-11-20T04:41:40.934Z"
+  },
+  {
+    "id": 152,
+    "product_id": 40,
+    "user_id": 1149,
+    "user_name": "Siddharth Joshi",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Fresh, and the pack was sealed well.",
+    "created_at": "2026-10-10T02:47:02.596Z",
+    "updated_at": "2026-10-10T02:47:02.596Z"
+  },
+  {
+    "id": 153,
+    "product_id": 40,
+    "user_id": 1150,
+    "user_name": "Meera Pillai",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Fresh, and the pack was sealed well.",
+    "created_at": "2026-09-30T01:54:43.399Z",
+    "updated_at": "2026-09-30T01:54:43.399Z"
+  },
+  {
+    "id": 154,
+    "product_id": 40,
+    "user_id": 1151,
+    "user_name": "Aditya Rao",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. Fresh, and the pack was sealed well.",
+    "created_at": "2026-11-01T03:29:01.054Z",
+    "updated_at": "2026-11-01T03:29:01.054Z"
+  },
+  {
+    "id": 155,
+    "product_id": 40,
+    "user_id": 1152,
+    "user_name": "Kavya Menon",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Crispy and tasty, finished in a day!",
+    "created_at": "2026-12-01T15:23:02.636Z",
+    "updated_at": "2026-12-01T15:23:02.636Z"
+  },
+  {
+    "id": 156,
+    "product_id": 40,
+    "user_id": 1153,
+    "user_name": "Nikhil Bansal",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. Perfect for tea time.",
+    "created_at": "2026-10-10T12:07:46.440Z",
+    "updated_at": "2026-10-10T12:07:46.440Z"
+  },
+  {
+    "id": 157,
+    "product_id": 41,
+    "user_id": 1154,
+    "user_name": "Vikram Singh",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Fresh, and the pack was sealed well.",
+    "created_at": "2026-11-09T00:20:16.040Z",
+    "updated_at": "2026-11-09T00:20:16.040Z"
+  },
+  {
+    "id": 158,
+    "product_id": 41,
+    "user_id": 1155,
+    "user_name": "Sneha Kulkarni",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Crispy and tasty, finished in a day!",
+    "created_at": "2026-10-06T16:46:48.533Z",
+    "updated_at": "2026-10-06T16:46:48.533Z"
+  },
+  {
+    "id": 159,
+    "product_id": 41,
+    "user_id": 1156,
+    "user_name": "Arjun Nair",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Perfect for tea time.",
+    "created_at": "2026-10-19T03:50:10.006Z",
+    "updated_at": "2026-10-19T03:50:10.006Z"
+  },
+  {
+    "id": 160,
+    "product_id": 41,
+    "user_id": 1157,
+    "user_name": "Neha Gupta",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Crispy and tasty, finished in a day!",
+    "created_at": "2026-12-04T06:46:47.266Z",
+    "updated_at": "2026-12-04T06:46:47.266Z"
+  },
+  {
+    "id": 161,
+    "product_id": 42,
+    "user_id": 1158,
+    "user_name": "Nikhil Bansal",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Perfect for tea time.",
+    "created_at": "2026-11-21T17:19:09.558Z",
+    "updated_at": "2026-11-21T17:19:09.558Z"
+  },
+  {
+    "id": 162,
+    "product_id": 42,
+    "user_id": 1159,
+    "user_name": "Divya Chauhan",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall.",
+    "created_at": "2026-09-23T23:07:20.816Z",
+    "updated_at": "2026-09-23T23:07:20.816Z"
+  },
+  {
+    "id": 163,
+    "product_id": 42,
+    "user_id": 1160,
+    "user_name": "Amit Shah",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Perfect for tea time.",
+    "created_at": "2026-09-28T19:10:20.567Z",
+    "updated_at": "2026-09-28T19:10:20.567Z"
+  },
+  {
+    "id": 164,
+    "product_id": 42,
+    "user_id": 1161,
+    "user_name": "Riya Kapoor",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Fresh, and the pack was sealed well.",
+    "created_at": "2026-11-03T21:14:56.745Z",
+    "updated_at": "2026-11-03T21:14:56.745Z"
+  },
+  {
+    "id": 165,
+    "product_id": 43,
+    "user_id": 1162,
+    "user_name": "Tanvi Jain",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Crispy and tasty, finished in a day!",
+    "created_at": "2026-10-01T03:16:37.324Z",
+    "updated_at": "2026-10-01T03:16:37.324Z"
+  },
+  {
+    "id": 166,
+    "product_id": 43,
+    "user_id": 1163,
+    "user_name": "Aarav Sharma",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Crispy and tasty, finished in a day!",
+    "created_at": "2026-11-03T10:33:04.276Z",
+    "updated_at": "2026-11-03T10:33:04.276Z"
+  },
+  {
+    "id": 167,
+    "product_id": 43,
+    "user_id": 1164,
+    "user_name": "Priya Patel",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. Fresh, and the pack was sealed well.",
+    "created_at": "2026-10-08T12:20:44.262Z",
+    "updated_at": "2026-10-08T12:20:44.262Z"
+  },
+  {
+    "id": 168,
+    "product_id": 43,
+    "user_id": 1165,
+    "user_name": "Rohan Mehta",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Crispy and tasty, finished in a day!",
+    "created_at": "2026-10-23T07:16:12.561Z",
+    "updated_at": "2026-10-23T07:16:12.561Z"
+  },
+  {
+    "id": 169,
+    "product_id": 43,
+    "user_id": 1166,
+    "user_name": "Ananya Iyer",
+    "rating": 3,
+    "comment": "Average quality. It works, but I expected a little more.",
+    "created_at": "2026-11-01T02:48:55.468Z",
+    "updated_at": "2026-11-01T02:48:55.468Z"
+  },
+  {
+    "id": 170,
+    "product_id": 44,
+    "user_id": 1167,
+    "user_name": "Riya Kapoor",
+    "rating": 3,
+    "comment": "Decent product, but nothing special. Okay for the price.",
+    "created_at": "2026-10-12T05:09:19.665Z",
+    "updated_at": "2026-10-12T05:09:19.665Z"
+  },
+  {
+    "id": 171,
+    "product_id": 44,
+    "user_id": 1168,
+    "user_name": "Manish Yadav",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Good taste, was delivered cold.",
+    "created_at": "2026-09-23T16:43:53.252Z",
+    "updated_at": "2026-09-23T16:43:53.252Z"
+  },
+  {
+    "id": 172,
+    "product_id": 44,
+    "user_id": 1169,
+    "user_name": "Tanvi Jain",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-10-14T17:50:00.795Z",
+    "updated_at": "2026-10-14T17:50:00.795Z"
+  },
+  {
+    "id": 173,
+    "product_id": 44,
+    "user_id": 1170,
+    "user_name": "Aarav Sharma",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Within expiry and well packed.",
+    "created_at": "2026-11-29T13:00:06.783Z",
+    "updated_at": "2026-11-29T13:00:06.783Z"
+  },
+  {
+    "id": 174,
+    "product_id": 45,
+    "user_id": 1171,
+    "user_name": "Neha Gupta",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Fresh and creamy.",
+    "created_at": "2026-10-06T09:58:42.289Z",
+    "updated_at": "2026-10-06T09:58:42.289Z"
+  },
+  {
+    "id": 175,
+    "product_id": 45,
+    "user_id": 1172,
+    "user_name": "Karan Malhotra",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Fresh and creamy.",
+    "created_at": "2026-10-27T21:58:48.967Z",
+    "updated_at": "2026-10-27T21:58:48.967Z"
+  },
+  {
+    "id": 176,
+    "product_id": 45,
+    "user_id": 1173,
+    "user_name": "Pooja Deshmukh",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it.",
+    "created_at": "2026-10-31T01:07:18.006Z",
+    "updated_at": "2026-10-31T01:07:18.006Z"
+  },
+  {
+    "id": 177,
+    "product_id": 46,
+    "user_id": 1174,
+    "user_name": "Meera Pillai",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again.",
+    "created_at": "2026-11-22T13:09:08.504Z",
+    "updated_at": "2026-11-22T13:09:08.504Z"
+  },
+  {
+    "id": 178,
+    "product_id": 46,
+    "user_id": 1175,
+    "user_name": "Aditya Rao",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. Fresh and creamy.",
+    "created_at": "2026-11-05T12:42:49.088Z",
+    "updated_at": "2026-11-05T12:42:49.088Z"
+  },
+  {
+    "id": 179,
+    "product_id": 46,
+    "user_id": 1176,
+    "user_name": "Kavya Menon",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again.",
+    "created_at": "2026-11-27T05:42:00.452Z",
+    "updated_at": "2026-11-27T05:42:00.452Z"
+  },
+  {
+    "id": 180,
+    "product_id": 47,
+    "user_id": 1177,
+    "user_name": "Pooja Deshmukh",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it.",
+    "created_at": "2026-11-15T15:10:11.172Z",
+    "updated_at": "2026-11-15T15:10:11.172Z"
+  },
+  {
+    "id": 181,
+    "product_id": 47,
+    "user_id": 1178,
+    "user_name": "Rahul Verma",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Within expiry and well packed.",
+    "created_at": "2026-11-05T19:12:09.580Z",
+    "updated_at": "2026-11-05T19:12:09.580Z"
+  },
+  {
+    "id": 182,
+    "product_id": 47,
+    "user_id": 1179,
+    "user_name": "Isha Reddy",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. Fresh and creamy.",
+    "created_at": "2026-10-03T03:57:45.434Z",
+    "updated_at": "2026-10-03T03:57:45.434Z"
+  },
+  {
+    "id": 183,
+    "product_id": 47,
+    "user_id": 1180,
+    "user_name": "Siddharth Joshi",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Good taste, was delivered cold.",
+    "created_at": "2026-11-03T03:04:10.231Z",
+    "updated_at": "2026-11-03T03:04:10.231Z"
+  },
+  {
+    "id": 184,
+    "product_id": 48,
+    "user_id": 1181,
+    "user_name": "Amit Shah",
+    "rating": 3,
+    "comment": "Average quality. It works, but I expected a little more.",
+    "created_at": "2026-09-27T16:19:49.362Z",
+    "updated_at": "2026-09-27T16:19:49.362Z"
+  },
+  {
+    "id": 185,
+    "product_id": 48,
+    "user_id": 1182,
+    "user_name": "Riya Kapoor",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better.",
+    "created_at": "2026-10-04T06:56:30.915Z",
+    "updated_at": "2026-10-04T06:56:30.915Z"
+  },
+  {
+    "id": 186,
+    "product_id": 48,
+    "user_id": 1183,
+    "user_name": "Manish Yadav",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Good taste, was delivered cold.",
+    "created_at": "2026-10-25T17:41:21.534Z",
+    "updated_at": "2026-10-25T17:41:21.534Z"
+  },
+  {
+    "id": 187,
+    "product_id": 48,
+    "user_id": 1184,
+    "user_name": "Tanvi Jain",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. Within expiry and well packed.",
+    "created_at": "2026-10-20T22:55:59.470Z",
+    "updated_at": "2026-10-20T22:55:59.470Z"
+  },
+  {
+    "id": 188,
+    "product_id": 48,
+    "user_id": 1185,
+    "user_name": "Aarav Sharma",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better.",
+    "created_at": "2026-10-12T02:34:16.507Z",
+    "updated_at": "2026-10-12T02:34:16.507Z"
+  },
+  {
+    "id": 189,
+    "product_id": 49,
+    "user_id": 1186,
+    "user_name": "Riya Kapoor",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Good taste, was delivered cold.",
+    "created_at": "2026-11-24T22:09:17.867Z",
+    "updated_at": "2026-11-24T22:09:17.867Z"
+  },
+  {
+    "id": 190,
+    "product_id": 49,
+    "user_id": 1187,
+    "user_name": "Manish Yadav",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Within expiry and well packed.",
+    "created_at": "2026-11-29T14:51:22.756Z",
+    "updated_at": "2026-11-29T14:51:22.756Z"
+  },
+  {
+    "id": 191,
+    "product_id": 49,
+    "user_id": 1188,
+    "user_name": "Tanvi Jain",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Fresh and creamy.",
+    "created_at": "2026-11-27T17:35:00.891Z",
+    "updated_at": "2026-11-27T17:35:00.891Z"
+  },
+  {
+    "id": 192,
+    "product_id": 50,
+    "user_id": 1189,
+    "user_name": "Tanvi Jain",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Fresh and creamy.",
+    "created_at": "2026-09-24T05:45:35.302Z",
+    "updated_at": "2026-09-24T05:45:35.302Z"
+  },
+  {
+    "id": 193,
+    "product_id": 50,
+    "user_id": 1190,
+    "user_name": "Aarav Sharma",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Good taste, was delivered cold.",
+    "created_at": "2026-11-25T10:44:55.463Z",
+    "updated_at": "2026-11-25T10:44:55.463Z"
+  },
+  {
+    "id": 194,
+    "product_id": 50,
+    "user_id": 1191,
+    "user_name": "Priya Patel",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Good taste, was delivered cold.",
+    "created_at": "2026-10-12T21:06:03.854Z",
+    "updated_at": "2026-10-12T21:06:03.854Z"
+  },
+  {
+    "id": 195,
+    "product_id": 50,
+    "user_id": 1192,
+    "user_name": "Rohan Mehta",
+    "rating": 3,
+    "comment": "Decent product, but nothing special. Okay for the price.",
+    "created_at": "2026-10-24T10:42:31.195Z",
+    "updated_at": "2026-10-24T10:42:31.195Z"
+  },
+  {
+    "id": 196,
+    "product_id": 51,
+    "user_id": 1193,
+    "user_name": "Aditya Rao",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Within expiry and well packed.",
+    "created_at": "2026-12-03T04:49:27.310Z",
+    "updated_at": "2026-12-03T04:49:27.310Z"
+  },
+  {
+    "id": 197,
+    "product_id": 51,
+    "user_id": 1194,
+    "user_name": "Kavya Menon",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Fresh and creamy.",
+    "created_at": "2026-10-20T00:58:39.685Z",
+    "updated_at": "2026-10-20T00:58:39.685Z"
+  },
+  {
+    "id": 198,
+    "product_id": 51,
+    "user_id": 1195,
+    "user_name": "Nikhil Bansal",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Fresh and creamy.",
+    "created_at": "2026-10-18T08:10:13.076Z",
+    "updated_at": "2026-10-18T08:10:13.076Z"
+  },
+  {
+    "id": 199,
+    "product_id": 51,
+    "user_id": 1196,
+    "user_name": "Divya Chauhan",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Good taste, was delivered cold.",
+    "created_at": "2026-10-15T16:00:07.936Z",
+    "updated_at": "2026-10-15T16:00:07.936Z"
+  },
+  {
+    "id": 200,
+    "product_id": 51,
+    "user_id": 1197,
+    "user_name": "Amit Shah",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Within expiry and well packed.",
+    "created_at": "2026-11-22T12:21:36.113Z",
+    "updated_at": "2026-11-22T12:21:36.113Z"
+  },
+  {
+    "id": 201,
+    "product_id": 52,
+    "user_id": 1198,
+    "user_name": "Tanvi Jain",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Fresh and creamy.",
+    "created_at": "2026-10-23T22:48:17.788Z",
+    "updated_at": "2026-10-23T22:48:17.788Z"
+  },
+  {
+    "id": 202,
+    "product_id": 52,
+    "user_id": 1199,
+    "user_name": "Aarav Sharma",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Within expiry and well packed.",
+    "created_at": "2026-11-05T15:15:51.938Z",
+    "updated_at": "2026-11-05T15:15:51.938Z"
+  },
+  {
+    "id": 203,
+    "product_id": 52,
+    "user_id": 1200,
+    "user_name": "Priya Patel",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Within expiry and well packed.",
+    "created_at": "2026-11-16T22:47:42.443Z",
+    "updated_at": "2026-11-16T22:47:42.443Z"
+  },
+  {
+    "id": 204,
+    "product_id": 52,
+    "user_id": 1201,
+    "user_name": "Rohan Mehta",
+    "rating": 3,
+    "comment": "Decent product, but nothing special. Okay for the price.",
+    "created_at": "2026-10-22T22:37:57.785Z",
+    "updated_at": "2026-10-22T22:37:57.785Z"
+  },
+  {
+    "id": 205,
+    "product_id": 52,
+    "user_id": 1202,
+    "user_name": "Ananya Iyer",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-11-03T16:15:36.384Z",
+    "updated_at": "2026-11-03T16:15:36.384Z"
+  },
+  {
+    "id": 206,
+    "product_id": 53,
+    "user_id": 1203,
+    "user_name": "Priya Patel",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Fresh and creamy.",
+    "created_at": "2026-11-10T17:54:07.222Z",
+    "updated_at": "2026-11-10T17:54:07.222Z"
+  },
+  {
+    "id": 207,
+    "product_id": 53,
+    "user_id": 1204,
+    "user_name": "Rohan Mehta",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price!",
+    "created_at": "2026-10-10T00:11:03.486Z",
+    "updated_at": "2026-10-10T00:11:03.486Z"
+  },
+  {
+    "id": 208,
+    "product_id": 53,
+    "user_id": 1205,
+    "user_name": "Ananya Iyer",
+    "rating": 3,
+    "comment": "Decent product, but nothing special. Okay for the price.",
+    "created_at": "2026-10-14T18:45:52.642Z",
+    "updated_at": "2026-10-14T18:45:52.642Z"
+  },
+  {
+    "id": 209,
+    "product_id": 54,
+    "user_id": 1206,
+    "user_name": "Ananya Iyer",
+    "rating": 3,
+    "comment": "Decent product, but nothing special. Okay for the price.",
+    "created_at": "2026-11-12T07:10:28.670Z",
+    "updated_at": "2026-11-12T07:10:28.670Z"
+  },
+  {
+    "id": 210,
+    "product_id": 54,
+    "user_id": 1207,
+    "user_name": "Vikram Singh",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Good results after a week of use.",
+    "created_at": "2026-11-22T00:49:16.280Z",
+    "updated_at": "2026-11-22T00:49:16.280Z"
+  },
+  {
+    "id": 211,
+    "product_id": 54,
+    "user_id": 1208,
+    "user_name": "Sneha Kulkarni",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Good results after a week of use.",
+    "created_at": "2026-09-24T14:55:08.114Z",
+    "updated_at": "2026-09-24T14:55:08.114Z"
+  },
+  {
+    "id": 212,
+    "product_id": 54,
+    "user_id": 1209,
+    "user_name": "Arjun Nair",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again.",
+    "created_at": "2026-11-06T20:09:59.562Z",
+    "updated_at": "2026-11-06T20:09:59.562Z"
+  },
+  {
+    "id": 213,
+    "product_id": 55,
+    "user_id": 1210,
+    "user_name": "Karan Malhotra",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it.",
+    "created_at": "2026-09-27T02:04:53.340Z",
+    "updated_at": "2026-09-27T02:04:53.340Z"
+  },
+  {
+    "id": 214,
+    "product_id": 55,
+    "user_id": 1211,
+    "user_name": "Pooja Deshmukh",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Lasts longer than my previous brand.",
+    "created_at": "2026-09-25T06:39:50.142Z",
+    "updated_at": "2026-09-25T06:39:50.142Z"
+  },
+  {
+    "id": 215,
+    "product_id": 55,
+    "user_id": 1212,
+    "user_name": "Rahul Verma",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Good results after a week of use.",
+    "created_at": "2026-11-28T17:10:30.619Z",
+    "updated_at": "2026-11-28T17:10:30.619Z"
+  },
+  {
+    "id": 216,
+    "product_id": 55,
+    "user_id": 1213,
+    "user_name": "Isha Reddy",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. Gentle on skin and smells nice.",
+    "created_at": "2026-10-28T03:50:04.642Z",
+    "updated_at": "2026-10-28T03:50:04.642Z"
+  },
+  {
+    "id": 217,
+    "product_id": 55,
+    "user_id": 1214,
+    "user_name": "Siddharth Joshi",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Lasts longer than my previous brand.",
+    "created_at": "2026-11-27T11:34:50.901Z",
+    "updated_at": "2026-11-27T11:34:50.901Z"
+  },
+  {
+    "id": 218,
+    "product_id": 56,
+    "user_id": 1215,
+    "user_name": "Rahul Verma",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-10-23T06:44:47.709Z",
+    "updated_at": "2026-10-23T06:44:47.709Z"
+  },
+  {
+    "id": 219,
+    "product_id": 56,
+    "user_id": 1216,
+    "user_name": "Isha Reddy",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Lasts longer than my previous brand.",
+    "created_at": "2026-10-13T23:33:45.596Z",
+    "updated_at": "2026-10-13T23:33:45.596Z"
+  },
+  {
+    "id": 220,
+    "product_id": 56,
+    "user_id": 1217,
+    "user_name": "Siddharth Joshi",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Lasts longer than my previous brand.",
+    "created_at": "2026-09-24T16:20:18.293Z",
+    "updated_at": "2026-09-24T16:20:18.293Z"
+  },
+  {
+    "id": 221,
+    "product_id": 57,
+    "user_id": 1218,
+    "user_name": "Neha Gupta",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed.",
+    "created_at": "2026-11-28T08:08:05.758Z",
+    "updated_at": "2026-11-28T08:08:05.758Z"
+  },
+  {
+    "id": 222,
+    "product_id": 57,
+    "user_id": 1219,
+    "user_name": "Karan Malhotra",
+    "rating": 3,
+    "comment": "Decent product, but nothing special. Okay for the price.",
+    "created_at": "2026-10-03T13:33:14.367Z",
+    "updated_at": "2026-10-03T13:33:14.367Z"
+  },
+  {
+    "id": 223,
+    "product_id": 57,
+    "user_id": 1220,
+    "user_name": "Pooja Deshmukh",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Lasts longer than my previous brand.",
+    "created_at": "2026-10-31T10:07:40.698Z",
+    "updated_at": "2026-10-31T10:07:40.698Z"
+  },
+  {
+    "id": 224,
+    "product_id": 57,
+    "user_id": 1221,
+    "user_name": "Rahul Verma",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-10-31T06:35:02.445Z",
+    "updated_at": "2026-10-31T06:35:02.445Z"
+  },
+  {
+    "id": 225,
+    "product_id": 58,
+    "user_id": 1222,
+    "user_name": "Priya Patel",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Lasts longer than my previous brand.",
+    "created_at": "2026-10-15T12:09:45.466Z",
+    "updated_at": "2026-10-15T12:09:45.466Z"
+  },
+  {
+    "id": 226,
+    "product_id": 58,
+    "user_id": 1223,
+    "user_name": "Rohan Mehta",
+    "rating": 3,
+    "comment": "Average quality. It works, but I expected a little more.",
+    "created_at": "2026-09-26T05:26:53.545Z",
+    "updated_at": "2026-09-26T05:26:53.545Z"
+  },
+  {
+    "id": 227,
+    "product_id": 58,
+    "user_id": 1224,
+    "user_name": "Ananya Iyer",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-11-08T19:24:22.544Z",
+    "updated_at": "2026-11-08T19:24:22.544Z"
+  },
+  {
+    "id": 228,
+    "product_id": 58,
+    "user_id": 1225,
+    "user_name": "Vikram Singh",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Good results after a week of use.",
+    "created_at": "2026-12-04T00:46:20.769Z",
+    "updated_at": "2026-12-04T00:46:20.769Z"
+  },
+  {
+    "id": 229,
+    "product_id": 59,
+    "user_id": 1226,
+    "user_name": "Isha Reddy",
+    "rating": 3,
+    "comment": "Average quality. It works, but I expected a little more.",
+    "created_at": "2026-10-27T23:25:34.787Z",
+    "updated_at": "2026-10-27T23:25:34.787Z"
+  },
+  {
+    "id": 230,
+    "product_id": 59,
+    "user_id": 1227,
+    "user_name": "Siddharth Joshi",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Good results after a week of use.",
+    "created_at": "2026-11-11T07:11:22.849Z",
+    "updated_at": "2026-11-11T07:11:22.849Z"
+  },
+  {
+    "id": 231,
+    "product_id": 59,
+    "user_id": 1228,
+    "user_name": "Meera Pillai",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Gentle on skin and smells nice.",
+    "created_at": "2026-11-13T03:15:15.473Z",
+    "updated_at": "2026-11-13T03:15:15.473Z"
+  },
+  {
+    "id": 232,
+    "product_id": 59,
+    "user_id": 1229,
+    "user_name": "Aditya Rao",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Gentle on skin and smells nice.",
+    "created_at": "2026-10-13T13:13:19.255Z",
+    "updated_at": "2026-10-13T13:13:19.255Z"
+  },
+  {
+    "id": 233,
+    "product_id": 59,
+    "user_id": 1230,
+    "user_name": "Kavya Menon",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Lasts longer than my previous brand.",
+    "created_at": "2026-11-12T22:35:22.843Z",
+    "updated_at": "2026-11-12T22:35:22.843Z"
+  },
+  {
+    "id": 234,
+    "product_id": 60,
+    "user_id": 1231,
+    "user_name": "Meera Pillai",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Gentle on skin and smells nice.",
+    "created_at": "2026-10-30T15:45:56.334Z",
+    "updated_at": "2026-10-30T15:45:56.334Z"
+  },
+  {
+    "id": 235,
+    "product_id": 60,
+    "user_id": 1232,
+    "user_name": "Aditya Rao",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall.",
+    "created_at": "2026-10-20T01:24:30.440Z",
+    "updated_at": "2026-10-20T01:24:30.440Z"
+  },
+  {
+    "id": 236,
+    "product_id": 60,
+    "user_id": 1233,
+    "user_name": "Kavya Menon",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed.",
+    "created_at": "2026-12-04T04:10:54.462Z",
+    "updated_at": "2026-12-04T04:10:54.462Z"
+  },
+  {
+    "id": 237,
+    "product_id": 60,
+    "user_id": 1234,
+    "user_name": "Nikhil Bansal",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Lasts longer than my previous brand.",
+    "created_at": "2026-09-30T20:22:35.715Z",
+    "updated_at": "2026-09-30T20:22:35.715Z"
+  },
+  {
+    "id": 238,
+    "product_id": 61,
+    "user_id": 1235,
+    "user_name": "Amit Shah",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Gentle on skin and smells nice.",
+    "created_at": "2026-10-16T16:58:46.090Z",
+    "updated_at": "2026-10-16T16:58:46.090Z"
+  },
+  {
+    "id": 239,
+    "product_id": 61,
+    "user_id": 1236,
+    "user_name": "Riya Kapoor",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Gentle on skin and smells nice.",
+    "created_at": "2026-11-01T19:37:44.793Z",
+    "updated_at": "2026-11-01T19:37:44.793Z"
+  },
+  {
+    "id": 240,
+    "product_id": 61,
+    "user_id": 1237,
+    "user_name": "Manish Yadav",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall.",
+    "created_at": "2026-10-04T13:34:04.748Z",
+    "updated_at": "2026-10-04T13:34:04.748Z"
+  },
+  {
+    "id": 241,
+    "product_id": 62,
+    "user_id": 1238,
+    "user_name": "Sneha Kulkarni",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. Lasts longer than my previous brand.",
+    "created_at": "2026-10-17T07:14:19.025Z",
+    "updated_at": "2026-10-17T07:14:19.025Z"
+  },
+  {
+    "id": 242,
+    "product_id": 62,
+    "user_id": 1239,
+    "user_name": "Arjun Nair",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-10-19T14:12:48.189Z",
+    "updated_at": "2026-10-19T14:12:48.189Z"
+  },
+  {
+    "id": 243,
+    "product_id": 62,
+    "user_id": 1240,
+    "user_name": "Neha Gupta",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Lasts longer than my previous brand.",
+    "created_at": "2026-11-15T04:18:09.720Z",
+    "updated_at": "2026-11-15T04:18:09.720Z"
+  },
+  {
+    "id": 244,
+    "product_id": 62,
+    "user_id": 1241,
+    "user_name": "Karan Malhotra",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it.",
+    "created_at": "2026-11-11T00:24:27.362Z",
+    "updated_at": "2026-11-11T00:24:27.362Z"
+  },
+  {
+    "id": 245,
+    "product_id": 62,
+    "user_id": 1242,
+    "user_name": "Pooja Deshmukh",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better.",
+    "created_at": "2026-11-03T11:15:34.092Z",
+    "updated_at": "2026-11-03T11:15:34.092Z"
+  },
+  {
+    "id": 246,
+    "product_id": 63,
+    "user_id": 1243,
+    "user_name": "Tanvi Jain",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Gentle on skin and smells nice.",
+    "created_at": "2026-10-11T07:23:38.406Z",
+    "updated_at": "2026-10-11T07:23:38.406Z"
+  },
+  {
+    "id": 247,
+    "product_id": 63,
+    "user_id": 1244,
+    "user_name": "Aarav Sharma",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Gentle on skin and smells nice.",
+    "created_at": "2026-11-12T09:31:54.592Z",
+    "updated_at": "2026-11-12T09:31:54.592Z"
+  },
+  {
+    "id": 248,
+    "product_id": 63,
+    "user_id": 1245,
+    "user_name": "Priya Patel",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Gentle on skin and smells nice.",
+    "created_at": "2026-09-29T06:11:26.072Z",
+    "updated_at": "2026-09-29T06:11:26.072Z"
+  },
+  {
+    "id": 249,
+    "product_id": 63,
+    "user_id": 1246,
+    "user_name": "Rohan Mehta",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price.",
+    "created_at": "2026-10-06T21:21:05.571Z",
+    "updated_at": "2026-10-06T21:21:05.571Z"
+  },
+  {
+    "id": 250,
+    "product_id": 64,
+    "user_id": 1247,
+    "user_name": "Isha Reddy",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Battery life is impressive.",
+    "created_at": "2026-10-25T06:37:04.417Z",
+    "updated_at": "2026-10-25T06:37:04.417Z"
+  },
+  {
+    "id": 251,
+    "product_id": 64,
+    "user_id": 1248,
+    "user_name": "Siddharth Joshi",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Sound and build quality are good.",
+    "created_at": "2026-11-08T10:33:44.408Z",
+    "updated_at": "2026-11-08T10:33:44.408Z"
+  },
+  {
+    "id": 252,
+    "product_id": 64,
+    "user_id": 1249,
+    "user_name": "Meera Pillai",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Sound and build quality are good.",
+    "created_at": "2026-12-01T18:18:57.040Z",
+    "updated_at": "2026-12-01T18:18:57.040Z"
+  },
+  {
+    "id": 253,
+    "product_id": 64,
+    "user_id": 1250,
+    "user_name": "Aditya Rao",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-10-25T06:32:54.991Z",
+    "updated_at": "2026-10-25T06:32:54.991Z"
+  },
+  {
+    "id": 254,
+    "product_id": 65,
+    "user_id": 1251,
+    "user_name": "Kavya Menon",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Easy to set up and works smoothly.",
+    "created_at": "2026-12-02T07:35:59.696Z",
+    "updated_at": "2026-12-02T07:35:59.696Z"
+  },
+  {
+    "id": 255,
+    "product_id": 65,
+    "user_id": 1252,
+    "user_name": "Nikhil Bansal",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better.",
+    "created_at": "2026-10-16T20:54:37.694Z",
+    "updated_at": "2026-10-16T20:54:37.694Z"
+  },
+  {
+    "id": 256,
+    "product_id": 65,
+    "user_id": 1253,
+    "user_name": "Divya Chauhan",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price!",
+    "created_at": "2026-11-11T08:50:11.073Z",
+    "updated_at": "2026-11-11T08:50:11.073Z"
+  },
+  {
+    "id": 257,
+    "product_id": 65,
+    "user_id": 1254,
+    "user_name": "Amit Shah",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. Easy to set up and works smoothly.",
+    "created_at": "2026-10-07T04:43:52.016Z",
+    "updated_at": "2026-10-07T04:43:52.016Z"
+  },
+  {
+    "id": 258,
+    "product_id": 66,
+    "user_id": 1255,
+    "user_name": "Pooja Deshmukh",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Sound and build quality are good.",
+    "created_at": "2026-10-07T00:42:45.547Z",
+    "updated_at": "2026-10-07T00:42:45.547Z"
+  },
+  {
+    "id": 259,
+    "product_id": 66,
+    "user_id": 1256,
+    "user_name": "Rahul Verma",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Sound and build quality are good.",
+    "created_at": "2026-11-19T12:02:59.555Z",
+    "updated_at": "2026-11-19T12:02:59.555Z"
+  },
+  {
+    "id": 260,
+    "product_id": 66,
+    "user_id": 1257,
+    "user_name": "Isha Reddy",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Battery life is impressive.",
+    "created_at": "2026-11-27T02:01:09.091Z",
+    "updated_at": "2026-11-27T02:01:09.091Z"
+  },
+  {
+    "id": 261,
+    "product_id": 66,
+    "user_id": 1258,
+    "user_name": "Siddharth Joshi",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Easy to set up and works smoothly.",
+    "created_at": "2026-10-03T01:39:25.392Z",
+    "updated_at": "2026-10-03T01:39:25.392Z"
+  },
+  {
+    "id": 262,
+    "product_id": 67,
+    "user_id": 1259,
+    "user_name": "Manish Yadav",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Sound and build quality are good.",
+    "created_at": "2026-10-04T08:54:22.198Z",
+    "updated_at": "2026-10-04T08:54:22.198Z"
+  },
+  {
+    "id": 263,
+    "product_id": 67,
+    "user_id": 1260,
+    "user_name": "Tanvi Jain",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Battery life is impressive.",
+    "created_at": "2026-11-17T02:48:05.824Z",
+    "updated_at": "2026-11-17T02:48:05.824Z"
+  },
+  {
+    "id": 264,
+    "product_id": 67,
+    "user_id": 1261,
+    "user_name": "Aarav Sharma",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Battery life is impressive.",
+    "created_at": "2026-09-26T05:59:40.513Z",
+    "updated_at": "2026-09-26T05:59:40.513Z"
+  },
+  {
+    "id": 265,
+    "product_id": 67,
+    "user_id": 1262,
+    "user_name": "Priya Patel",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-11-05T04:46:53.163Z",
+    "updated_at": "2026-11-05T04:46:53.163Z"
+  },
+  {
+    "id": 266,
+    "product_id": 67,
+    "user_id": 1263,
+    "user_name": "Rohan Mehta",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Easy to set up and works smoothly.",
+    "created_at": "2026-10-15T14:06:25.916Z",
+    "updated_at": "2026-10-15T14:06:25.916Z"
+  },
+  {
+    "id": 267,
+    "product_id": 68,
+    "user_id": 1264,
+    "user_name": "Meera Pillai",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Battery life is impressive.",
+    "created_at": "2026-12-04T02:43:05.698Z",
+    "updated_at": "2026-12-04T02:43:05.698Z"
+  },
+  {
+    "id": 268,
+    "product_id": 68,
+    "user_id": 1265,
+    "user_name": "Aditya Rao",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again.",
+    "created_at": "2026-10-13T05:44:03.231Z",
+    "updated_at": "2026-10-13T05:44:03.231Z"
+  },
+  {
+    "id": 269,
+    "product_id": 68,
+    "user_id": 1266,
+    "user_name": "Kavya Menon",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Easy to set up and works smoothly.",
+    "created_at": "2026-12-03T21:39:35.917Z",
+    "updated_at": "2026-12-03T21:39:35.917Z"
+  },
+  {
+    "id": 270,
+    "product_id": 68,
+    "user_id": 1267,
+    "user_name": "Nikhil Bansal",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall.",
+    "created_at": "2026-10-20T21:46:38.034Z",
+    "updated_at": "2026-10-20T21:46:38.034Z"
+  },
+  {
+    "id": 271,
+    "product_id": 68,
+    "user_id": 1268,
+    "user_name": "Divya Chauhan",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Sound and build quality are good.",
+    "created_at": "2026-10-11T05:07:04.316Z",
+    "updated_at": "2026-10-11T05:07:04.316Z"
+  },
+  {
+    "id": 272,
+    "product_id": 69,
+    "user_id": 1269,
+    "user_name": "Vikram Singh",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Sound and build quality are good.",
+    "created_at": "2026-10-09T18:53:05.917Z",
+    "updated_at": "2026-10-09T18:53:05.917Z"
+  },
+  {
+    "id": 273,
+    "product_id": 69,
+    "user_id": 1270,
+    "user_name": "Sneha Kulkarni",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. Battery life is impressive.",
+    "created_at": "2026-11-23T03:08:29.349Z",
+    "updated_at": "2026-11-23T03:08:29.349Z"
+  },
+  {
+    "id": 274,
+    "product_id": 69,
+    "user_id": 1271,
+    "user_name": "Arjun Nair",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Sound and build quality are good.",
+    "created_at": "2026-10-06T19:33:34.865Z",
+    "updated_at": "2026-10-06T19:33:34.865Z"
+  },
+  {
+    "id": 275,
+    "product_id": 70,
+    "user_id": 1272,
+    "user_name": "Aditya Rao",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again.",
+    "created_at": "2026-10-11T01:27:55.012Z",
+    "updated_at": "2026-10-11T01:27:55.012Z"
+  },
+  {
+    "id": 276,
+    "product_id": 70,
+    "user_id": 1273,
+    "user_name": "Kavya Menon",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Battery life is impressive.",
+    "created_at": "2026-10-06T13:49:24.116Z",
+    "updated_at": "2026-10-06T13:49:24.116Z"
+  },
+  {
+    "id": 277,
+    "product_id": 70,
+    "user_id": 1274,
+    "user_name": "Nikhil Bansal",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Battery life is impressive.",
+    "created_at": "2026-10-03T19:13:10.813Z",
+    "updated_at": "2026-10-03T19:13:10.813Z"
+  },
+  {
+    "id": 278,
+    "product_id": 70,
+    "user_id": 1275,
+    "user_name": "Divya Chauhan",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-11-08T21:27:23.599Z",
+    "updated_at": "2026-11-08T21:27:23.599Z"
+  },
+  {
+    "id": 279,
+    "product_id": 71,
+    "user_id": 1276,
+    "user_name": "Pooja Deshmukh",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Sound and build quality are good.",
+    "created_at": "2026-10-24T05:08:01.488Z",
+    "updated_at": "2026-10-24T05:08:01.488Z"
+  },
+  {
+    "id": 280,
+    "product_id": 71,
+    "user_id": 1277,
+    "user_name": "Rahul Verma",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended.",
+    "created_at": "2026-10-27T16:24:15.461Z",
+    "updated_at": "2026-10-27T16:24:15.461Z"
+  },
+  {
+    "id": 281,
+    "product_id": 71,
+    "user_id": 1278,
+    "user_name": "Isha Reddy",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price.",
+    "created_at": "2026-10-11T13:02:47.381Z",
+    "updated_at": "2026-10-11T13:02:47.381Z"
+  },
+  {
+    "id": 282,
+    "product_id": 71,
+    "user_id": 1279,
+    "user_name": "Siddharth Joshi",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Battery life is impressive.",
+    "created_at": "2026-11-14T02:11:23.806Z",
+    "updated_at": "2026-11-14T02:11:23.806Z"
+  },
+  {
+    "id": 283,
+    "product_id": 71,
+    "user_id": 1280,
+    "user_name": "Meera Pillai",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-10-25T16:11:22.558Z",
+    "updated_at": "2026-10-25T16:11:22.558Z"
+  },
+  {
+    "id": 284,
+    "product_id": 72,
+    "user_id": 1281,
+    "user_name": "Aditya Rao",
+    "rating": 3,
+    "comment": "Decent product, but nothing special. Okay for the price.",
+    "created_at": "2026-11-20T12:04:43.328Z",
+    "updated_at": "2026-11-20T12:04:43.328Z"
+  },
+  {
+    "id": 285,
+    "product_id": 72,
+    "user_id": 1282,
+    "user_name": "Kavya Menon",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Battery life is impressive.",
+    "created_at": "2026-12-04T21:31:13.153Z",
+    "updated_at": "2026-12-04T21:31:13.153Z"
+  },
+  {
+    "id": 286,
+    "product_id": 72,
+    "user_id": 1283,
+    "user_name": "Nikhil Bansal",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-10-08T07:19:59.778Z",
+    "updated_at": "2026-10-08T07:19:59.778Z"
+  },
+  {
+    "id": 287,
+    "product_id": 72,
+    "user_id": 1284,
+    "user_name": "Divya Chauhan",
+    "rating": 3,
+    "comment": "Average quality. It works, but I expected a little more.",
+    "created_at": "2026-10-08T05:47:40.205Z",
+    "updated_at": "2026-10-08T05:47:40.205Z"
+  },
+  {
+    "id": 288,
+    "product_id": 73,
+    "user_id": 1285,
+    "user_name": "Meera Pillai",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better.",
+    "created_at": "2026-10-20T08:10:07.867Z",
+    "updated_at": "2026-10-20T08:10:07.867Z"
+  },
+  {
+    "id": 289,
+    "product_id": 73,
+    "user_id": 1286,
+    "user_name": "Aditya Rao",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Battery life is impressive.",
+    "created_at": "2026-10-02T08:54:01.934Z",
+    "updated_at": "2026-10-02T08:54:01.934Z"
+  },
+  {
+    "id": 290,
+    "product_id": 73,
+    "user_id": 1287,
+    "user_name": "Kavya Menon",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall.",
+    "created_at": "2026-11-18T20:17:46.760Z",
+    "updated_at": "2026-11-18T20:17:46.760Z"
+  },
+  {
+    "id": 291,
+    "product_id": 73,
+    "user_id": 1288,
+    "user_name": "Nikhil Bansal",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price!",
+    "created_at": "2026-10-06T20:23:34.480Z",
+    "updated_at": "2026-10-06T20:23:34.480Z"
+  },
+  {
+    "id": 292,
+    "product_id": 74,
+    "user_id": 1289,
+    "user_name": "Priya Patel",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again.",
+    "created_at": "2026-12-04T18:03:10.254Z",
+    "updated_at": "2026-12-04T18:03:10.254Z"
+  },
+  {
+    "id": 293,
+    "product_id": 74,
+    "user_id": 1290,
+    "user_name": "Rohan Mehta",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended.",
+    "created_at": "2026-12-06T03:20:56.183Z",
+    "updated_at": "2026-12-06T03:20:56.183Z"
+  },
+  {
+    "id": 294,
+    "product_id": 74,
+    "user_id": 1291,
+    "user_name": "Ananya Iyer",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Looks stylish and the stitching is neat.",
+    "created_at": "2026-11-27T18:19:34.329Z",
+    "updated_at": "2026-11-27T18:19:34.329Z"
+  },
+  {
+    "id": 295,
+    "product_id": 74,
+    "user_id": 1292,
+    "user_name": "Vikram Singh",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better.",
+    "created_at": "2026-09-25T08:15:38.010Z",
+    "updated_at": "2026-09-25T08:15:38.010Z"
+  },
+  {
+    "id": 296,
+    "product_id": 75,
+    "user_id": 1293,
+    "user_name": "Amit Shah",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended.",
+    "created_at": "2026-10-13T22:58:07.502Z",
+    "updated_at": "2026-10-13T22:58:07.502Z"
+  },
+  {
+    "id": 297,
+    "product_id": 75,
+    "user_id": 1294,
+    "user_name": "Riya Kapoor",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price.",
+    "created_at": "2026-12-01T21:48:54.398Z",
+    "updated_at": "2026-12-01T21:48:54.398Z"
+  },
+  {
+    "id": 298,
+    "product_id": 75,
+    "user_id": 1295,
+    "user_name": "Manish Yadav",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall.",
+    "created_at": "2026-10-16T05:51:21.203Z",
+    "updated_at": "2026-10-16T05:51:21.203Z"
+  },
+  {
+    "id": 299,
+    "product_id": 75,
+    "user_id": 1296,
+    "user_name": "Tanvi Jain",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Fits perfectly and the fabric is comfortable.",
+    "created_at": "2026-12-05T03:30:11.646Z",
+    "updated_at": "2026-12-05T03:30:11.646Z"
+  },
+  {
+    "id": 300,
+    "product_id": 76,
+    "user_id": 1297,
+    "user_name": "Nikhil Bansal",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. Fits perfectly and the fabric is comfortable.",
+    "created_at": "2026-11-02T00:46:42.973Z",
+    "updated_at": "2026-11-02T00:46:42.973Z"
+  },
+  {
+    "id": 301,
+    "product_id": 76,
+    "user_id": 1298,
+    "user_name": "Divya Chauhan",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended.",
+    "created_at": "2026-11-21T00:27:04.204Z",
+    "updated_at": "2026-11-21T00:27:04.204Z"
+  },
+  {
+    "id": 302,
+    "product_id": 76,
+    "user_id": 1299,
+    "user_name": "Amit Shah",
+    "rating": 3,
+    "comment": "Average quality. It works, but I expected a little more.",
+    "created_at": "2026-11-27T22:47:32.521Z",
+    "updated_at": "2026-11-27T22:47:32.521Z"
+  },
+  {
+    "id": 303,
+    "product_id": 76,
+    "user_id": 1300,
+    "user_name": "Riya Kapoor",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-10-20T11:16:42.488Z",
+    "updated_at": "2026-10-20T11:16:42.488Z"
+  },
+  {
+    "id": 304,
+    "product_id": 77,
+    "user_id": 1301,
+    "user_name": "Rohan Mehta",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Looks stylish and the stitching is neat.",
+    "created_at": "2026-10-29T08:35:27.866Z",
+    "updated_at": "2026-10-29T08:35:27.866Z"
+  },
+  {
+    "id": 305,
+    "product_id": 77,
+    "user_id": 1302,
+    "user_name": "Ananya Iyer",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-11-05T04:33:31.576Z",
+    "updated_at": "2026-11-05T04:33:31.576Z"
+  },
+  {
+    "id": 306,
+    "product_id": 77,
+    "user_id": 1303,
+    "user_name": "Vikram Singh",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again.",
+    "created_at": "2026-10-16T00:58:39.165Z",
+    "updated_at": "2026-10-16T00:58:39.165Z"
+  },
+  {
+    "id": 307,
+    "product_id": 77,
+    "user_id": 1304,
+    "user_name": "Sneha Kulkarni",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. True to size, colour is as shown.",
+    "created_at": "2026-10-05T09:39:49.795Z",
+    "updated_at": "2026-10-05T09:39:49.795Z"
+  },
+  {
+    "id": 308,
+    "product_id": 77,
+    "user_id": 1305,
+    "user_name": "Arjun Nair",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Fits perfectly and the fabric is comfortable.",
+    "created_at": "2026-11-05T07:41:37.308Z",
+    "updated_at": "2026-11-05T07:41:37.308Z"
+  },
+  {
+    "id": 309,
+    "product_id": 78,
+    "user_id": 1306,
+    "user_name": "Amit Shah",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-10-08T11:29:23.296Z",
+    "updated_at": "2026-10-08T11:29:23.296Z"
+  },
+  {
+    "id": 310,
+    "product_id": 78,
+    "user_id": 1307,
+    "user_name": "Riya Kapoor",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again.",
+    "created_at": "2026-10-20T16:59:54.882Z",
+    "updated_at": "2026-10-20T16:59:54.882Z"
+  },
+  {
+    "id": 311,
+    "product_id": 78,
+    "user_id": 1308,
+    "user_name": "Manish Yadav",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Looks stylish and the stitching is neat.",
+    "created_at": "2026-10-23T08:13:57.456Z",
+    "updated_at": "2026-10-23T08:13:57.456Z"
+  },
+  {
+    "id": 312,
+    "product_id": 78,
+    "user_id": 1309,
+    "user_name": "Tanvi Jain",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price.",
+    "created_at": "2026-10-17T04:55:26.866Z",
+    "updated_at": "2026-10-17T04:55:26.866Z"
+  },
+  {
+    "id": 313,
+    "product_id": 78,
+    "user_id": 1310,
+    "user_name": "Aarav Sharma",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. True to size, colour is as shown.",
+    "created_at": "2026-11-20T07:48:34.323Z",
+    "updated_at": "2026-11-20T07:48:34.323Z"
+  },
+  {
+    "id": 314,
+    "product_id": 79,
+    "user_id": 1311,
+    "user_name": "Priya Patel",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Fits perfectly and the fabric is comfortable.",
+    "created_at": "2026-10-14T00:47:50.993Z",
+    "updated_at": "2026-10-14T00:47:50.993Z"
+  },
+  {
+    "id": 315,
+    "product_id": 79,
+    "user_id": 1312,
+    "user_name": "Rohan Mehta",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall.",
+    "created_at": "2026-10-02T19:25:14.853Z",
+    "updated_at": "2026-10-02T19:25:14.853Z"
+  },
+  {
+    "id": 316,
+    "product_id": 79,
+    "user_id": 1313,
+    "user_name": "Ananya Iyer",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it.",
+    "created_at": "2026-09-30T07:17:50.159Z",
+    "updated_at": "2026-09-30T07:17:50.159Z"
+  },
+  {
+    "id": 317,
+    "product_id": 79,
+    "user_id": 1314,
+    "user_name": "Vikram Singh",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. True to size, colour is as shown.",
+    "created_at": "2026-10-31T13:40:55.544Z",
+    "updated_at": "2026-10-31T13:40:55.544Z"
+  },
+  {
+    "id": 318,
+    "product_id": 80,
+    "user_id": 1315,
+    "user_name": "Karan Malhotra",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Looks stylish and the stitching is neat.",
+    "created_at": "2026-11-22T14:25:22.140Z",
+    "updated_at": "2026-11-22T14:25:22.140Z"
+  },
+  {
+    "id": 319,
+    "product_id": 80,
+    "user_id": 1316,
+    "user_name": "Pooja Deshmukh",
+    "rating": 3,
+    "comment": "Decent product, but nothing special. Okay for the price.",
+    "created_at": "2026-10-06T05:56:17.487Z",
+    "updated_at": "2026-10-06T05:56:17.487Z"
+  },
+  {
+    "id": 320,
+    "product_id": 80,
+    "user_id": 1317,
+    "user_name": "Rahul Verma",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Looks stylish and the stitching is neat.",
+    "created_at": "2026-09-28T02:37:41.967Z",
+    "updated_at": "2026-09-28T02:37:41.967Z"
+  },
+  {
+    "id": 321,
+    "product_id": 81,
+    "user_id": 1318,
+    "user_name": "Rahul Verma",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall.",
+    "created_at": "2026-10-13T08:33:49.265Z",
+    "updated_at": "2026-10-13T08:33:49.265Z"
+  },
+  {
+    "id": 322,
+    "product_id": 81,
+    "user_id": 1319,
+    "user_name": "Isha Reddy",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Looks stylish and the stitching is neat.",
+    "created_at": "2026-10-19T19:37:12.014Z",
+    "updated_at": "2026-10-19T19:37:12.014Z"
+  },
+  {
+    "id": 323,
+    "product_id": 81,
+    "user_id": 1320,
+    "user_name": "Siddharth Joshi",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. True to size, colour is as shown.",
+    "created_at": "2026-11-11T15:40:06.735Z",
+    "updated_at": "2026-11-11T15:40:06.735Z"
+  },
+  {
+    "id": 324,
+    "product_id": 81,
+    "user_id": 1321,
+    "user_name": "Meera Pillai",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. True to size, colour is as shown.",
+    "created_at": "2026-11-01T13:56:28.847Z",
+    "updated_at": "2026-11-01T13:56:28.847Z"
+  },
+  {
+    "id": 325,
+    "product_id": 82,
+    "user_id": 1322,
+    "user_name": "Amit Shah",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Looks stylish and the stitching is neat.",
+    "created_at": "2026-10-08T05:06:02.083Z",
+    "updated_at": "2026-10-08T05:06:02.083Z"
+  },
+  {
+    "id": 326,
+    "product_id": 82,
+    "user_id": 1323,
+    "user_name": "Riya Kapoor",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Fits perfectly and the fabric is comfortable.",
+    "created_at": "2026-10-09T08:01:38.233Z",
+    "updated_at": "2026-10-09T08:01:38.233Z"
+  },
+  {
+    "id": 327,
+    "product_id": 82,
+    "user_id": 1324,
+    "user_name": "Manish Yadav",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price!",
+    "created_at": "2026-10-26T08:43:17.540Z",
+    "updated_at": "2026-10-26T08:43:17.540Z"
+  },
+  {
+    "id": 328,
+    "product_id": 82,
+    "user_id": 1325,
+    "user_name": "Tanvi Jain",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Fits perfectly and the fabric is comfortable.",
+    "created_at": "2026-12-05T17:15:06.916Z",
+    "updated_at": "2026-12-05T17:15:06.916Z"
+  },
+  {
+    "id": 329,
+    "product_id": 82,
+    "user_id": 1326,
+    "user_name": "Aarav Sharma",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it.",
+    "created_at": "2026-11-10T11:48:21.744Z",
+    "updated_at": "2026-11-10T11:48:21.744Z"
+  },
+  {
+    "id": 330,
+    "product_id": 83,
+    "user_id": 1327,
+    "user_name": "Isha Reddy",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Looks stylish and the stitching is neat.",
+    "created_at": "2026-11-30T11:44:31.788Z",
+    "updated_at": "2026-11-30T11:44:31.788Z"
+  },
+  {
+    "id": 331,
+    "product_id": 83,
+    "user_id": 1328,
+    "user_name": "Siddharth Joshi",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again.",
+    "created_at": "2026-10-18T07:33:15.310Z",
+    "updated_at": "2026-10-18T07:33:15.310Z"
+  },
+  {
+    "id": 332,
+    "product_id": 83,
+    "user_id": 1329,
+    "user_name": "Meera Pillai",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it.",
+    "created_at": "2026-09-30T20:37:53.576Z",
+    "updated_at": "2026-09-30T20:37:53.576Z"
+  },
+  {
+    "id": 333,
+    "product_id": 83,
+    "user_id": 1330,
+    "user_name": "Aditya Rao",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Looks stylish and the stitching is neat.",
+    "created_at": "2026-10-10T09:04:24.867Z",
+    "updated_at": "2026-10-10T09:04:24.867Z"
+  },
+  {
+    "id": 334,
+    "product_id": 84,
+    "user_id": 1331,
+    "user_name": "Aarav Sharma",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better.",
+    "created_at": "2026-11-20T09:15:56.677Z",
+    "updated_at": "2026-11-20T09:15:56.677Z"
+  },
+  {
+    "id": 335,
+    "product_id": 84,
+    "user_id": 1332,
+    "user_name": "Priya Patel",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. Fits perfectly and the fabric is comfortable.",
+    "created_at": "2026-11-29T01:54:47.047Z",
+    "updated_at": "2026-11-29T01:54:47.047Z"
+  },
+  {
+    "id": 336,
+    "product_id": 84,
+    "user_id": 1333,
+    "user_name": "Rohan Mehta",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Looks stylish and the stitching is neat.",
+    "created_at": "2026-09-25T14:01:57.411Z",
+    "updated_at": "2026-09-25T14:01:57.411Z"
+  },
+  {
+    "id": 337,
+    "product_id": 85,
+    "user_id": 1334,
+    "user_name": "Riya Kapoor",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Fits perfectly and the fabric is comfortable.",
+    "created_at": "2026-12-05T23:09:20.849Z",
+    "updated_at": "2026-12-05T23:09:20.849Z"
+  },
+  {
+    "id": 338,
+    "product_id": 85,
+    "user_id": 1335,
+    "user_name": "Manish Yadav",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Fits perfectly and the fabric is comfortable.",
+    "created_at": "2026-10-13T02:54:30.606Z",
+    "updated_at": "2026-10-13T02:54:30.606Z"
+  },
+  {
+    "id": 339,
+    "product_id": 85,
+    "user_id": 1336,
+    "user_name": "Tanvi Jain",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed.",
+    "created_at": "2026-11-10T12:59:48.752Z",
+    "updated_at": "2026-11-10T12:59:48.752Z"
+  },
+  {
+    "id": 340,
+    "product_id": 85,
+    "user_id": 1337,
+    "user_name": "Aarav Sharma",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Fits perfectly and the fabric is comfortable.",
+    "created_at": "2026-10-05T04:13:53.344Z",
+    "updated_at": "2026-10-05T04:13:53.344Z"
+  },
+  {
+    "id": 341,
+    "product_id": 85,
+    "user_id": 1338,
+    "user_name": "Priya Patel",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-12-05T21:53:42.911Z",
+    "updated_at": "2026-12-05T21:53:42.911Z"
+  },
+  {
+    "id": 342,
+    "product_id": 86,
+    "user_id": 1339,
+    "user_name": "Karan Malhotra",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Sturdy and easy to clean.",
+    "created_at": "2026-10-29T09:04:21.468Z",
+    "updated_at": "2026-10-29T09:04:21.468Z"
+  },
+  {
+    "id": 343,
+    "product_id": 86,
+    "user_id": 1340,
+    "user_name": "Pooja Deshmukh",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Sturdy and easy to clean.",
+    "created_at": "2026-11-03T12:10:53.289Z",
+    "updated_at": "2026-11-03T12:10:53.289Z"
+  },
+  {
+    "id": 344,
+    "product_id": 86,
+    "user_id": 1341,
+    "user_name": "Rahul Verma",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed.",
+    "created_at": "2026-11-21T17:52:10.847Z",
+    "updated_at": "2026-11-21T17:52:10.847Z"
+  },
+  {
+    "id": 345,
+    "product_id": 86,
+    "user_id": 1342,
+    "user_name": "Isha Reddy",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Sturdy and easy to clean.",
+    "created_at": "2026-11-23T16:06:29.451Z",
+    "updated_at": "2026-11-23T16:06:29.451Z"
+  },
+  {
+    "id": 346,
+    "product_id": 86,
+    "user_id": 1343,
+    "user_name": "Siddharth Joshi",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Solid build, useful every day.",
+    "created_at": "2026-12-04T18:44:03.422Z",
+    "updated_at": "2026-12-04T18:44:03.422Z"
+  },
+  {
+    "id": 347,
+    "product_id": 87,
+    "user_id": 1344,
+    "user_name": "Isha Reddy",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Solid build, useful every day.",
+    "created_at": "2026-11-09T09:29:48.892Z",
+    "updated_at": "2026-11-09T09:29:48.892Z"
+  },
+  {
+    "id": 348,
+    "product_id": 87,
+    "user_id": 1345,
+    "user_name": "Siddharth Joshi",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-11-14T17:15:15.211Z",
+    "updated_at": "2026-11-14T17:15:15.211Z"
+  },
+  {
+    "id": 349,
+    "product_id": 87,
+    "user_id": 1346,
+    "user_name": "Meera Pillai",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Solid build, useful every day.",
+    "created_at": "2026-11-07T11:30:09.485Z",
+    "updated_at": "2026-11-07T11:30:09.485Z"
+  },
+  {
+    "id": 350,
+    "product_id": 88,
+    "user_id": 1347,
+    "user_name": "Kavya Menon",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Solid build, useful every day.",
+    "created_at": "2026-11-29T06:56:26.325Z",
+    "updated_at": "2026-11-29T06:56:26.325Z"
+  },
+  {
+    "id": 351,
+    "product_id": 88,
+    "user_id": 1348,
+    "user_name": "Nikhil Bansal",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Looks great in my kitchen.",
+    "created_at": "2026-11-29T00:48:57.602Z",
+    "updated_at": "2026-11-29T00:48:57.602Z"
+  },
+  {
+    "id": 352,
+    "product_id": 88,
+    "user_id": 1349,
+    "user_name": "Divya Chauhan",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Looks great in my kitchen.",
+    "created_at": "2026-10-16T22:56:34.904Z",
+    "updated_at": "2026-10-16T22:56:34.904Z"
+  },
+  {
+    "id": 353,
+    "product_id": 89,
+    "user_id": 1350,
+    "user_name": "Siddharth Joshi",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price.",
+    "created_at": "2026-10-15T10:34:23.648Z",
+    "updated_at": "2026-10-15T10:34:23.648Z"
+  },
+  {
+    "id": 354,
+    "product_id": 89,
+    "user_id": 1351,
+    "user_name": "Meera Pillai",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again.",
+    "created_at": "2026-11-28T22:05:37.937Z",
+    "updated_at": "2026-11-28T22:05:37.937Z"
+  },
+  {
+    "id": 355,
+    "product_id": 89,
+    "user_id": 1352,
+    "user_name": "Aditya Rao",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Sturdy and easy to clean.",
+    "created_at": "2026-09-29T01:33:20.665Z",
+    "updated_at": "2026-09-29T01:33:20.665Z"
+  },
+  {
+    "id": 356,
+    "product_id": 89,
+    "user_id": 1353,
+    "user_name": "Kavya Menon",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Sturdy and easy to clean.",
+    "created_at": "2026-11-20T20:52:26.275Z",
+    "updated_at": "2026-11-20T20:52:26.275Z"
+  },
+  {
+    "id": 357,
+    "product_id": 90,
+    "user_id": 1354,
+    "user_name": "Manish Yadav",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended.",
+    "created_at": "2026-11-17T15:31:11.700Z",
+    "updated_at": "2026-11-17T15:31:11.700Z"
+  },
+  {
+    "id": 358,
+    "product_id": 90,
+    "user_id": 1355,
+    "user_name": "Tanvi Jain",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Sturdy and easy to clean.",
+    "created_at": "2026-10-07T15:34:46.318Z",
+    "updated_at": "2026-10-07T15:34:46.318Z"
+  },
+  {
+    "id": 359,
+    "product_id": 90,
+    "user_id": 1356,
+    "user_name": "Aarav Sharma",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Sturdy and easy to clean.",
+    "created_at": "2026-12-03T04:49:09.675Z",
+    "updated_at": "2026-12-03T04:49:09.675Z"
+  },
+  {
+    "id": 360,
+    "product_id": 91,
+    "user_id": 1357,
+    "user_name": "Siddharth Joshi",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Solid build, useful every day.",
+    "created_at": "2026-11-28T23:21:30.163Z",
+    "updated_at": "2026-11-28T23:21:30.163Z"
+  },
+  {
+    "id": 361,
+    "product_id": 91,
+    "user_id": 1358,
+    "user_name": "Meera Pillai",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Solid build, useful every day.",
+    "created_at": "2026-09-26T04:39:27.402Z",
+    "updated_at": "2026-09-26T04:39:27.402Z"
+  },
+  {
+    "id": 362,
+    "product_id": 91,
+    "user_id": 1359,
+    "user_name": "Aditya Rao",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Solid build, useful every day.",
+    "created_at": "2026-11-05T22:57:40.443Z",
+    "updated_at": "2026-11-05T22:57:40.443Z"
+  },
+  {
+    "id": 363,
+    "product_id": 92,
+    "user_id": 1360,
+    "user_name": "Karan Malhotra",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Looks great in my kitchen.",
+    "created_at": "2026-11-24T05:18:30.025Z",
+    "updated_at": "2026-11-24T05:18:30.025Z"
+  },
+  {
+    "id": 364,
+    "product_id": 92,
+    "user_id": 1361,
+    "user_name": "Pooja Deshmukh",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Solid build, useful every day.",
+    "created_at": "2026-11-12T09:37:38.744Z",
+    "updated_at": "2026-11-12T09:37:38.744Z"
+  },
+  {
+    "id": 365,
+    "product_id": 92,
+    "user_id": 1362,
+    "user_name": "Rahul Verma",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed.",
+    "created_at": "2026-09-27T10:43:06.655Z",
+    "updated_at": "2026-09-27T10:43:06.655Z"
+  },
+  {
+    "id": 366,
+    "product_id": 93,
+    "user_id": 1363,
+    "user_name": "Rahul Verma",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Looks great in my kitchen.",
+    "created_at": "2026-11-26T18:08:58.138Z",
+    "updated_at": "2026-11-26T18:08:58.138Z"
+  },
+  {
+    "id": 367,
+    "product_id": 93,
+    "user_id": 1364,
+    "user_name": "Isha Reddy",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Solid build, useful every day.",
+    "created_at": "2026-09-27T11:26:15.577Z",
+    "updated_at": "2026-09-27T11:26:15.577Z"
+  },
+  {
+    "id": 368,
+    "product_id": 93,
+    "user_id": 1365,
+    "user_name": "Siddharth Joshi",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-10-27T15:15:15.075Z",
+    "updated_at": "2026-10-27T15:15:15.075Z"
+  },
+  {
+    "id": 369,
+    "product_id": 93,
+    "user_id": 1366,
+    "user_name": "Meera Pillai",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed.",
+    "created_at": "2026-11-11T18:40:53.001Z",
+    "updated_at": "2026-11-11T18:40:53.001Z"
+  },
+  {
+    "id": 370,
+    "product_id": 94,
+    "user_id": 1367,
+    "user_name": "Vikram Singh",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again.",
+    "created_at": "2026-10-26T03:12:01.267Z",
+    "updated_at": "2026-10-26T03:12:01.267Z"
+  },
+  {
+    "id": 371,
+    "product_id": 94,
+    "user_id": 1368,
+    "user_name": "Sneha Kulkarni",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Sturdy and easy to clean.",
+    "created_at": "2026-11-02T07:55:41.430Z",
+    "updated_at": "2026-11-02T07:55:41.430Z"
+  },
+  {
+    "id": 372,
+    "product_id": 94,
+    "user_id": 1369,
+    "user_name": "Arjun Nair",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Solid build, useful every day.",
+    "created_at": "2026-12-05T10:24:49.093Z",
+    "updated_at": "2026-12-05T10:24:49.093Z"
+  },
+  {
+    "id": 373,
+    "product_id": 95,
+    "user_id": 1370,
+    "user_name": "Priya Patel",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Looks great in my kitchen.",
+    "created_at": "2026-10-18T23:08:35.430Z",
+    "updated_at": "2026-10-18T23:08:35.430Z"
+  },
+  {
+    "id": 374,
+    "product_id": 95,
+    "user_id": 1371,
+    "user_name": "Rohan Mehta",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-11-11T02:51:07.199Z",
+    "updated_at": "2026-11-11T02:51:07.199Z"
+  },
+  {
+    "id": 375,
+    "product_id": 95,
+    "user_id": 1372,
+    "user_name": "Ananya Iyer",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Solid build, useful every day.",
+    "created_at": "2026-10-09T02:56:13.561Z",
+    "updated_at": "2026-10-09T02:56:13.561Z"
+  },
+  {
+    "id": 376,
+    "product_id": 95,
+    "user_id": 1373,
+    "user_name": "Vikram Singh",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Sturdy and easy to clean.",
+    "created_at": "2026-10-02T04:19:17.760Z",
+    "updated_at": "2026-10-02T04:19:17.760Z"
+  },
+  {
+    "id": 377,
+    "product_id": 96,
+    "user_id": 1374,
+    "user_name": "Priya Patel",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Sturdy and easy to clean.",
+    "created_at": "2026-11-28T20:13:41.183Z",
+    "updated_at": "2026-11-28T20:13:41.183Z"
+  },
+  {
+    "id": 378,
+    "product_id": 96,
+    "user_id": 1375,
+    "user_name": "Rohan Mehta",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Sturdy and easy to clean.",
+    "created_at": "2026-10-13T01:13:33.839Z",
+    "updated_at": "2026-10-13T01:13:33.839Z"
+  },
+  {
+    "id": 379,
+    "product_id": 96,
+    "user_id": 1376,
+    "user_name": "Ananya Iyer",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. Sturdy and easy to clean.",
+    "created_at": "2026-10-21T04:42:06.561Z",
+    "updated_at": "2026-10-21T04:42:06.561Z"
+  },
+  {
+    "id": 380,
+    "product_id": 97,
+    "user_id": 1377,
+    "user_name": "Sneha Kulkarni",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Looks great in my kitchen.",
+    "created_at": "2026-12-01T04:00:22.489Z",
+    "updated_at": "2026-12-01T04:00:22.489Z"
+  },
+  {
+    "id": 381,
+    "product_id": 97,
+    "user_id": 1378,
+    "user_name": "Arjun Nair",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Solid build, useful every day.",
+    "created_at": "2026-10-10T13:20:18.977Z",
+    "updated_at": "2026-10-10T13:20:18.977Z"
+  },
+  {
+    "id": 382,
+    "product_id": 97,
+    "user_id": 1379,
+    "user_name": "Neha Gupta",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall.",
+    "created_at": "2026-11-09T02:54:09.027Z",
+    "updated_at": "2026-11-09T02:54:09.027Z"
+  },
+  {
+    "id": 383,
+    "product_id": 97,
+    "user_id": 1380,
+    "user_name": "Karan Malhotra",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Solid build, useful every day.",
+    "created_at": "2026-10-18T22:26:40.086Z",
+    "updated_at": "2026-10-18T22:26:40.086Z"
+  },
+  {
+    "id": 384,
+    "product_id": 97,
+    "user_id": 1381,
+    "user_name": "Pooja Deshmukh",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall.",
+    "created_at": "2026-10-29T09:22:29.382Z",
+    "updated_at": "2026-10-29T09:22:29.382Z"
+  },
+  {
+    "id": 385,
+    "product_id": 98,
+    "user_id": 1382,
+    "user_name": "Ananya Iyer",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall.",
+    "created_at": "2026-12-02T05:39:22.902Z",
+    "updated_at": "2026-12-02T05:39:22.902Z"
+  },
+  {
+    "id": 386,
+    "product_id": 98,
+    "user_id": 1383,
+    "user_name": "Vikram Singh",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better.",
+    "created_at": "2026-11-18T02:42:43.274Z",
+    "updated_at": "2026-11-18T02:42:43.274Z"
+  },
+  {
+    "id": 387,
+    "product_id": 98,
+    "user_id": 1384,
+    "user_name": "Sneha Kulkarni",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again.",
+    "created_at": "2026-11-24T09:43:29.068Z",
+    "updated_at": "2026-11-24T09:43:29.068Z"
+  },
+  {
+    "id": 388,
+    "product_id": 99,
+    "user_id": 1385,
+    "user_name": "Meera Pillai",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Smooth writing and good paper quality.",
+    "created_at": "2026-12-03T21:41:58.823Z",
+    "updated_at": "2026-12-03T21:41:58.823Z"
+  },
+  {
+    "id": 389,
+    "product_id": 99,
+    "user_id": 1386,
+    "user_name": "Aditya Rao",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed.",
+    "created_at": "2026-10-07T18:08:40.404Z",
+    "updated_at": "2026-10-07T18:08:40.404Z"
+  },
+  {
+    "id": 390,
+    "product_id": 99,
+    "user_id": 1387,
+    "user_name": "Kavya Menon",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Nice finish and good value.",
+    "created_at": "2026-11-15T11:40:26.724Z",
+    "updated_at": "2026-11-15T11:40:26.724Z"
+  },
+  {
+    "id": 391,
+    "product_id": 99,
+    "user_id": 1388,
+    "user_name": "Nikhil Bansal",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Nice finish and good value.",
+    "created_at": "2026-12-01T15:09:00.392Z",
+    "updated_at": "2026-12-01T15:09:00.392Z"
+  },
+  {
+    "id": 392,
+    "product_id": 99,
+    "user_id": 1389,
+    "user_name": "Divya Chauhan",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Smooth writing and good paper quality.",
+    "created_at": "2026-10-04T21:49:55.477Z",
+    "updated_at": "2026-10-04T21:49:55.477Z"
+  },
+  {
+    "id": 393,
+    "product_id": 100,
+    "user_id": 1390,
+    "user_name": "Vikram Singh",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Nice finish and good value.",
+    "created_at": "2026-10-20T19:06:12.873Z",
+    "updated_at": "2026-10-20T19:06:12.873Z"
+  },
+  {
+    "id": 394,
+    "product_id": 100,
+    "user_id": 1391,
+    "user_name": "Sneha Kulkarni",
+    "rating": 3,
+    "comment": "Decent product, but nothing special. Okay for the price.",
+    "created_at": "2026-11-11T20:24:53.720Z",
+    "updated_at": "2026-11-11T20:24:53.720Z"
+  },
+  {
+    "id": 395,
+    "product_id": 100,
+    "user_id": 1392,
+    "user_name": "Arjun Nair",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall.",
+    "created_at": "2026-10-04T12:36:59.385Z",
+    "updated_at": "2026-10-04T12:36:59.385Z"
+  },
+  {
+    "id": 396,
+    "product_id": 100,
+    "user_id": 1393,
+    "user_name": "Neha Gupta",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Smooth writing and good paper quality.",
+    "created_at": "2026-11-28T21:33:32.155Z",
+    "updated_at": "2026-11-28T21:33:32.155Z"
+  },
+  {
+    "id": 397,
+    "product_id": 100,
+    "user_id": 1394,
+    "user_name": "Karan Malhotra",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Great for school and office use.",
+    "created_at": "2026-11-24T07:04:04.293Z",
+    "updated_at": "2026-11-24T07:04:04.293Z"
+  },
+  {
+    "id": 398,
+    "product_id": 101,
+    "user_id": 1395,
+    "user_name": "Neha Gupta",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Smooth writing and good paper quality.",
+    "created_at": "2026-10-22T13:57:11.827Z",
+    "updated_at": "2026-10-22T13:57:11.827Z"
+  },
+  {
+    "id": 399,
+    "product_id": 101,
+    "user_id": 1396,
+    "user_name": "Karan Malhotra",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Smooth writing and good paper quality.",
+    "created_at": "2026-10-03T12:37:52.346Z",
+    "updated_at": "2026-10-03T12:37:52.346Z"
+  },
+  {
+    "id": 400,
+    "product_id": 101,
+    "user_id": 1397,
+    "user_name": "Pooja Deshmukh",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again.",
+    "created_at": "2026-10-23T19:29:21.401Z",
+    "updated_at": "2026-10-23T19:29:21.401Z"
+  },
+  {
+    "id": 401,
+    "product_id": 101,
+    "user_id": 1398,
+    "user_name": "Rahul Verma",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Nice finish and good value.",
+    "created_at": "2026-09-23T03:16:47.914Z",
+    "updated_at": "2026-09-23T03:16:47.914Z"
+  },
+  {
+    "id": 402,
+    "product_id": 102,
+    "user_id": 1399,
+    "user_name": "Amit Shah",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-11-12T23:48:58.598Z",
+    "updated_at": "2026-11-12T23:48:58.598Z"
+  },
+  {
+    "id": 403,
+    "product_id": 102,
+    "user_id": 1400,
+    "user_name": "Riya Kapoor",
+    "rating": 3,
+    "comment": "Average quality. It works, but I expected a little more.",
+    "created_at": "2026-10-01T02:40:16.351Z",
+    "updated_at": "2026-10-01T02:40:16.351Z"
+  },
+  {
+    "id": 404,
+    "product_id": 102,
+    "user_id": 1401,
+    "user_name": "Manish Yadav",
+    "rating": 3,
+    "comment": "Average quality. It works, but I expected a little more.",
+    "created_at": "2026-10-25T13:44:27.755Z",
+    "updated_at": "2026-10-25T13:44:27.755Z"
+  },
+  {
+    "id": 405,
+    "product_id": 103,
+    "user_id": 1402,
+    "user_name": "Tanvi Jain",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Smooth writing and good paper quality.",
+    "created_at": "2026-10-25T06:58:45.544Z",
+    "updated_at": "2026-10-25T06:58:45.544Z"
+  },
+  {
+    "id": 406,
+    "product_id": 103,
+    "user_id": 1403,
+    "user_name": "Aarav Sharma",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Great for school and office use.",
+    "created_at": "2026-10-02T09:12:01.350Z",
+    "updated_at": "2026-10-02T09:12:01.350Z"
+  },
+  {
+    "id": 407,
+    "product_id": 103,
+    "user_id": 1404,
+    "user_name": "Priya Patel",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Nice finish and good value.",
+    "created_at": "2026-10-12T14:26:06.954Z",
+    "updated_at": "2026-10-12T14:26:06.954Z"
+  },
+  {
+    "id": 408,
+    "product_id": 103,
+    "user_id": 1405,
+    "user_name": "Rohan Mehta",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall.",
+    "created_at": "2026-11-17T13:14:42.682Z",
+    "updated_at": "2026-11-17T13:14:42.682Z"
+  },
+  {
+    "id": 409,
+    "product_id": 104,
+    "user_id": 1406,
+    "user_name": "Isha Reddy",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price.",
+    "created_at": "2026-10-10T20:20:58.104Z",
+    "updated_at": "2026-10-10T20:20:58.104Z"
+  },
+  {
+    "id": 410,
+    "product_id": 104,
+    "user_id": 1407,
+    "user_name": "Siddharth Joshi",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Smooth writing and good paper quality.",
+    "created_at": "2026-11-19T18:27:03.615Z",
+    "updated_at": "2026-11-19T18:27:03.615Z"
+  },
+  {
+    "id": 411,
+    "product_id": 104,
+    "user_id": 1408,
+    "user_name": "Meera Pillai",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Nice finish and good value.",
+    "created_at": "2026-10-02T10:02:23.386Z",
+    "updated_at": "2026-10-02T10:02:23.386Z"
+  },
+  {
+    "id": 412,
+    "product_id": 105,
+    "user_id": 1409,
+    "user_name": "Neha Gupta",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-11-27T19:44:54.003Z",
+    "updated_at": "2026-11-27T19:44:54.003Z"
+  },
+  {
+    "id": 413,
+    "product_id": 105,
+    "user_id": 1410,
+    "user_name": "Karan Malhotra",
+    "rating": 3,
+    "comment": "Average quality. It works, but I expected a little more.",
+    "created_at": "2026-11-13T08:33:27.622Z",
+    "updated_at": "2026-11-13T08:33:27.622Z"
+  },
+  {
+    "id": 414,
+    "product_id": 105,
+    "user_id": 1411,
+    "user_name": "Pooja Deshmukh",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall.",
+    "created_at": "2026-10-04T12:15:48.457Z",
+    "updated_at": "2026-10-04T12:15:48.457Z"
+  },
+  {
+    "id": 415,
+    "product_id": 105,
+    "user_id": 1412,
+    "user_name": "Rahul Verma",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Smooth writing and good paper quality.",
+    "created_at": "2026-11-18T09:23:20.919Z",
+    "updated_at": "2026-11-18T09:23:20.919Z"
+  },
+  {
+    "id": 416,
+    "product_id": 105,
+    "user_id": 1413,
+    "user_name": "Isha Reddy",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better.",
+    "created_at": "2026-12-03T19:35:00.524Z",
+    "updated_at": "2026-12-03T19:35:00.524Z"
+  },
+  {
+    "id": 417,
+    "product_id": 106,
+    "user_id": 1414,
+    "user_name": "Riya Kapoor",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Nice finish and good value.",
+    "created_at": "2026-11-01T08:30:24.171Z",
+    "updated_at": "2026-11-01T08:30:24.171Z"
+  },
+  {
+    "id": 418,
+    "product_id": 106,
+    "user_id": 1415,
+    "user_name": "Manish Yadav",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed.",
+    "created_at": "2026-10-23T18:45:38.690Z",
+    "updated_at": "2026-10-23T18:45:38.690Z"
+  },
+  {
+    "id": 419,
+    "product_id": 106,
+    "user_id": 1416,
+    "user_name": "Tanvi Jain",
+    "rating": 3,
+    "comment": "Decent product, but nothing special. Okay for the price.",
+    "created_at": "2026-10-17T08:26:55.899Z",
+    "updated_at": "2026-10-17T08:26:55.899Z"
+  },
+  {
+    "id": 420,
+    "product_id": 106,
+    "user_id": 1417,
+    "user_name": "Aarav Sharma",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall.",
+    "created_at": "2026-11-28T03:14:13.676Z",
+    "updated_at": "2026-11-28T03:14:13.676Z"
+  },
+  {
+    "id": 421,
+    "product_id": 107,
+    "user_id": 1418,
+    "user_name": "Karan Malhotra",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. Nice finish and good value.",
+    "created_at": "2026-10-20T23:01:23.939Z",
+    "updated_at": "2026-10-20T23:01:23.939Z"
+  },
+  {
+    "id": 422,
+    "product_id": 107,
+    "user_id": 1419,
+    "user_name": "Pooja Deshmukh",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Smooth writing and good paper quality.",
+    "created_at": "2026-10-13T15:55:12.233Z",
+    "updated_at": "2026-10-13T15:55:12.233Z"
+  },
+  {
+    "id": 423,
+    "product_id": 107,
+    "user_id": 1420,
+    "user_name": "Rahul Verma",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-12-01T22:56:46.491Z",
+    "updated_at": "2026-12-01T22:56:46.491Z"
+  },
+  {
+    "id": 424,
+    "product_id": 108,
+    "user_id": 1421,
+    "user_name": "Rahul Verma",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended.",
+    "created_at": "2026-10-25T16:38:29.668Z",
+    "updated_at": "2026-10-25T16:38:29.668Z"
+  },
+  {
+    "id": 425,
+    "product_id": 108,
+    "user_id": 1422,
+    "user_name": "Isha Reddy",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. Great for school and office use.",
+    "created_at": "2026-11-17T22:17:36.937Z",
+    "updated_at": "2026-11-17T22:17:36.937Z"
+  },
+  {
+    "id": 426,
+    "product_id": 108,
+    "user_id": 1423,
+    "user_name": "Siddharth Joshi",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Great for school and office use.",
+    "created_at": "2026-10-23T21:41:20.658Z",
+    "updated_at": "2026-10-23T21:41:20.658Z"
+  },
+  {
+    "id": 427,
+    "product_id": 108,
+    "user_id": 1424,
+    "user_name": "Meera Pillai",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Nice finish and good value.",
+    "created_at": "2026-11-28T04:40:05.975Z",
+    "updated_at": "2026-11-28T04:40:05.975Z"
+  },
+  {
+    "id": 428,
+    "product_id": 109,
+    "user_id": 1425,
+    "user_name": "Tanvi Jain",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Great for school and office use.",
+    "created_at": "2026-10-15T09:00:04.709Z",
+    "updated_at": "2026-10-15T09:00:04.709Z"
+  },
+  {
+    "id": 429,
+    "product_id": 109,
+    "user_id": 1426,
+    "user_name": "Aarav Sharma",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed.",
+    "created_at": "2026-09-28T21:56:00.746Z",
+    "updated_at": "2026-09-28T21:56:00.746Z"
+  },
+  {
+    "id": 430,
+    "product_id": 109,
+    "user_id": 1427,
+    "user_name": "Priya Patel",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed.",
+    "created_at": "2026-10-20T00:31:12.022Z",
+    "updated_at": "2026-10-20T00:31:12.022Z"
+  },
+  {
+    "id": 431,
+    "product_id": 110,
+    "user_id": 1428,
+    "user_name": "Nikhil Bansal",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again.",
+    "created_at": "2026-10-07T14:07:15.607Z",
+    "updated_at": "2026-10-07T14:07:15.607Z"
+  },
+  {
+    "id": 432,
+    "product_id": 110,
+    "user_id": 1429,
+    "user_name": "Divya Chauhan",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. My kids love playing with it.",
+    "created_at": "2026-10-05T08:26:16.130Z",
+    "updated_at": "2026-10-05T08:26:16.130Z"
+  },
+  {
+    "id": 433,
+    "product_id": 110,
+    "user_id": 1430,
+    "user_name": "Amit Shah",
+    "rating": 3,
+    "comment": "Decent product, but nothing special. Okay for the price.",
+    "created_at": "2026-10-04T22:20:04.330Z",
+    "updated_at": "2026-10-04T22:20:04.330Z"
+  },
+  {
+    "id": 434,
+    "product_id": 110,
+    "user_id": 1431,
+    "user_name": "Riya Kapoor",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Great gift idea.",
+    "created_at": "2026-11-18T12:03:36.656Z",
+    "updated_at": "2026-11-18T12:03:36.656Z"
+  },
+  {
+    "id": 435,
+    "product_id": 110,
+    "user_id": 1432,
+    "user_name": "Manish Yadav",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. My kids love playing with it.",
+    "created_at": "2026-10-30T00:36:33.106Z",
+    "updated_at": "2026-10-30T00:36:33.106Z"
+  },
+  {
+    "id": 436,
+    "product_id": 111,
+    "user_id": 1433,
+    "user_name": "Ananya Iyer",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better.",
+    "created_at": "2026-10-11T07:06:49.407Z",
+    "updated_at": "2026-10-11T07:06:49.407Z"
+  },
+  {
+    "id": 437,
+    "product_id": 111,
+    "user_id": 1434,
+    "user_name": "Vikram Singh",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Great gift idea.",
+    "created_at": "2026-11-19T13:49:17.388Z",
+    "updated_at": "2026-11-19T13:49:17.388Z"
+  },
+  {
+    "id": 438,
+    "product_id": 111,
+    "user_id": 1435,
+    "user_name": "Sneha Kulkarni",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better.",
+    "created_at": "2026-11-28T03:27:38.049Z",
+    "updated_at": "2026-11-28T03:27:38.049Z"
+  },
+  {
+    "id": 439,
+    "product_id": 112,
+    "user_id": 1436,
+    "user_name": "Isha Reddy",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-10-26T08:00:45.661Z",
+    "updated_at": "2026-10-26T08:00:45.661Z"
+  },
+  {
+    "id": 440,
+    "product_id": 112,
+    "user_id": 1437,
+    "user_name": "Siddharth Joshi",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. My kids love playing with it.",
+    "created_at": "2026-10-03T09:42:18.140Z",
+    "updated_at": "2026-10-03T09:42:18.140Z"
+  },
+  {
+    "id": 441,
+    "product_id": 112,
+    "user_id": 1438,
+    "user_name": "Meera Pillai",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. Great gift idea.",
+    "created_at": "2026-10-27T22:04:02.369Z",
+    "updated_at": "2026-10-27T22:04:02.369Z"
+  },
+  {
+    "id": 442,
+    "product_id": 112,
+    "user_id": 1439,
+    "user_name": "Aditya Rao",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. My kids love playing with it.",
+    "created_at": "2026-11-28T23:16:55.198Z",
+    "updated_at": "2026-11-28T23:16:55.198Z"
+  },
+  {
+    "id": 443,
+    "product_id": 112,
+    "user_id": 1440,
+    "user_name": "Kavya Menon",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Great gift idea.",
+    "created_at": "2026-11-12T12:53:36.580Z",
+    "updated_at": "2026-11-12T12:53:36.580Z"
+  },
+  {
+    "id": 444,
+    "product_id": 113,
+    "user_id": 1441,
+    "user_name": "Karan Malhotra",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Great gift idea.",
+    "created_at": "2026-11-22T16:59:34.658Z",
+    "updated_at": "2026-11-22T16:59:34.658Z"
+  },
+  {
+    "id": 445,
+    "product_id": 113,
+    "user_id": 1442,
+    "user_name": "Pooja Deshmukh",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall.",
+    "created_at": "2026-11-09T18:54:26.130Z",
+    "updated_at": "2026-11-09T18:54:26.130Z"
+  },
+  {
+    "id": 446,
+    "product_id": 113,
+    "user_id": 1443,
+    "user_name": "Rahul Verma",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-10-27T18:13:04.020Z",
+    "updated_at": "2026-10-27T18:13:04.020Z"
+  },
+  {
+    "id": 447,
+    "product_id": 113,
+    "user_id": 1444,
+    "user_name": "Isha Reddy",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-11-25T12:11:30.794Z",
+    "updated_at": "2026-11-25T12:11:30.794Z"
+  },
+  {
+    "id": 448,
+    "product_id": 113,
+    "user_id": 1445,
+    "user_name": "Siddharth Joshi",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Great gift idea.",
+    "created_at": "2026-09-29T23:36:10.566Z",
+    "updated_at": "2026-09-29T23:36:10.566Z"
+  },
+  {
+    "id": 449,
+    "product_id": 114,
+    "user_id": 1446,
+    "user_name": "Aditya Rao",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Safe materials and well made.",
+    "created_at": "2026-10-07T20:13:14.573Z",
+    "updated_at": "2026-10-07T20:13:14.573Z"
+  },
+  {
+    "id": 450,
+    "product_id": 114,
+    "user_id": 1447,
+    "user_name": "Kavya Menon",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-11-27T14:49:33.840Z",
+    "updated_at": "2026-11-27T14:49:33.840Z"
+  },
+  {
+    "id": 451,
+    "product_id": 114,
+    "user_id": 1448,
+    "user_name": "Nikhil Bansal",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Safe materials and well made.",
+    "created_at": "2026-09-30T03:12:27.626Z",
+    "updated_at": "2026-09-30T03:12:27.626Z"
+  },
+  {
+    "id": 452,
+    "product_id": 114,
+    "user_id": 1449,
+    "user_name": "Divya Chauhan",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Safe materials and well made.",
+    "created_at": "2026-10-11T06:41:22.010Z",
+    "updated_at": "2026-10-11T06:41:22.010Z"
+  },
+  {
+    "id": 453,
+    "product_id": 115,
+    "user_id": 1450,
+    "user_name": "Kavya Menon",
+    "rating": 3,
+    "comment": "Decent product, but nothing special. Okay for the price.",
+    "created_at": "2026-10-08T16:13:32.393Z",
+    "updated_at": "2026-10-08T16:13:32.393Z"
+  },
+  {
+    "id": 454,
+    "product_id": 115,
+    "user_id": 1451,
+    "user_name": "Nikhil Bansal",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. My kids love playing with it.",
+    "created_at": "2026-10-25T11:50:59.246Z",
+    "updated_at": "2026-10-25T11:50:59.246Z"
+  },
+  {
+    "id": 455,
+    "product_id": 115,
+    "user_id": 1452,
+    "user_name": "Divya Chauhan",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Safe materials and well made.",
+    "created_at": "2026-11-12T11:00:52.165Z",
+    "updated_at": "2026-11-12T11:00:52.165Z"
+  },
+  {
+    "id": 456,
+    "product_id": 115,
+    "user_id": 1453,
+    "user_name": "Amit Shah",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Great gift idea.",
+    "created_at": "2026-11-15T16:57:06.295Z",
+    "updated_at": "2026-11-15T16:57:06.295Z"
+  },
+  {
+    "id": 457,
+    "product_id": 116,
+    "user_id": 1454,
+    "user_name": "Rohan Mehta",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. My kids love playing with it.",
+    "created_at": "2026-10-19T16:56:17.201Z",
+    "updated_at": "2026-10-19T16:56:17.201Z"
+  },
+  {
+    "id": 458,
+    "product_id": 116,
+    "user_id": 1455,
+    "user_name": "Ananya Iyer",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! My kids love playing with it.",
+    "created_at": "2026-11-19T05:58:32.803Z",
+    "updated_at": "2026-11-19T05:58:32.803Z"
+  },
+  {
+    "id": 459,
+    "product_id": 116,
+    "user_id": 1456,
+    "user_name": "Vikram Singh",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Safe materials and well made.",
+    "created_at": "2026-10-17T07:31:06.765Z",
+    "updated_at": "2026-10-17T07:31:06.765Z"
+  },
+  {
+    "id": 460,
+    "product_id": 116,
+    "user_id": 1457,
+    "user_name": "Sneha Kulkarni",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Great gift idea.",
+    "created_at": "2026-10-03T21:07:59.642Z",
+    "updated_at": "2026-10-03T21:07:59.642Z"
+  },
+  {
+    "id": 461,
+    "product_id": 116,
+    "user_id": 1458,
+    "user_name": "Arjun Nair",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again.",
+    "created_at": "2026-11-06T00:31:20.507Z",
+    "updated_at": "2026-11-06T00:31:20.507Z"
+  },
+  {
+    "id": 462,
+    "product_id": 117,
+    "user_id": 1459,
+    "user_name": "Siddharth Joshi",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Great gift idea.",
+    "created_at": "2026-11-02T19:21:07.473Z",
+    "updated_at": "2026-11-02T19:21:07.473Z"
+  },
+  {
+    "id": 463,
+    "product_id": 117,
+    "user_id": 1460,
+    "user_name": "Meera Pillai",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Safe materials and well made.",
+    "created_at": "2026-10-29T22:58:03.896Z",
+    "updated_at": "2026-10-29T22:58:03.896Z"
+  },
+  {
+    "id": 464,
+    "product_id": 117,
+    "user_id": 1461,
+    "user_name": "Aditya Rao",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again.",
+    "created_at": "2026-11-05T05:56:24.666Z",
+    "updated_at": "2026-11-05T05:56:24.666Z"
+  },
+  {
+    "id": 465,
+    "product_id": 117,
+    "user_id": 1462,
+    "user_name": "Kavya Menon",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Great gift idea.",
+    "created_at": "2026-10-05T21:49:48.483Z",
+    "updated_at": "2026-10-05T21:49:48.483Z"
+  },
+  {
+    "id": 466,
+    "product_id": 118,
+    "user_id": 1463,
+    "user_name": "Tanvi Jain",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. My kids love playing with it.",
+    "created_at": "2026-11-11T07:18:45.346Z",
+    "updated_at": "2026-11-11T07:18:45.346Z"
+  },
+  {
+    "id": 467,
+    "product_id": 118,
+    "user_id": 1464,
+    "user_name": "Aarav Sharma",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. My kids love playing with it.",
+    "created_at": "2026-10-25T08:08:25.712Z",
+    "updated_at": "2026-10-25T08:08:25.712Z"
+  },
+  {
+    "id": 468,
+    "product_id": 118,
+    "user_id": 1465,
+    "user_name": "Priya Patel",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Great gift idea.",
+    "created_at": "2026-11-04T04:47:26.592Z",
+    "updated_at": "2026-11-04T04:47:26.592Z"
+  },
+  {
+    "id": 469,
+    "product_id": 119,
+    "user_id": 1466,
+    "user_name": "Tanvi Jain",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed.",
+    "created_at": "2026-10-24T15:52:19.497Z",
+    "updated_at": "2026-10-24T15:52:19.497Z"
+  },
+  {
+    "id": 470,
+    "product_id": 119,
+    "user_id": 1467,
+    "user_name": "Aarav Sharma",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. My kids love playing with it.",
+    "created_at": "2026-11-10T16:39:54.950Z",
+    "updated_at": "2026-11-10T16:39:54.950Z"
+  },
+  {
+    "id": 471,
+    "product_id": 119,
+    "user_id": 1468,
+    "user_name": "Priya Patel",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price!",
+    "created_at": "2026-10-04T17:23:46.839Z",
+    "updated_at": "2026-10-04T17:23:46.839Z"
+  },
+  {
+    "id": 472,
+    "product_id": 119,
+    "user_id": 1469,
+    "user_name": "Rohan Mehta",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. My kids love playing with it.",
+    "created_at": "2026-11-07T09:21:02.790Z",
+    "updated_at": "2026-11-07T09:21:02.790Z"
+  },
+  {
+    "id": 473,
+    "product_id": 119,
+    "user_id": 1470,
+    "user_name": "Ananya Iyer",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again.",
+    "created_at": "2026-11-15T15:16:28.621Z",
+    "updated_at": "2026-11-15T15:16:28.621Z"
+  },
+  {
+    "id": 474,
+    "product_id": 120,
+    "user_id": 1471,
+    "user_name": "Neha Gupta",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. My kids love playing with it.",
+    "created_at": "2026-11-03T01:42:46.042Z",
+    "updated_at": "2026-11-03T01:42:46.042Z"
+  },
+  {
+    "id": 475,
+    "product_id": 120,
+    "user_id": 1472,
+    "user_name": "Karan Malhotra",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price!",
+    "created_at": "2026-10-10T19:57:48.313Z",
+    "updated_at": "2026-10-10T19:57:48.313Z"
+  },
+  {
+    "id": 476,
+    "product_id": 120,
+    "user_id": 1473,
+    "user_name": "Pooja Deshmukh",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. My kids love playing with it.",
+    "created_at": "2026-11-03T09:48:18.427Z",
+    "updated_at": "2026-11-03T09:48:18.427Z"
+  },
+  {
+    "id": 477,
+    "product_id": 121,
+    "user_id": 1474,
+    "user_name": "Tanvi Jain",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-11-25T13:15:52.513Z",
+    "updated_at": "2026-11-25T13:15:52.513Z"
+  },
+  {
+    "id": 478,
+    "product_id": 121,
+    "user_id": 1475,
+    "user_name": "Aarav Sharma",
+    "rating": 3,
+    "comment": "Average quality. It works, but I expected a little more.",
+    "created_at": "2026-10-30T10:39:09.702Z",
+    "updated_at": "2026-10-30T10:39:09.702Z"
+  },
+  {
+    "id": 479,
+    "product_id": 121,
+    "user_id": 1476,
+    "user_name": "Priya Patel",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-10-02T01:48:35.005Z",
+    "updated_at": "2026-10-02T01:48:35.005Z"
+  },
+  {
+    "id": 480,
+    "product_id": 121,
+    "user_id": 1477,
+    "user_name": "Rohan Mehta",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! My kids love playing with it.",
+    "created_at": "2026-09-29T09:32:34.089Z",
+    "updated_at": "2026-09-29T09:32:34.089Z"
+  },
+  {
+    "id": 481,
+    "product_id": 122,
+    "user_id": 1478,
+    "user_name": "Kavya Menon",
+    "rating": 5,
+    "comment": "Very happy with this purchase. Fast delivery and well packed. Helps my daily workout a lot.",
+    "created_at": "2026-11-29T22:44:41.266Z",
+    "updated_at": "2026-11-29T22:44:41.266Z"
+  },
+  {
+    "id": 482,
+    "product_id": 122,
+    "user_id": 1479,
+    "user_name": "Nikhil Bansal",
+    "rating": 3,
+    "comment": "Average quality. It works, but I expected a little more.",
+    "created_at": "2026-10-16T22:26:37.126Z",
+    "updated_at": "2026-10-16T22:26:37.126Z"
+  },
+  {
+    "id": 483,
+    "product_id": 122,
+    "user_id": 1480,
+    "user_name": "Divya Chauhan",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again.",
+    "created_at": "2026-11-07T20:19:42.735Z",
+    "updated_at": "2026-11-07T20:19:42.735Z"
+  },
+  {
+    "id": 484,
+    "product_id": 122,
+    "user_id": 1481,
+    "user_name": "Amit Shah",
+    "rating": 3,
+    "comment": "Decent product, but nothing special. Okay for the price.",
+    "created_at": "2026-11-28T23:10:58.794Z",
+    "updated_at": "2026-11-28T23:10:58.794Z"
+  },
+  {
+    "id": 485,
+    "product_id": 123,
+    "user_id": 1482,
+    "user_name": "Kavya Menon",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again.",
+    "created_at": "2026-10-20T18:55:49.854Z",
+    "updated_at": "2026-10-20T18:55:49.854Z"
+  },
+  {
+    "id": 486,
+    "product_id": 123,
+    "user_id": 1483,
+    "user_name": "Nikhil Bansal",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Helps my daily workout a lot.",
+    "created_at": "2026-11-16T14:18:48.839Z",
+    "updated_at": "2026-11-16T14:18:48.839Z"
+  },
+  {
+    "id": 487,
+    "product_id": 123,
+    "user_id": 1484,
+    "user_name": "Divya Chauhan",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Good grip and durable.",
+    "created_at": "2026-12-02T15:55:38.616Z",
+    "updated_at": "2026-12-02T15:55:38.616Z"
+  },
+  {
+    "id": 488,
+    "product_id": 123,
+    "user_id": 1485,
+    "user_name": "Amit Shah",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again.",
+    "created_at": "2026-10-09T19:38:02.976Z",
+    "updated_at": "2026-10-09T19:38:02.976Z"
+  },
+  {
+    "id": 489,
+    "product_id": 123,
+    "user_id": 1486,
+    "user_name": "Riya Kapoor",
+    "rating": 3,
+    "comment": "Average quality. It works, but I expected a little more.",
+    "created_at": "2026-09-28T03:26:04.470Z",
+    "updated_at": "2026-09-28T03:26:04.470Z"
+  },
+  {
+    "id": 490,
+    "product_id": 124,
+    "user_id": 1487,
+    "user_name": "Amit Shah",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-11-11T03:11:20.450Z",
+    "updated_at": "2026-11-11T03:11:20.450Z"
+  },
+  {
+    "id": 491,
+    "product_id": 124,
+    "user_id": 1488,
+    "user_name": "Riya Kapoor",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Good grip and durable.",
+    "created_at": "2026-09-23T14:52:05.907Z",
+    "updated_at": "2026-09-23T14:52:05.907Z"
+  },
+  {
+    "id": 492,
+    "product_id": 124,
+    "user_id": 1489,
+    "user_name": "Manish Yadav",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall. Helps my daily workout a lot.",
+    "created_at": "2026-11-13T19:17:12.835Z",
+    "updated_at": "2026-11-13T19:17:12.835Z"
+  },
+  {
+    "id": 493,
+    "product_id": 125,
+    "user_id": 1490,
+    "user_name": "Arjun Nair",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Helps my daily workout a lot.",
+    "created_at": "2026-10-02T14:34:32.697Z",
+    "updated_at": "2026-10-02T14:34:32.697Z"
+  },
+  {
+    "id": 494,
+    "product_id": 125,
+    "user_id": 1491,
+    "user_name": "Neha Gupta",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Solid quality for the price.",
+    "created_at": "2026-10-25T02:11:42.779Z",
+    "updated_at": "2026-10-25T02:11:42.779Z"
+  },
+  {
+    "id": 495,
+    "product_id": 125,
+    "user_id": 1492,
+    "user_name": "Karan Malhotra",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Solid quality for the price.",
+    "created_at": "2026-12-01T03:40:02.844Z",
+    "updated_at": "2026-12-01T03:40:02.844Z"
+  },
+  {
+    "id": 496,
+    "product_id": 126,
+    "user_id": 1493,
+    "user_name": "Nikhil Bansal",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again.",
+    "created_at": "2026-10-19T00:22:44.588Z",
+    "updated_at": "2026-10-19T00:22:44.588Z"
+  },
+  {
+    "id": 497,
+    "product_id": 126,
+    "user_id": 1494,
+    "user_name": "Divya Chauhan",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better.",
+    "created_at": "2026-10-14T04:18:48.753Z",
+    "updated_at": "2026-10-14T04:18:48.753Z"
+  },
+  {
+    "id": 498,
+    "product_id": 126,
+    "user_id": 1495,
+    "user_name": "Amit Shah",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Good grip and durable.",
+    "created_at": "2026-11-26T06:42:37.200Z",
+    "updated_at": "2026-11-26T06:42:37.200Z"
+  },
+  {
+    "id": 499,
+    "product_id": 127,
+    "user_id": 1496,
+    "user_name": "Arjun Nair",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Good grip and durable.",
+    "created_at": "2026-10-29T23:42:22.925Z",
+    "updated_at": "2026-10-29T23:42:22.925Z"
+  },
+  {
+    "id": 500,
+    "product_id": 127,
+    "user_id": 1497,
+    "user_name": "Neha Gupta",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again.",
+    "created_at": "2026-10-27T19:57:22.700Z",
+    "updated_at": "2026-10-27T19:57:22.700Z"
+  },
+  {
+    "id": 501,
+    "product_id": 127,
+    "user_id": 1498,
+    "user_name": "Karan Malhotra",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Good grip and durable.",
+    "created_at": "2026-11-16T18:54:03.877Z",
+    "updated_at": "2026-11-16T18:54:03.877Z"
+  },
+  {
+    "id": 502,
+    "product_id": 127,
+    "user_id": 1499,
+    "user_name": "Pooja Deshmukh",
+    "rating": 4,
+    "comment": "Nice product, delivered on time. Recommended. Solid quality for the price.",
+    "created_at": "2026-12-01T07:00:33.033Z",
+    "updated_at": "2026-12-01T07:00:33.033Z"
+  },
+  {
+    "id": 503,
+    "product_id": 127,
+    "user_id": 1500,
+    "user_name": "Rahul Verma",
+    "rating": 3,
+    "comment": "Decent product, but nothing special. Okay for the price.",
+    "created_at": "2026-10-18T05:37:15.327Z",
+    "updated_at": "2026-10-18T05:37:15.327Z"
+  },
+  {
+    "id": 504,
+    "product_id": 128,
+    "user_id": 1501,
+    "user_name": "Neha Gupta",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-10-23T21:18:30.045Z",
+    "updated_at": "2026-10-23T21:18:30.045Z"
+  },
+  {
+    "id": 505,
+    "product_id": 128,
+    "user_id": 1502,
+    "user_name": "Karan Malhotra",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-10-13T23:29:40.334Z",
+    "updated_at": "2026-10-13T23:29:40.334Z"
+  },
+  {
+    "id": 506,
+    "product_id": 128,
+    "user_id": 1503,
+    "user_name": "Pooja Deshmukh",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Solid quality for the price.",
+    "created_at": "2026-10-02T23:26:26.315Z",
+    "updated_at": "2026-10-02T23:26:26.315Z"
+  },
+  {
+    "id": 507,
+    "product_id": 128,
+    "user_id": 1504,
+    "user_name": "Rahul Verma",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again.",
+    "created_at": "2026-10-03T06:48:31.656Z",
+    "updated_at": "2026-10-03T06:48:31.656Z"
+  },
+  {
+    "id": 508,
+    "product_id": 128,
+    "user_id": 1505,
+    "user_name": "Isha Reddy",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-11-12T05:52:57.336Z",
+    "updated_at": "2026-11-12T05:52:57.336Z"
+  },
+  {
+    "id": 509,
+    "product_id": 129,
+    "user_id": 1506,
+    "user_name": "Kavya Menon",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Solid quality for the price.",
+    "created_at": "2026-11-08T09:59:16.077Z",
+    "updated_at": "2026-11-08T09:59:16.077Z"
+  },
+  {
+    "id": 510,
+    "product_id": 129,
+    "user_id": 1507,
+    "user_name": "Nikhil Bansal",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Solid quality for the price.",
+    "created_at": "2026-11-27T19:33:02.691Z",
+    "updated_at": "2026-11-27T19:33:02.691Z"
+  },
+  {
+    "id": 511,
+    "product_id": 129,
+    "user_id": 1508,
+    "user_name": "Divya Chauhan",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. Helps my daily workout a lot.",
+    "created_at": "2026-10-19T02:25:50.790Z",
+    "updated_at": "2026-10-19T02:25:50.790Z"
+  },
+  {
+    "id": 512,
+    "product_id": 129,
+    "user_id": 1509,
+    "user_name": "Amit Shah",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall.",
+    "created_at": "2026-11-23T08:20:14.611Z",
+    "updated_at": "2026-11-23T08:20:14.611Z"
+  },
+  {
+    "id": 513,
+    "product_id": 130,
+    "user_id": 1510,
+    "user_name": "Kavya Menon",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Solid quality for the price.",
+    "created_at": "2026-10-21T21:49:40.396Z",
+    "updated_at": "2026-10-21T21:49:40.396Z"
+  },
+  {
+    "id": 514,
+    "product_id": 130,
+    "user_id": 1511,
+    "user_name": "Nikhil Bansal",
+    "rating": 4,
+    "comment": "Pretty good, does the job. Would buy again. Helps my daily workout a lot.",
+    "created_at": "2026-10-14T12:32:51.947Z",
+    "updated_at": "2026-10-14T12:32:51.947Z"
+  },
+  {
+    "id": 515,
+    "product_id": 130,
+    "user_id": 1512,
+    "user_name": "Divya Chauhan",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better.",
+    "created_at": "2026-10-19T05:12:22.153Z",
+    "updated_at": "2026-10-19T05:12:22.153Z"
+  },
+  {
+    "id": 516,
+    "product_id": 130,
+    "user_id": 1513,
+    "user_name": "Amit Shah",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Helps my daily workout a lot.",
+    "created_at": "2026-10-17T03:55:39.469Z",
+    "updated_at": "2026-10-17T03:55:39.469Z"
+  },
+  {
+    "id": 517,
+    "product_id": 130,
+    "user_id": 1514,
+    "user_name": "Riya Kapoor",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again.",
+    "created_at": "2026-11-05T17:42:37.915Z",
+    "updated_at": "2026-11-05T17:42:37.915Z"
+  },
+  {
+    "id": 518,
+    "product_id": 131,
+    "user_id": 1515,
+    "user_name": "Aarav Sharma",
+    "rating": 5,
+    "comment": "Perfect. My whole family loves it. Good grip and durable.",
+    "created_at": "2026-11-16T11:17:04.102Z",
+    "updated_at": "2026-11-16T11:17:04.102Z"
+  },
+  {
+    "id": 519,
+    "product_id": 131,
+    "user_id": 1516,
+    "user_name": "Priya Patel",
+    "rating": 3,
+    "comment": "Average quality. It works, but I expected a little more.",
+    "created_at": "2026-11-26T08:11:01.996Z",
+    "updated_at": "2026-11-26T08:11:01.996Z"
+  },
+  {
+    "id": 520,
+    "product_id": 131,
+    "user_id": 1517,
+    "user_name": "Rohan Mehta",
+    "rating": 3,
+    "comment": "Average quality. It works, but I expected a little more.",
+    "created_at": "2026-09-27T13:01:40.637Z",
+    "updated_at": "2026-09-27T13:01:40.637Z"
+  },
+  {
+    "id": 521,
+    "product_id": 131,
+    "user_id": 1518,
+    "user_name": "Ananya Iyer",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better.",
+    "created_at": "2026-09-23T11:00:22.929Z",
+    "updated_at": "2026-09-23T11:00:22.929Z"
+  },
+  {
+    "id": 522,
+    "product_id": 131,
+    "user_id": 1519,
+    "user_name": "Vikram Singh",
+    "rating": 4,
+    "comment": "Works well and looks good. Happy with it overall.",
+    "created_at": "2026-12-03T23:08:48.447Z",
+    "updated_at": "2026-12-03T23:08:48.447Z"
+  },
+  {
+    "id": 523,
+    "product_id": 132,
+    "user_id": 1520,
+    "user_name": "Rohan Mehta",
+    "rating": 3,
+    "comment": "Average quality. It works, but I expected a little more.",
+    "created_at": "2026-09-26T01:09:13.015Z",
+    "updated_at": "2026-09-26T01:09:13.015Z"
+  },
+  {
+    "id": 524,
+    "product_id": 132,
+    "user_id": 1521,
+    "user_name": "Ananya Iyer",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better.",
+    "created_at": "2026-10-10T14:08:57.442Z",
+    "updated_at": "2026-10-10T14:08:57.442Z"
+  },
+  {
+    "id": 525,
+    "product_id": 132,
+    "user_id": 1522,
+    "user_name": "Vikram Singh",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price! Helps my daily workout a lot.",
+    "created_at": "2026-10-04T17:53:36.140Z",
+    "updated_at": "2026-10-04T17:53:36.140Z"
+  },
+  {
+    "id": 526,
+    "product_id": 132,
+    "user_id": 1523,
+    "user_name": "Sneha Kulkarni",
+    "rating": 2,
+    "comment": "Not as good as expected. Quality could be improved.",
+    "created_at": "2026-11-23T06:06:49.506Z",
+    "updated_at": "2026-11-23T06:06:49.506Z"
+  },
+  {
+    "id": 527,
+    "product_id": 133,
+    "user_id": 1524,
+    "user_name": "Tanvi Jain",
+    "rating": 5,
+    "comment": "Great product, will definitely buy again. Solid quality for the price.",
+    "created_at": "2026-10-30T12:24:30.871Z",
+    "updated_at": "2026-10-30T12:24:30.871Z"
+  },
+  {
+    "id": 528,
+    "product_id": 133,
+    "user_id": 1525,
+    "user_name": "Aarav Sharma",
+    "rating": 5,
+    "comment": "Superb! Better than what I expected for this price. Solid quality for the price.",
+    "created_at": "2026-10-20T05:38:59.397Z",
+    "updated_at": "2026-10-20T05:38:59.397Z"
+  },
+  {
+    "id": 529,
+    "product_id": 133,
+    "user_id": 1526,
+    "user_name": "Priya Patel",
+    "rating": 4,
+    "comment": "Good quality and value for money. Packaging could be slightly better. Helps my daily workout a lot.",
+    "created_at": "2026-09-27T02:43:39.131Z",
+    "updated_at": "2026-09-27T02:43:39.131Z"
+  },
+  {
+    "id": 530,
+    "product_id": 133,
+    "user_id": 1527,
+    "user_name": "Rohan Mehta",
+    "rating": 5,
+    "comment": "Excellent quality, exactly as described. Totally worth the price!",
+    "created_at": "2026-10-13T07:55:08.706Z",
+    "updated_at": "2026-10-13T07:55:08.706Z"
   }
 ]
