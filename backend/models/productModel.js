@@ -12,6 +12,7 @@ function withCategoryName(product, statsMap = reviewModel.getStatsMap()) {
   const category = readJSON(CATEGORIES_FILE).find((c) => c.id === product.category_id);
   return {
     ...product,
+    images: product.images && product.images.length ? product.images : product.image ? [product.image] : [],
     mrp: product.mrp ?? null,
     category_name: category ? category.name : null,
     ...reviewModel.statsFor(statsMap, product.id),
@@ -31,7 +32,8 @@ async function createProduct(data) {
     gst_percent: Number(data.gst_percent ?? 5),
     stock: Number(data.stock),
     category_id: data.category_id ? Number(data.category_id) : null,
-    image: data.image || null,
+    image: (data.images && data.images[0]) || data.image || null,
+    images: data.images && data.images.length ? data.images : data.image ? [data.image] : [],
     qr_code: null,
     sku: data.sku,
     is_active: 1,
@@ -62,7 +64,13 @@ async function updateProduct(id, data) {
   if (data.gst_percent !== undefined) product.gst_percent = Number(data.gst_percent);
   if (data.stock !== undefined) product.stock = Number(data.stock);
   if (data.category_id !== undefined) product.category_id = data.category_id ? Number(data.category_id) : null;
-  if (data.image !== undefined) product.image = data.image;
+  // `images` is the full ordered gallery; `image` always mirrors the first one (cover image).
+  if (data.images !== undefined) {
+    product.images = data.images;
+    product.image = data.images[0] || null;
+  } else if (data.image !== undefined) {
+    product.image = data.image;
+  }
   product.updated_at = new Date().toISOString();
 
   writeJSON(DATA_FILE, products);

@@ -17,6 +17,7 @@ import { DataGrid } from '@mui/x-data-grid';
 import AddIcon from '@mui/icons-material/Add';
 import EditIcon from '@mui/icons-material/Edit';
 import DeleteIcon from '@mui/icons-material/Delete';
+import CloseIcon from '@mui/icons-material/Close';
 import QrCode2Icon from '@mui/icons-material/QrCode2';
 import { toast } from 'react-toastify';
 import Loader from '../../components/Loader';
@@ -33,8 +34,28 @@ const emptyForm = {
   stock: '',
   category_id: '',
   sku: '',
-  image: null,
+  newImages: [],
+  keptImages: [],
 };
+
+const MAX_IMAGES = 8;
+
+// Small preview tile with a remove button, used for both existing and newly picked images.
+function Thumb({ src, onRemove }) {
+  return (
+    <Box sx={{ position: 'relative', width: 72, height: 72 }}>
+      <Box component="img" src={src} alt="" sx={{ width: 72, height: 72, objectFit: 'cover', borderRadius: 2, border: '1px solid #e2e8f0' }} />
+      <IconButton
+        size="small"
+        onClick={onRemove}
+        aria-label="Remove image"
+        sx={{ position: 'absolute', top: -8, right: -8, bgcolor: '#fff', border: '1px solid #e2e8f0', p: 0.2 }}
+      >
+        <CloseIcon sx={{ fontSize: 14 }} />
+      </IconButton>
+    </Box>
+  );
+}
 
 export default function ManageProducts() {
   const [products, setProducts] = useState([]);
@@ -74,20 +95,30 @@ export default function ManageProducts() {
       stock: product.stock,
       category_id: product.category_id || '',
       sku: product.sku,
-      image: null,
+      newImages: [],
+      keptImages: product.images || (product.image ? [product.image] : []),
     });
     setEditingId(product.id);
     setDialogOpen(true);
   };
 
   const handleChange = (e) => setForm({ ...form, [e.target.name]: e.target.value });
-  const handleFileChange = (e) => setForm({ ...form, image: e.target.files[0] });
+  const handleFileChange = (e) => {
+    const picked = Array.from(e.target.files);
+    setForm((f) => ({ ...f, newImages: [...f.newImages, ...picked].slice(0, MAX_IMAGES - f.keptImages.length) }));
+    e.target.value = '';
+  };
+  const removeKept = (src) => setForm((f) => ({ ...f, keptImages: f.keptImages.filter((s) => s !== src) }));
+  const removeNew = (i) => setForm((f) => ({ ...f, newImages: f.newImages.filter((_, idx) => idx !== i) }));
 
   const handleSubmit = async () => {
+    const { newImages, keptImages, ...fields } = form;
     const formData = new FormData();
-    Object.entries(form).forEach(([key, value]) => {
+    Object.entries(fields).forEach(([key, value]) => {
       if (value !== null && value !== '') formData.append(key, value);
     });
+    newImages.forEach((file) => formData.append('images', file));
+    if (editingId) formData.append('kept_images', JSON.stringify(keptImages));
 
     try {
       if (editingId) {
@@ -231,11 +262,25 @@ export default function ManageProducts() {
             required
             disabled={Boolean(editingId)}
           />
-          <Button variant="outlined" component="label">
-            Upload Image
-            <input type="file" hidden accept="image/*" onChange={handleFileChange} />
+          <Typography variant="subtitle2">
+            Product Images ({form.keptImages.length + form.newImages.length}/{MAX_IMAGES}) — the first image is the cover
+          </Typography>
+          <Box display="flex" gap={1.5} flexWrap="wrap">
+            {form.keptImages.map((src) => (
+              <Thumb key={src} src={src} onRemove={() => removeKept(src)} />
+            ))}
+            {form.newImages.map((file, i) => (
+              <Thumb key={`${file.name}-${i}`} src={URL.createObjectURL(file)} onRemove={() => removeNew(i)} />
+            ))}
+          </Box>
+          <Button
+            variant="outlined"
+            component="label"
+            disabled={form.keptImages.length + form.newImages.length >= MAX_IMAGES}
+          >
+            Add Images
+            <input type="file" hidden multiple accept="image/jpeg,image/png,image/webp" onChange={handleFileChange} />
           </Button>
-          {form.image && <Typography variant="caption">{form.image.name}</Typography>}
         </DialogContent>
         <DialogActions>
           <Button onClick={() => setDialogOpen(false)}>Cancel</Button>

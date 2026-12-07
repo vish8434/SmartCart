@@ -1,10 +1,11 @@
 import React, { useEffect, useState } from 'react';
-import { useParams, useNavigate } from 'react-router-dom';
-import { Box, Grid, Typography, Button, Chip, Divider, Paper } from '@mui/material';
+import { useParams, useNavigate, Link as RouterLink } from 'react-router-dom';
+import { Box, Grid, Typography, Button, Chip, Divider, Paper, Breadcrumbs, Link } from '@mui/material';
 import AddShoppingCartIcon from '@mui/icons-material/AddShoppingCart';
 import FlashOnIcon from '@mui/icons-material/FlashOn';
 import { getDiscount } from '../../utils/pricing';
 import RatingBadge from '../../components/RatingBadge';
+import ImageGallery from '../../components/ImageGallery';
 import ReviewSection from '../../components/ReviewSection';
 import { toast } from 'react-toastify';
 import Loader from '../../components/Loader';
@@ -71,12 +72,7 @@ export default function ProductDetails() {
       <Paper elevation={0} sx={{ p: { xs: 2, md: 3 } }}>
         <Grid container spacing={4}>
           <Grid item xs={12} md={5}>
-            <Box
-              component="img"
-              src={product.image || '/uploads/products/placeholder.png'}
-              alt={product.name}
-              sx={{ width: '100%', objectFit: 'contain', maxHeight: 400, border: '1px solid #f0f0f0', p: 2 }}
-            />
+            <ImageGallery images={product.images} alt={product.name} />
             <Box display="flex" gap={1.5} mt={2}>
               <Button
                 fullWidth
@@ -104,9 +100,26 @@ export default function ProductDetails() {
             </Box>
           </Grid>
           <Grid item xs={12} md={7}>
-            <Typography variant="caption" color="text.secondary">
-              Home &gt; {product.category_name || 'Uncategorized'}
-            </Typography>
+            <Breadcrumbs separator="›" sx={{ fontSize: 12 }}>
+              <Link component={RouterLink} to="/" underline="hover" color="text.secondary" variant="caption">
+                Home
+              </Link>
+              {product.category_id ? (
+                <Link
+                  component={RouterLink}
+                  to={`/products?category=${product.category_id}`}
+                  underline="hover"
+                  color="text.secondary"
+                  variant="caption"
+                >
+                  {product.category_name || 'Uncategorized'}
+                </Link>
+              ) : (
+                <Typography variant="caption" color="text.secondary">
+                  {product.category_name || 'Uncategorized'}
+                </Typography>
+              )}
+            </Breadcrumbs>
             <Typography variant="h5" fontWeight={500} mt={0.5}>
               {product.name}
             </Typography>

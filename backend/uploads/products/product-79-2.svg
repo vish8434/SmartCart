@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#FFFFFF"/>
+  <circle cx="200" cy="140" r="110" fill="#F1F5F9"/>
+  <text x="200" y="190" font-size="150" text-anchor="middle" font-family="Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji, sans-serif">🧵</text>
+  <text x="200" y="278" font-size="20" text-anchor="middle" font-family="Arial, sans-serif" fill="#475569">Close-up view</text>
+</svg>

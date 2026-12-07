@@ -26,11 +26,12 @@
     "name": "Test User",
     "email": "testuser@example.com",
     "password": "$2b$10$na0gDYjVWIbUpW24Ajby7OjmNeWyVHxhkatN7KqqiX.KjDJh8KJ0G",
-    "phone": null,
+    "phone": "",
     "address": null,
     "role": "customer",
     "is_active": 1,
-    "created_at": "2026-11-15T07:59:45.467Z"
+    "created_at": "2026-11-15T07:59:45.467Z",
+    "gender": "Male"
   },
   {
     "id": 4,

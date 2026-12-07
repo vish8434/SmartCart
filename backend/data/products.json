@@ -7,13 +7,18 @@
     "gst_percent": 5,
     "stock": 100,
     "category_id": 1,
-    "image": "/uploads/products/product-1.svg",
+    "image": "/uploads/products/product-1-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-1.png",
     "sku": "SKU-GRO-001",
     "is_active": 1,
     "created_at": "2026-01-01T00:00:00.000Z",
     "updated_at": "2026-12-01T08:46:56.225Z",
-    "mrp": 735
+    "mrp": 735,
+    "images": [
+      "/uploads/products/product-1-photo.jpg",
+      "/uploads/products/product-1-photo2.jpg",
+      "/uploads/products/product-1-photo3.jpg"
+    ]
   },
   {
     "id": 2,
@@ -23,13 +28,18 @@
     "gst_percent": 5,
     "stock": 150,
     "category_id": 1,
-    "image": "/uploads/products/product-2.svg",
+    "image": "/uploads/products/product-2-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-2.png",
     "sku": "SKU-GRO-002",
     "is_active": 1,
     "created_at": "2026-01-01T00:00:00.000Z",
     "updated_at": "2026-12-01T08:47:08.285Z",
-    "mrp": 340
+    "mrp": 340,
+    "images": [
+      "/uploads/products/product-2-photo.jpg",
+      "/uploads/products/product-2-photo2.jpg",
+      "/uploads/products/product-2-photo3.jpg"
+    ]
   },
   {
     "id": 3,
@@ -39,13 +49,18 @@
     "gst_percent": 5,
     "stock": 200,
     "category_id": 1,
-    "image": "/uploads/products/product-3.svg",
+    "image": "/uploads/products/product-3-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-3.png",
     "sku": "SKU-GRO-003",
     "is_active": 1,
     "created_at": "2026-01-01T00:00:00.000Z",
     "updated_at": "2026-12-01T08:47:15.895Z",
-    "mrp": 210
+    "mrp": 210,
+    "images": [
+      "/uploads/products/product-3-photo.jpg",
+      "/uploads/products/product-3-photo2.jpg",
+      "/uploads/products/product-3-photo3.jpg"
+    ]
   },
   {
     "id": 4,
@@ -55,13 +70,18 @@
     "gst_percent": 12,
     "stock": 299,
     "category_id": 2,
-    "image": "/uploads/products/product-4.svg",
+    "image": "/uploads/products/product-4-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-4.png",
     "sku": "SKU-BEV-001",
     "is_active": 1,
     "created_at": "2026-01-02T00:00:00.000Z",
     "updated_at": "2026-01-02T00:00:00.000Z",
-    "mrp": 80
+    "mrp": 80,
+    "images": [
+      "/uploads/products/product-4-photo.jpg",
+      "/uploads/products/product-4-photo2.jpg",
+      "/uploads/products/product-4-photo3.jpg"
+    ]
   },
   {
     "id": 5,
@@ -71,13 +91,18 @@
     "gst_percent": 12,
     "stock": 120,
     "category_id": 2,
-    "image": "/uploads/products/product-5.svg",
+    "image": "/uploads/products/product-5-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-5.png",
     "sku": "SKU-BEV-002",
     "is_active": 1,
     "created_at": "2026-01-02T00:00:00.000Z",
     "updated_at": "2026-01-02T00:00:00.000Z",
-    "mrp": 145
+    "mrp": 145,
+    "images": [
+      "/uploads/products/product-5-photo.jpg",
+      "/uploads/products/product-5-photo2.jpg",
+      "/uploads/products/product-5-photo3.jpg"
+    ]
   },
   {
     "id": 6,
@@ -93,7 +118,12 @@
     "is_active": 1,
     "created_at": "2026-01-02T00:00:00.000Z",
     "updated_at": "2026-01-02T00:00:00.000Z",
-    "mrp": 30
+    "mrp": 30,
+    "images": [
+      "/uploads/products/product-6.svg",
+      "/uploads/products/product-6-2.svg",
+      "/uploads/products/product-6-3.svg"
+    ]
   },
   {
     "id": 7,
@@ -103,13 +133,18 @@
     "gst_percent": 18,
     "stock": 250,
     "category_id": 3,
-    "image": "/uploads/products/product-7.svg",
+    "image": "/uploads/products/product-7-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-7.png",
     "sku": "SKU-SNK-001",
     "is_active": 1,
     "created_at": "2026-01-03T00:00:00.000Z",
     "updated_at": "2026-01-03T00:00:00.000Z",
-    "mrp": 50
+    "mrp": 50,
+    "images": [
+      "/uploads/products/product-7-photo.jpg",
+      "/uploads/products/product-7-photo2.jpg",
+      "/uploads/products/product-7-photo3.jpg"
+    ]
   },
   {
     "id": 8,
@@ -119,13 +154,18 @@
     "gst_percent": 18,
     "stock": 180,
     "category_id": 3,
-    "image": "/uploads/products/product-8.svg",
+    "image": "/uploads/products/product-8-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-8.png",
     "sku": "SKU-SNK-002",
     "is_active": 1,
     "created_at": "2026-01-03T00:00:00.000Z",
     "updated_at": "2026-01-03T00:00:00.000Z",
-    "mrp": 100
+    "mrp": 100,
+    "images": [
+      "/uploads/products/product-8-photo.jpg",
+      "/uploads/products/product-8-photo2.jpg",
+      "/uploads/products/product-8-photo3.jpg"
+    ]
   },
   {
     "id": 9,
@@ -135,13 +175,18 @@
     "gst_percent": 5,
     "stock": 300,
     "category_id": 4,
-    "image": "/uploads/products/product-9.svg",
+    "image": "/uploads/products/product-9-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-9.png",
     "sku": "SKU-DRY-001",
     "is_active": 1,
     "created_at": "2026-01-04T00:00:00.000Z",
     "updated_at": "2026-01-04T00:00:00.000Z",
-    "mrp": 75
+    "mrp": 75,
+    "images": [
+      "/uploads/products/product-9-photo.jpg",
+      "/uploads/products/product-9-photo2.jpg",
+      "/uploads/products/product-9-photo3.jpg"
+    ]
   },
   {
     "id": 10,
@@ -151,13 +196,18 @@
     "gst_percent": 12,
     "stock": 90,
     "category_id": 4,
-    "image": "/uploads/products/product-10.svg",
+    "image": "/uploads/products/product-10-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-10.png",
     "sku": "SKU-DRY-002",
     "is_active": 1,
     "created_at": "2026-01-04T00:00:00.000Z",
     "updated_at": "2026-01-04T00:00:00.000Z",
-    "mrp": 215
+    "mrp": 215,
+    "images": [
+      "/uploads/products/product-10-photo.jpg",
+      "/uploads/products/product-10-photo2.jpg",
+      "/uploads/products/product-10-photo3.jpg"
+    ]
   },
   {
     "id": 11,
@@ -167,13 +217,17 @@
     "gst_percent": 18,
     "stock": 220,
     "category_id": 5,
-    "image": "/uploads/products/product-11.svg",
+    "image": "/uploads/products/product-11-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-11.png",
     "sku": "SKU-PC-001",
     "is_active": 1,
     "created_at": "2026-01-05T00:00:00.000Z",
     "updated_at": "2026-01-05T00:00:00.000Z",
-    "mrp": 60
+    "mrp": 60,
+    "images": [
+      "/uploads/products/product-11-photo.jpg",
+      "/uploads/products/product-11-photo2.jpg"
+    ]
   },
   {
     "id": 12,
@@ -183,13 +237,18 @@
     "gst_percent": 18,
     "stock": 140,
     "category_id": 5,
-    "image": "/uploads/products/product-12.svg",
+    "image": "/uploads/products/product-12-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-12.png",
     "sku": "SKU-PC-002",
     "is_active": 1,
     "created_at": "2026-01-05T00:00:00.000Z",
     "updated_at": "2026-01-05T00:00:00.000Z",
-    "mrp": 305
+    "mrp": 305,
+    "images": [
+      "/uploads/products/product-12-photo.jpg",
+      "/uploads/products/product-12-photo2.jpg",
+      "/uploads/products/product-12-photo3.jpg"
+    ]
   },
   {
     "id": 13,
@@ -199,13 +258,18 @@
     "gst_percent": 5,
     "stock": 3,
     "category_id": 7,
-    "image": "/uploads/products/product-1794731386749-75828577.png",
+    "image": "/uploads/products/product-13-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-13.png",
     "sku": "Note4",
     "is_active": 1,
     "created_at": "2026-11-15T08:29:46.772Z",
     "updated_at": "2026-11-30T03:37:47.778Z",
-    "mrp": 17480
+    "mrp": 17480,
+    "images": [
+      "/uploads/products/product-13-photo.jpg",
+      "/uploads/products/product-13-photo2.jpg",
+      "/uploads/products/product-13-photo3.jpg"
+    ]
   },
   {
     "id": 14,
@@ -221,7 +285,12 @@
     "sku": "SKU-GRO-004",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-14.svg",
+      "/uploads/products/product-14-2.svg",
+      "/uploads/products/product-14-3.svg"
+    ]
   },
   {
     "id": 15,
@@ -232,12 +301,17 @@
     "gst_percent": 5,
     "stock": 54,
     "category_id": 1,
-    "image": "/uploads/products/product-15.svg",
+    "image": "/uploads/products/product-15-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-15.png",
     "sku": "SKU-GRO-005",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-15-photo.jpg",
+      "/uploads/products/product-15-photo2.jpg",
+      "/uploads/products/product-15-photo3.jpg"
+    ]
   },
   {
     "id": 16,
@@ -253,7 +327,12 @@
     "sku": "SKU-GRO-006",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-16.svg",
+      "/uploads/products/product-16-2.svg",
+      "/uploads/products/product-16-3.svg"
+    ]
   },
   {
     "id": 17,
@@ -269,7 +348,12 @@
     "sku": "SKU-GRO-007",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-17.svg",
+      "/uploads/products/product-17-2.svg",
+      "/uploads/products/product-17-3.svg"
+    ]
   },
   {
     "id": 18,
@@ -285,7 +369,12 @@
     "sku": "SKU-GRO-008",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-18.svg",
+      "/uploads/products/product-18-2.svg",
+      "/uploads/products/product-18-3.svg"
+    ]
   },
   {
     "id": 19,
@@ -296,12 +385,17 @@
     "gst_percent": 5,
     "stock": 158,
     "category_id": 1,
-    "image": "/uploads/products/product-19.svg",
+    "image": "/uploads/products/product-19-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-19.png",
     "sku": "SKU-GRO-009",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-19-photo.jpg",
+      "/uploads/products/product-19-photo2.jpg",
+      "/uploads/products/product-19-photo3.jpg"
+    ]
   },
   {
     "id": 20,
@@ -312,12 +406,17 @@
     "gst_percent": 5,
     "stock": 46,
     "category_id": 1,
-    "image": "/uploads/products/product-20.svg",
+    "image": "/uploads/products/product-20-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-20.png",
     "sku": "SKU-GRO-010",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-20-photo.jpg",
+      "/uploads/products/product-20-photo2.jpg",
+      "/uploads/products/product-20-photo3.jpg"
+    ]
   },
   {
     "id": 21,
@@ -328,12 +427,17 @@
     "gst_percent": 5,
     "stock": 93,
     "category_id": 1,
-    "image": "/uploads/products/product-21.svg",
+    "image": "/uploads/products/product-21-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-21.png",
     "sku": "SKU-GRO-011",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-21-photo.jpg",
+      "/uploads/products/product-21-photo2.jpg",
+      "/uploads/products/product-21-photo3.jpg"
+    ]
   },
   {
     "id": 22,
@@ -344,12 +448,17 @@
     "gst_percent": 5,
     "stock": 93,
     "category_id": 1,
-    "image": "/uploads/products/product-22.svg",
+    "image": "/uploads/products/product-22-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-22.png",
     "sku": "SKU-GRO-012",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-22-photo.jpg",
+      "/uploads/products/product-22-photo2.jpg",
+      "/uploads/products/product-22-photo3.jpg"
+    ]
   },
   {
     "id": 23,
@@ -360,12 +469,17 @@
     "gst_percent": 5,
     "stock": 112,
     "category_id": 1,
-    "image": "/uploads/products/product-23.svg",
+    "image": "/uploads/products/product-23-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-23.png",
     "sku": "SKU-GRO-013",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-23-photo.jpg",
+      "/uploads/products/product-23-photo2.jpg",
+      "/uploads/products/product-23-photo3.jpg"
+    ]
   },
   {
     "id": 24,
@@ -376,12 +490,17 @@
     "gst_percent": 12,
     "stock": 50,
     "category_id": 2,
-    "image": "/uploads/products/product-24.svg",
+    "image": "/uploads/products/product-24-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-24.png",
     "sku": "SKU-BEV-004",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-24-photo.jpg",
+      "/uploads/products/product-24-photo2.jpg",
+      "/uploads/products/product-24-photo3.jpg"
+    ]
   },
   {
     "id": 25,
@@ -392,12 +511,17 @@
     "gst_percent": 12,
     "stock": 120,
     "category_id": 2,
-    "image": "/uploads/products/product-25.svg",
+    "image": "/uploads/products/product-25-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-25.png",
     "sku": "SKU-BEV-005",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-25-photo.jpg",
+      "/uploads/products/product-25-photo2.jpg",
+      "/uploads/products/product-25-photo3.jpg"
+    ]
   },
   {
     "id": 26,
@@ -408,12 +532,17 @@
     "gst_percent": 12,
     "stock": 179,
     "category_id": 2,
-    "image": "/uploads/products/product-26.svg",
+    "image": "/uploads/products/product-26-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-26.png",
     "sku": "SKU-BEV-006",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-26-photo.jpg",
+      "/uploads/products/product-26-photo2.jpg",
+      "/uploads/products/product-26-photo3.jpg"
+    ]
   },
   {
     "id": 27,
@@ -424,12 +553,17 @@
     "gst_percent": 12,
     "stock": 21,
     "category_id": 2,
-    "image": "/uploads/products/product-27.svg",
+    "image": "/uploads/products/product-27-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-27.png",
     "sku": "SKU-BEV-007",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-27-photo.jpg",
+      "/uploads/products/product-27-photo2.jpg",
+      "/uploads/products/product-27-photo3.jpg"
+    ]
   },
   {
     "id": 28,
@@ -440,12 +574,17 @@
     "gst_percent": 12,
     "stock": 28,
     "category_id": 2,
-    "image": "/uploads/products/product-28.svg",
+    "image": "/uploads/products/product-28-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-28.png",
     "sku": "SKU-BEV-008",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-28-photo.jpg",
+      "/uploads/products/product-28-photo2.jpg",
+      "/uploads/products/product-28-photo3.jpg"
+    ]
   },
   {
     "id": 29,
@@ -456,12 +595,17 @@
     "gst_percent": 12,
     "stock": 188,
     "category_id": 2,
-    "image": "/uploads/products/product-29.svg",
+    "image": "/uploads/products/product-29-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-29.png",
     "sku": "SKU-BEV-009",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-29-photo.jpg",
+      "/uploads/products/product-29-photo2.jpg",
+      "/uploads/products/product-29-photo3.jpg"
+    ]
   },
   {
     "id": 30,
@@ -472,12 +616,17 @@
     "gst_percent": 12,
     "stock": 35,
     "category_id": 2,
-    "image": "/uploads/products/product-30.svg",
+    "image": "/uploads/products/product-30-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-30.png",
     "sku": "SKU-BEV-010",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-30-photo.jpg",
+      "/uploads/products/product-30-photo2.jpg",
+      "/uploads/products/product-30-photo3.jpg"
+    ]
   },
   {
     "id": 31,
@@ -488,12 +637,17 @@
     "gst_percent": 12,
     "stock": 103,
     "category_id": 2,
-    "image": "/uploads/products/product-31.svg",
+    "image": "/uploads/products/product-31-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-31.png",
     "sku": "SKU-BEV-011",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-31-photo.jpg",
+      "/uploads/products/product-31-photo2.jpg",
+      "/uploads/products/product-31-photo3.jpg"
+    ]
   },
   {
     "id": 32,
@@ -504,12 +658,17 @@
     "gst_percent": 12,
     "stock": 88,
     "category_id": 2,
-    "image": "/uploads/products/product-32.svg",
+    "image": "/uploads/products/product-32-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-32.png",
     "sku": "SKU-BEV-012",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-32-photo.jpg",
+      "/uploads/products/product-32-photo2.jpg",
+      "/uploads/products/product-32-photo3.jpg"
+    ]
   },
   {
     "id": 33,
@@ -520,12 +679,17 @@
     "gst_percent": 12,
     "stock": 106,
     "category_id": 2,
-    "image": "/uploads/products/product-33.svg",
+    "image": "/uploads/products/product-33-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-33.png",
     "sku": "SKU-BEV-013",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-33-photo.jpg",
+      "/uploads/products/product-33-photo2.jpg",
+      "/uploads/products/product-33-photo3.jpg"
+    ]
   },
   {
     "id": 34,
@@ -536,12 +700,17 @@
     "gst_percent": 18,
     "stock": 67,
     "category_id": 3,
-    "image": "/uploads/products/product-34.svg",
+    "image": "/uploads/products/product-34-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-34.png",
     "sku": "SKU-SNK-003",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-34-photo.jpg",
+      "/uploads/products/product-34-photo2.jpg",
+      "/uploads/products/product-34-photo3.jpg"
+    ]
   },
   {
     "id": 35,
@@ -552,12 +721,17 @@
     "gst_percent": 18,
     "stock": 152,
     "category_id": 3,
-    "image": "/uploads/products/product-35.svg",
+    "image": "/uploads/products/product-35-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-35.png",
     "sku": "SKU-SNK-004",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-35-photo.jpg",
+      "/uploads/products/product-35-photo2.jpg",
+      "/uploads/products/product-35-photo3.jpg"
+    ]
   },
   {
     "id": 36,
@@ -568,12 +742,17 @@
     "gst_percent": 18,
     "stock": 179,
     "category_id": 3,
-    "image": "/uploads/products/product-36.svg",
+    "image": "/uploads/products/product-36-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-36.png",
     "sku": "SKU-SNK-005",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-36-photo.jpg",
+      "/uploads/products/product-36-photo2.jpg",
+      "/uploads/products/product-36-photo3.jpg"
+    ]
   },
   {
     "id": 37,
@@ -584,12 +763,17 @@
     "gst_percent": 18,
     "stock": 174,
     "category_id": 3,
-    "image": "/uploads/products/product-37.svg",
+    "image": "/uploads/products/product-37-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-37.png",
     "sku": "SKU-SNK-006",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-37-photo.jpg",
+      "/uploads/products/product-37-photo2.jpg",
+      "/uploads/products/product-37-photo3.jpg"
+    ]
   },
   {
     "id": 38,
@@ -605,7 +789,12 @@
     "sku": "SKU-SNK-007",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-38.svg",
+      "/uploads/products/product-38-2.svg",
+      "/uploads/products/product-38-3.svg"
+    ]
   },
   {
     "id": 39,
@@ -616,12 +805,17 @@
     "gst_percent": 18,
     "stock": 164,
     "category_id": 3,
-    "image": "/uploads/products/product-39.svg",
+    "image": "/uploads/products/product-39-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-39.png",
     "sku": "SKU-SNK-008",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-39-photo.jpg",
+      "/uploads/products/product-39-photo2.jpg",
+      "/uploads/products/product-39-photo3.jpg"
+    ]
   },
   {
     "id": 40,
@@ -632,12 +826,17 @@
     "gst_percent": 18,
     "stock": 67,
     "category_id": 3,
-    "image": "/uploads/products/product-40.svg",
+    "image": "/uploads/products/product-40-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-40.png",
     "sku": "SKU-SNK-009",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-40-photo.jpg",
+      "/uploads/products/product-40-photo2.jpg",
+      "/uploads/products/product-40-photo3.jpg"
+    ]
   },
   {
     "id": 41,
@@ -648,12 +847,17 @@
     "gst_percent": 18,
     "stock": 78,
     "category_id": 3,
-    "image": "/uploads/products/product-41.svg",
+    "image": "/uploads/products/product-41-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-41.png",
     "sku": "SKU-SNK-010",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-41-photo.jpg",
+      "/uploads/products/product-41-photo2.jpg",
+      "/uploads/products/product-41-photo3.jpg"
+    ]
   },
   {
     "id": 42,
@@ -664,12 +868,17 @@
     "gst_percent": 18,
     "stock": 59,
     "category_id": 3,
-    "image": "/uploads/products/product-42.svg",
+    "image": "/uploads/products/product-42-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-42.png",
     "sku": "SKU-SNK-011",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-42-photo.jpg",
+      "/uploads/products/product-42-photo2.jpg",
+      "/uploads/products/product-42-photo3.jpg"
+    ]
   },
   {
     "id": 43,
@@ -680,12 +889,17 @@
     "gst_percent": 18,
     "stock": 63,
     "category_id": 3,
-    "image": "/uploads/products/product-43.svg",
+    "image": "/uploads/products/product-43-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-43.png",
     "sku": "SKU-SNK-012",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-43-photo.jpg",
+      "/uploads/products/product-43-photo2.jpg",
+      "/uploads/products/product-43-photo3.jpg"
+    ]
   },
   {
     "id": 44,
@@ -701,7 +915,12 @@
     "sku": "SKU-DRY-003",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-44.svg",
+      "/uploads/products/product-44-2.svg",
+      "/uploads/products/product-44-3.svg"
+    ]
   },
   {
     "id": 45,
@@ -712,12 +931,17 @@
     "gst_percent": 5,
     "stock": 173,
     "category_id": 4,
-    "image": "/uploads/products/product-45.svg",
+    "image": "/uploads/products/product-45-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-45.png",
     "sku": "SKU-DRY-004",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-45-photo.jpg",
+      "/uploads/products/product-45-photo2.jpg",
+      "/uploads/products/product-45-photo3.jpg"
+    ]
   },
   {
     "id": 46,
@@ -733,7 +957,12 @@
     "sku": "SKU-DRY-005",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-46.svg",
+      "/uploads/products/product-46-2.svg",
+      "/uploads/products/product-46-3.svg"
+    ]
   },
   {
     "id": 47,
@@ -749,7 +978,12 @@
     "sku": "SKU-DRY-006",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-47.svg",
+      "/uploads/products/product-47-2.svg",
+      "/uploads/products/product-47-3.svg"
+    ]
   },
   {
     "id": 48,
@@ -765,7 +999,12 @@
     "sku": "SKU-DRY-007",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-48.svg",
+      "/uploads/products/product-48-2.svg",
+      "/uploads/products/product-48-3.svg"
+    ]
   },
   {
     "id": 49,
@@ -776,12 +1015,17 @@
     "gst_percent": 5,
     "stock": 181,
     "category_id": 4,
-    "image": "/uploads/products/product-49.svg",
+    "image": "/uploads/products/product-49-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-49.png",
     "sku": "SKU-DRY-008",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-49-photo.jpg",
+      "/uploads/products/product-49-photo2.jpg",
+      "/uploads/products/product-49-photo3.jpg"
+    ]
   },
   {
     "id": 50,
@@ -797,7 +1041,12 @@
     "sku": "SKU-DRY-009",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-50.svg",
+      "/uploads/products/product-50-2.svg",
+      "/uploads/products/product-50-3.svg"
+    ]
   },
   {
     "id": 51,
@@ -808,12 +1057,17 @@
     "gst_percent": 5,
     "stock": 87,
     "category_id": 4,
-    "image": "/uploads/products/product-51.svg",
+    "image": "/uploads/products/product-51-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-51.png",
     "sku": "SKU-DRY-010",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-51-photo.jpg",
+      "/uploads/products/product-51-photo2.jpg",
+      "/uploads/products/product-51-photo3.jpg"
+    ]
   },
   {
     "id": 52,
@@ -824,12 +1078,17 @@
     "gst_percent": 5,
     "stock": 169,
     "category_id": 4,
-    "image": "/uploads/products/product-52.svg",
+    "image": "/uploads/products/product-52-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-52.png",
     "sku": "SKU-DRY-011",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-52-photo.jpg",
+      "/uploads/products/product-52-photo2.jpg",
+      "/uploads/products/product-52-photo3.jpg"
+    ]
   },
   {
     "id": 53,
@@ -840,12 +1099,17 @@
     "gst_percent": 5,
     "stock": 132,
     "category_id": 4,
-    "image": "/uploads/products/product-53.svg",
+    "image": "/uploads/products/product-53-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-53.png",
     "sku": "SKU-DRY-012",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-53-photo.jpg",
+      "/uploads/products/product-53-photo2.jpg",
+      "/uploads/products/product-53-photo3.jpg"
+    ]
   },
   {
     "id": 54,
@@ -856,12 +1120,17 @@
     "gst_percent": 18,
     "stock": 93,
     "category_id": 5,
-    "image": "/uploads/products/product-54.svg",
+    "image": "/uploads/products/product-54-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-54.png",
     "sku": "SKU-PC-003",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-54-photo.jpg",
+      "/uploads/products/product-54-photo2.jpg",
+      "/uploads/products/product-54-photo3.jpg"
+    ]
   },
   {
     "id": 55,
@@ -872,12 +1141,17 @@
     "gst_percent": 18,
     "stock": 96,
     "category_id": 5,
-    "image": "/uploads/products/product-55.svg",
+    "image": "/uploads/products/product-55-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-55.png",
     "sku": "SKU-PC-004",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-55-photo.jpg",
+      "/uploads/products/product-55-photo2.jpg",
+      "/uploads/products/product-55-photo3.jpg"
+    ]
   },
   {
     "id": 56,
@@ -888,12 +1162,17 @@
     "gst_percent": 18,
     "stock": 22,
     "category_id": 5,
-    "image": "/uploads/products/product-56.svg",
+    "image": "/uploads/products/product-56-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-56.png",
     "sku": "SKU-PC-005",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-56-photo.jpg",
+      "/uploads/products/product-56-photo2.jpg",
+      "/uploads/products/product-56-photo3.jpg"
+    ]
   },
   {
     "id": 57,
@@ -904,12 +1183,17 @@
     "gst_percent": 18,
     "stock": 120,
     "category_id": 5,
-    "image": "/uploads/products/product-57.svg",
+    "image": "/uploads/products/product-57-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-57.png",
     "sku": "SKU-PC-006",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-57-photo.jpg",
+      "/uploads/products/product-57-photo2.jpg",
+      "/uploads/products/product-57-photo3.jpg"
+    ]
   },
   {
     "id": 58,
@@ -920,12 +1204,17 @@
     "gst_percent": 18,
     "stock": 120,
     "category_id": 5,
-    "image": "/uploads/products/product-58.svg",
+    "image": "/uploads/products/product-58-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-58.png",
     "sku": "SKU-PC-007",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-58-photo.jpg",
+      "/uploads/products/product-58-photo2.jpg",
+      "/uploads/products/product-58-photo3.jpg"
+    ]
   },
   {
     "id": 59,
@@ -941,7 +1230,12 @@
     "sku": "SKU-PC-008",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-59.svg",
+      "/uploads/products/product-59-2.svg",
+      "/uploads/products/product-59-3.svg"
+    ]
   },
   {
     "id": 60,
@@ -952,12 +1246,17 @@
     "gst_percent": 18,
     "stock": 46,
     "category_id": 5,
-    "image": "/uploads/products/product-60.svg",
+    "image": "/uploads/products/product-60-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-60.png",
     "sku": "SKU-PC-009",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-60-photo.jpg",
+      "/uploads/products/product-60-photo2.jpg",
+      "/uploads/products/product-60-photo3.jpg"
+    ]
   },
   {
     "id": 61,
@@ -968,12 +1267,17 @@
     "gst_percent": 18,
     "stock": 185,
     "category_id": 5,
-    "image": "/uploads/products/product-61.svg",
+    "image": "/uploads/products/product-61-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-61.png",
     "sku": "SKU-PC-010",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-61-photo.jpg",
+      "/uploads/products/product-61-photo2.jpg",
+      "/uploads/products/product-61-photo3.jpg"
+    ]
   },
   {
     "id": 62,
@@ -984,12 +1288,17 @@
     "gst_percent": 18,
     "stock": 137,
     "category_id": 5,
-    "image": "/uploads/products/product-62.svg",
+    "image": "/uploads/products/product-62-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-62.png",
     "sku": "SKU-PC-011",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-62-photo.jpg",
+      "/uploads/products/product-62-photo2.jpg",
+      "/uploads/products/product-62-photo3.jpg"
+    ]
   },
   {
     "id": 63,
@@ -1000,12 +1309,17 @@
     "gst_percent": 18,
     "stock": 44,
     "category_id": 5,
-    "image": "/uploads/products/product-63.svg",
+    "image": "/uploads/products/product-63-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-63.png",
     "sku": "SKU-PC-012",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-63-photo.jpg",
+      "/uploads/products/product-63-photo2.jpg",
+      "/uploads/products/product-63-photo3.jpg"
+    ]
   },
   {
     "id": 64,
@@ -1016,12 +1330,17 @@
     "gst_percent": 18,
     "stock": 75,
     "category_id": 7,
-    "image": "/uploads/products/product-64.svg",
+    "image": "/uploads/products/product-64-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-64.png",
     "sku": "SKU-ELE-001",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-64-photo.jpg",
+      "/uploads/products/product-64-photo2.jpg",
+      "/uploads/products/product-64-photo3.jpg"
+    ]
   },
   {
     "id": 65,
@@ -1032,12 +1351,17 @@
     "gst_percent": 18,
     "stock": 147,
     "category_id": 7,
-    "image": "/uploads/products/product-65.svg",
+    "image": "/uploads/products/product-65-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-65.png",
     "sku": "SKU-ELE-002",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-65-photo.jpg",
+      "/uploads/products/product-65-photo2.jpg",
+      "/uploads/products/product-65-photo3.jpg"
+    ]
   },
   {
     "id": 66,
@@ -1048,12 +1372,17 @@
     "gst_percent": 18,
     "stock": 162,
     "category_id": 7,
-    "image": "/uploads/products/product-66.svg",
+    "image": "/uploads/products/product-66-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-66.png",
     "sku": "SKU-ELE-003",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-66-photo.jpg",
+      "/uploads/products/product-66-photo2.jpg",
+      "/uploads/products/product-66-photo3.jpg"
+    ]
   },
   {
     "id": 67,
@@ -1069,7 +1398,12 @@
     "sku": "SKU-ELE-004",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-67.svg",
+      "/uploads/products/product-67-2.svg",
+      "/uploads/products/product-67-3.svg"
+    ]
   },
   {
     "id": 68,
@@ -1080,12 +1414,17 @@
     "gst_percent": 18,
     "stock": 48,
     "category_id": 7,
-    "image": "/uploads/products/product-68.svg",
+    "image": "/uploads/products/product-68-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-68.png",
     "sku": "SKU-ELE-005",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-68-photo.jpg",
+      "/uploads/products/product-68-photo2.jpg",
+      "/uploads/products/product-68-photo3.jpg"
+    ]
   },
   {
     "id": 69,
@@ -1096,12 +1435,17 @@
     "gst_percent": 18,
     "stock": 115,
     "category_id": 7,
-    "image": "/uploads/products/product-69.svg",
+    "image": "/uploads/products/product-69-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-69.png",
     "sku": "SKU-ELE-006",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-69-photo.jpg",
+      "/uploads/products/product-69-photo2.jpg",
+      "/uploads/products/product-69-photo3.jpg"
+    ]
   },
   {
     "id": 70,
@@ -1112,12 +1456,17 @@
     "gst_percent": 18,
     "stock": 164,
     "category_id": 7,
-    "image": "/uploads/products/product-70.svg",
+    "image": "/uploads/products/product-70-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-70.png",
     "sku": "SKU-ELE-007",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-70-photo.jpg",
+      "/uploads/products/product-70-photo2.jpg",
+      "/uploads/products/product-70-photo3.jpg"
+    ]
   },
   {
     "id": 71,
@@ -1128,12 +1477,17 @@
     "gst_percent": 18,
     "stock": 112,
     "category_id": 7,
-    "image": "/uploads/products/product-71.svg",
+    "image": "/uploads/products/product-71-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-71.png",
     "sku": "SKU-ELE-008",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-71-photo.jpg",
+      "/uploads/products/product-71-photo2.jpg",
+      "/uploads/products/product-71-photo3.jpg"
+    ]
   },
   {
     "id": 72,
@@ -1144,12 +1498,17 @@
     "gst_percent": 18,
     "stock": 92,
     "category_id": 7,
-    "image": "/uploads/products/product-72.svg",
+    "image": "/uploads/products/product-72-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-72.png",
     "sku": "SKU-ELE-009",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-72-photo.jpg",
+      "/uploads/products/product-72-photo2.jpg",
+      "/uploads/products/product-72-photo3.jpg"
+    ]
   },
   {
     "id": 73,
@@ -1160,12 +1519,17 @@
     "gst_percent": 18,
     "stock": 135,
     "category_id": 7,
-    "image": "/uploads/products/product-73.svg",
+    "image": "/uploads/products/product-73-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-73.png",
     "sku": "SKU-ELE-010",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-73-photo.jpg",
+      "/uploads/products/product-73-photo2.jpg",
+      "/uploads/products/product-73-photo3.jpg"
+    ]
   },
   {
     "id": 74,
@@ -1181,7 +1545,12 @@
     "sku": "SKU-FSH-001",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-74.svg",
+      "/uploads/products/product-74-2.svg",
+      "/uploads/products/product-74-3.svg"
+    ]
   },
   {
     "id": 75,
@@ -1192,12 +1561,17 @@
     "gst_percent": 12,
     "stock": 180,
     "category_id": 8,
-    "image": "/uploads/products/product-75.svg",
+    "image": "/uploads/products/product-75-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-75.png",
     "sku": "SKU-FSH-002",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-75-photo.jpg",
+      "/uploads/products/product-75-photo2.jpg",
+      "/uploads/products/product-75-photo3.jpg"
+    ]
   },
   {
     "id": 76,
@@ -1208,12 +1582,16 @@
     "gst_percent": 12,
     "stock": 169,
     "category_id": 8,
-    "image": "/uploads/products/product-76.svg",
+    "image": "/uploads/products/product-76-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-76.png",
     "sku": "SKU-FSH-003",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-76-photo.jpg",
+      "/uploads/products/product-76-photo2.jpg"
+    ]
   },
   {
     "id": 77,
@@ -1224,12 +1602,17 @@
     "gst_percent": 12,
     "stock": 58,
     "category_id": 8,
-    "image": "/uploads/products/product-77.svg",
+    "image": "/uploads/products/product-77-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-77.png",
     "sku": "SKU-FSH-004",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-77-photo.jpg",
+      "/uploads/products/product-77-photo2.jpg",
+      "/uploads/products/product-77-photo3.jpg"
+    ]
   },
   {
     "id": 78,
@@ -1240,12 +1623,17 @@
     "gst_percent": 12,
     "stock": 131,
     "category_id": 8,
-    "image": "/uploads/products/product-78.svg",
+    "image": "/uploads/products/product-78-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-78.png",
     "sku": "SKU-FSH-005",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-78-photo.jpg",
+      "/uploads/products/product-78-photo2.jpg",
+      "/uploads/products/product-78-photo3.jpg"
+    ]
   },
   {
     "id": 79,
@@ -1261,7 +1649,12 @@
     "sku": "SKU-FSH-006",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-79.svg",
+      "/uploads/products/product-79-2.svg",
+      "/uploads/products/product-79-3.svg"
+    ]
   },
   {
     "id": 80,
@@ -1272,12 +1665,17 @@
     "gst_percent": 12,
     "stock": 68,
     "category_id": 8,
-    "image": "/uploads/products/product-80.svg",
+    "image": "/uploads/products/product-80-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-80.png",
     "sku": "SKU-FSH-007",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-80-photo.jpg",
+      "/uploads/products/product-80-photo2.jpg",
+      "/uploads/products/product-80-photo3.jpg"
+    ]
   },
   {
     "id": 81,
@@ -1288,12 +1686,17 @@
     "gst_percent": 12,
     "stock": 21,
     "category_id": 8,
-    "image": "/uploads/products/product-81.svg",
+    "image": "/uploads/products/product-81-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-81.png",
     "sku": "SKU-FSH-008",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-81-photo.jpg",
+      "/uploads/products/product-81-photo2.jpg",
+      "/uploads/products/product-81-photo3.jpg"
+    ]
   },
   {
     "id": 82,
@@ -1304,12 +1707,17 @@
     "gst_percent": 12,
     "stock": 188,
     "category_id": 8,
-    "image": "/uploads/products/product-82.svg",
+    "image": "/uploads/products/product-82-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-82.png",
     "sku": "SKU-FSH-009",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-82-photo.jpg",
+      "/uploads/products/product-82-photo2.jpg",
+      "/uploads/products/product-82-photo3.jpg"
+    ]
   },
   {
     "id": 83,
@@ -1320,12 +1728,16 @@
     "gst_percent": 12,
     "stock": 175,
     "category_id": 8,
-    "image": "/uploads/products/product-83.svg",
+    "image": "/uploads/products/product-83-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-83.png",
     "sku": "SKU-FSH-010",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-83-photo.jpg",
+      "/uploads/products/product-83.svg"
+    ]
   },
   {
     "id": 84,
@@ -1336,12 +1748,17 @@
     "gst_percent": 12,
     "stock": 90,
     "category_id": 8,
-    "image": "/uploads/products/product-84.svg",
+    "image": "/uploads/products/product-84-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-84.png",
     "sku": "SKU-FSH-011",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-84-photo.jpg",
+      "/uploads/products/product-84-photo2.jpg",
+      "/uploads/products/product-84-photo3.jpg"
+    ]
   },
   {
     "id": 85,
@@ -1352,12 +1769,17 @@
     "gst_percent": 12,
     "stock": 164,
     "category_id": 8,
-    "image": "/uploads/products/product-85.svg",
+    "image": "/uploads/products/product-85-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-85.png",
     "sku": "SKU-FSH-012",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-85-photo.jpg",
+      "/uploads/products/product-85-photo2.jpg",
+      "/uploads/products/product-85-photo3.jpg"
+    ]
   },
   {
     "id": 86,
@@ -1368,12 +1790,17 @@
     "gst_percent": 18,
     "stock": 164,
     "category_id": 9,
-    "image": "/uploads/products/product-86.svg",
+    "image": "/uploads/products/product-86-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-86.png",
     "sku": "SKU-HOM-001",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-86-photo.jpg",
+      "/uploads/products/product-86-photo2.jpg",
+      "/uploads/products/product-86-photo3.jpg"
+    ]
   },
   {
     "id": 87,
@@ -1384,12 +1811,17 @@
     "gst_percent": 18,
     "stock": 134,
     "category_id": 9,
-    "image": "/uploads/products/product-87.svg",
+    "image": "/uploads/products/product-87-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-87.png",
     "sku": "SKU-HOM-002",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-87-photo.jpg",
+      "/uploads/products/product-87-photo2.jpg",
+      "/uploads/products/product-87-photo3.jpg"
+    ]
   },
   {
     "id": 88,
@@ -1400,12 +1832,17 @@
     "gst_percent": 18,
     "stock": 49,
     "category_id": 9,
-    "image": "/uploads/products/product-88.svg",
+    "image": "/uploads/products/product-88-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-88.png",
     "sku": "SKU-HOM-003",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-88-photo.jpg",
+      "/uploads/products/product-88-photo2.jpg",
+      "/uploads/products/product-88-photo3.jpg"
+    ]
   },
   {
     "id": 89,
@@ -1421,7 +1858,12 @@
     "sku": "SKU-HOM-004",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-89.svg",
+      "/uploads/products/product-89-2.svg",
+      "/uploads/products/product-89-3.svg"
+    ]
   },
   {
     "id": 90,
@@ -1437,7 +1879,12 @@
     "sku": "SKU-HOM-005",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-90.svg",
+      "/uploads/products/product-90-2.svg",
+      "/uploads/products/product-90-3.svg"
+    ]
   },
   {
     "id": 91,
@@ -1448,12 +1895,17 @@
     "gst_percent": 18,
     "stock": 93,
     "category_id": 9,
-    "image": "/uploads/products/product-91.svg",
+    "image": "/uploads/products/product-91-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-91.png",
     "sku": "SKU-HOM-006",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-91-photo.jpg",
+      "/uploads/products/product-91-photo2.jpg",
+      "/uploads/products/product-91-photo3.jpg"
+    ]
   },
   {
     "id": 92,
@@ -1464,12 +1916,17 @@
     "gst_percent": 18,
     "stock": 129,
     "category_id": 9,
-    "image": "/uploads/products/product-92.svg",
+    "image": "/uploads/products/product-92-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-92.png",
     "sku": "SKU-HOM-007",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-92-photo.jpg",
+      "/uploads/products/product-92-photo2.jpg",
+      "/uploads/products/product-92-photo3.jpg"
+    ]
   },
   {
     "id": 93,
@@ -1480,12 +1937,17 @@
     "gst_percent": 18,
     "stock": 93,
     "category_id": 9,
-    "image": "/uploads/products/product-93.svg",
+    "image": "/uploads/products/product-93-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-93.png",
     "sku": "SKU-HOM-008",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-93-photo.jpg",
+      "/uploads/products/product-93-photo2.jpg",
+      "/uploads/products/product-93-photo3.jpg"
+    ]
   },
   {
     "id": 94,
@@ -1496,12 +1958,17 @@
     "gst_percent": 18,
     "stock": 168,
     "category_id": 9,
-    "image": "/uploads/products/product-94.svg",
+    "image": "/uploads/products/product-94-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-94.png",
     "sku": "SKU-HOM-009",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-94-photo.jpg",
+      "/uploads/products/product-94-photo2.jpg",
+      "/uploads/products/product-94-photo3.jpg"
+    ]
   },
   {
     "id": 95,
@@ -1512,12 +1979,17 @@
     "gst_percent": 18,
     "stock": 86,
     "category_id": 9,
-    "image": "/uploads/products/product-95.svg",
+    "image": "/uploads/products/product-95-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-95.png",
     "sku": "SKU-HOM-010",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-95-photo.jpg",
+      "/uploads/products/product-95-photo2.jpg",
+      "/uploads/products/product-95-photo3.jpg"
+    ]
   },
   {
     "id": 96,
@@ -1528,12 +2000,17 @@
     "gst_percent": 18,
     "stock": 87,
     "category_id": 9,
-    "image": "/uploads/products/product-96.svg",
+    "image": "/uploads/products/product-96-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-96.png",
     "sku": "SKU-HOM-011",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-96-photo.jpg",
+      "/uploads/products/product-96-photo2.jpg",
+      "/uploads/products/product-96-photo3.jpg"
+    ]
   },
   {
     "id": 97,
@@ -1544,12 +2021,17 @@
     "gst_percent": 18,
     "stock": 83,
     "category_id": 9,
-    "image": "/uploads/products/product-97.svg",
+    "image": "/uploads/products/product-97-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-97.png",
     "sku": "SKU-HOM-012",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-97-photo.jpg",
+      "/uploads/products/product-97-photo2.jpg",
+      "/uploads/products/product-97-photo3.jpg"
+    ]
   },
   {
     "id": 98,
@@ -1560,12 +2042,17 @@
     "gst_percent": 12,
     "stock": 187,
     "category_id": 10,
-    "image": "/uploads/products/product-98.svg",
+    "image": "/uploads/products/product-98-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-98.png",
     "sku": "SKU-BKS-001",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-98-photo.jpg",
+      "/uploads/products/product-98-photo2.jpg",
+      "/uploads/products/product-98-photo3.jpg"
+    ]
   },
   {
     "id": 99,
@@ -1581,7 +2068,12 @@
     "sku": "SKU-BKS-002",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-99.svg",
+      "/uploads/products/product-99-2.svg",
+      "/uploads/products/product-99-3.svg"
+    ]
   },
   {
     "id": 100,
@@ -1592,12 +2084,17 @@
     "gst_percent": 12,
     "stock": 86,
     "category_id": 10,
-    "image": "/uploads/products/product-100.svg",
+    "image": "/uploads/products/product-100-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-100.png",
     "sku": "SKU-BKS-003",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-100-photo.jpg",
+      "/uploads/products/product-100-photo2.jpg",
+      "/uploads/products/product-100-photo3.jpg"
+    ]
   },
   {
     "id": 101,
@@ -1608,12 +2105,17 @@
     "gst_percent": 12,
     "stock": 139,
     "category_id": 10,
-    "image": "/uploads/products/product-101.svg",
+    "image": "/uploads/products/product-101-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-101.png",
     "sku": "SKU-BKS-004",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-101-photo.jpg",
+      "/uploads/products/product-101-photo2.jpg",
+      "/uploads/products/product-101-photo3.jpg"
+    ]
   },
   {
     "id": 102,
@@ -1624,12 +2126,17 @@
     "gst_percent": 12,
     "stock": 124,
     "category_id": 10,
-    "image": "/uploads/products/product-102.svg",
+    "image": "/uploads/products/product-102-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-102.png",
     "sku": "SKU-BKS-005",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-102-photo.jpg",
+      "/uploads/products/product-102-photo2.jpg",
+      "/uploads/products/product-102-photo3.jpg"
+    ]
   },
   {
     "id": 103,
@@ -1640,12 +2147,17 @@
     "gst_percent": 12,
     "stock": 69,
     "category_id": 10,
-    "image": "/uploads/products/product-103.svg",
+    "image": "/uploads/products/product-103-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-103.png",
     "sku": "SKU-BKS-006",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-103-photo.jpg",
+      "/uploads/products/product-103-photo2.jpg",
+      "/uploads/products/product-103-photo3.jpg"
+    ]
   },
   {
     "id": 104,
@@ -1661,7 +2173,12 @@
     "sku": "SKU-BKS-007",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-104.svg",
+      "/uploads/products/product-104-2.svg",
+      "/uploads/products/product-104-3.svg"
+    ]
   },
   {
     "id": 105,
@@ -1677,7 +2194,12 @@
     "sku": "SKU-BKS-008",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-105.svg",
+      "/uploads/products/product-105-2.svg",
+      "/uploads/products/product-105-3.svg"
+    ]
   },
   {
     "id": 106,
@@ -1693,7 +2215,12 @@
     "sku": "SKU-BKS-009",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-106.svg",
+      "/uploads/products/product-106-2.svg",
+      "/uploads/products/product-106-3.svg"
+    ]
   },
   {
     "id": 107,
@@ -1704,12 +2231,17 @@
     "gst_percent": 12,
     "stock": 102,
     "category_id": 10,
-    "image": "/uploads/products/product-107.svg",
+    "image": "/uploads/products/product-107-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-107.png",
     "sku": "SKU-BKS-010",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-107-photo.jpg",
+      "/uploads/products/product-107-photo2.jpg",
+      "/uploads/products/product-107-photo3.jpg"
+    ]
   },
   {
     "id": 108,
@@ -1720,12 +2252,17 @@
     "gst_percent": 12,
     "stock": 26,
     "category_id": 10,
-    "image": "/uploads/products/product-108.svg",
+    "image": "/uploads/products/product-108-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-108.png",
     "sku": "SKU-BKS-011",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-108-photo.jpg",
+      "/uploads/products/product-108-photo2.jpg",
+      "/uploads/products/product-108-photo3.jpg"
+    ]
   },
   {
     "id": 109,
@@ -1736,12 +2273,17 @@
     "gst_percent": 12,
     "stock": 48,
     "category_id": 10,
-    "image": "/uploads/products/product-109.svg",
+    "image": "/uploads/products/product-109-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-109.png",
     "sku": "SKU-BKS-012",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-109-photo.jpg",
+      "/uploads/products/product-109-photo2.jpg",
+      "/uploads/products/product-109-photo3.jpg"
+    ]
   },
   {
     "id": 110,
@@ -1757,7 +2299,12 @@
     "sku": "SKU-TOY-001",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-110.svg",
+      "/uploads/products/product-110-2.svg",
+      "/uploads/products/product-110-3.svg"
+    ]
   },
   {
     "id": 111,
@@ -1768,12 +2315,17 @@
     "gst_percent": 12,
     "stock": 198,
     "category_id": 11,
-    "image": "/uploads/products/product-111.svg",
+    "image": "/uploads/products/product-111-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-111.png",
     "sku": "SKU-TOY-002",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-111-photo.jpg",
+      "/uploads/products/product-111-photo2.jpg",
+      "/uploads/products/product-111-photo3.jpg"
+    ]
   },
   {
     "id": 112,
@@ -1784,12 +2336,17 @@
     "gst_percent": 12,
     "stock": 108,
     "category_id": 11,
-    "image": "/uploads/products/product-112.svg",
+    "image": "/uploads/products/product-112-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-112.png",
     "sku": "SKU-TOY-003",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-112-photo.jpg",
+      "/uploads/products/product-112-photo2.jpg",
+      "/uploads/products/product-112-photo3.jpg"
+    ]
   },
   {
     "id": 113,
@@ -1800,12 +2357,17 @@
     "gst_percent": 12,
     "stock": 42,
     "category_id": 11,
-    "image": "/uploads/products/product-113.svg",
+    "image": "/uploads/products/product-113-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-113.png",
     "sku": "SKU-TOY-004",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-113-photo.jpg",
+      "/uploads/products/product-113-photo2.jpg",
+      "/uploads/products/product-113-photo3.jpg"
+    ]
   },
   {
     "id": 114,
@@ -1816,12 +2378,17 @@
     "gst_percent": 12,
     "stock": 113,
     "category_id": 11,
-    "image": "/uploads/products/product-114.svg",
+    "image": "/uploads/products/product-114-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-114.png",
     "sku": "SKU-TOY-005",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-114-photo.jpg",
+      "/uploads/products/product-114-photo2.jpg",
+      "/uploads/products/product-114-photo3.jpg"
+    ]
   },
   {
     "id": 115,
@@ -1832,12 +2399,17 @@
     "gst_percent": 12,
     "stock": 72,
     "category_id": 11,
-    "image": "/uploads/products/product-115.svg",
+    "image": "/uploads/products/product-115-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-115.png",
     "sku": "SKU-TOY-006",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-115-photo.jpg",
+      "/uploads/products/product-115-photo2.jpg",
+      "/uploads/products/product-115-photo3.jpg"
+    ]
   },
   {
     "id": 116,
@@ -1848,12 +2420,17 @@
     "gst_percent": 12,
     "stock": 121,
     "category_id": 11,
-    "image": "/uploads/products/product-116.svg",
+    "image": "/uploads/products/product-116-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-116.png",
     "sku": "SKU-TOY-007",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-116-photo.jpg",
+      "/uploads/products/product-116-photo2.jpg",
+      "/uploads/products/product-116-photo3.jpg"
+    ]
   },
   {
     "id": 117,
@@ -1869,7 +2446,12 @@
     "sku": "SKU-TOY-008",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-117.svg",
+      "/uploads/products/product-117-2.svg",
+      "/uploads/products/product-117-3.svg"
+    ]
   },
   {
     "id": 118,
@@ -1880,12 +2462,17 @@
     "gst_percent": 12,
     "stock": 57,
     "category_id": 11,
-    "image": "/uploads/products/product-118.svg",
+    "image": "/uploads/products/product-118-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-118.png",
     "sku": "SKU-TOY-009",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-118-photo.jpg",
+      "/uploads/products/product-118-photo2.jpg",
+      "/uploads/products/product-118-photo3.jpg"
+    ]
   },
   {
     "id": 119,
@@ -1901,7 +2488,12 @@
     "sku": "SKU-TOY-010",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-119.svg",
+      "/uploads/products/product-119-2.svg",
+      "/uploads/products/product-119-3.svg"
+    ]
   },
   {
     "id": 120,
@@ -1917,7 +2509,12 @@
     "sku": "SKU-TOY-011",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-120.svg",
+      "/uploads/products/product-120-2.svg",
+      "/uploads/products/product-120-3.svg"
+    ]
   },
   {
     "id": 121,
@@ -1933,7 +2530,12 @@
     "sku": "SKU-TOY-012",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-121.svg",
+      "/uploads/products/product-121-2.svg",
+      "/uploads/products/product-121-3.svg"
+    ]
   },
   {
     "id": 122,
@@ -1944,12 +2546,17 @@
     "gst_percent": 18,
     "stock": 182,
     "category_id": 12,
-    "image": "/uploads/products/product-122.svg",
+    "image": "/uploads/products/product-122-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-122.png",
     "sku": "SKU-SPT-001",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-122-photo.jpg",
+      "/uploads/products/product-122-photo2.jpg",
+      "/uploads/products/product-122-photo3.jpg"
+    ]
   },
   {
     "id": 123,
@@ -1965,7 +2572,12 @@
     "sku": "SKU-SPT-002",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-123.svg",
+      "/uploads/products/product-123-2.svg",
+      "/uploads/products/product-123-3.svg"
+    ]
   },
   {
     "id": 124,
@@ -1976,12 +2588,17 @@
     "gst_percent": 18,
     "stock": 94,
     "category_id": 12,
-    "image": "/uploads/products/product-124.svg",
+    "image": "/uploads/products/product-124-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-124.png",
     "sku": "SKU-SPT-003",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-124-photo.jpg",
+      "/uploads/products/product-124-photo2.jpg",
+      "/uploads/products/product-124-photo3.jpg"
+    ]
   },
   {
     "id": 125,
@@ -1992,12 +2609,17 @@
     "gst_percent": 18,
     "stock": 121,
     "category_id": 12,
-    "image": "/uploads/products/product-125.svg",
+    "image": "/uploads/products/product-125-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-125.png",
     "sku": "SKU-SPT-004",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-125-photo.jpg",
+      "/uploads/products/product-125-photo2.jpg",
+      "/uploads/products/product-125-photo3.jpg"
+    ]
   },
   {
     "id": 126,
@@ -2008,12 +2630,17 @@
     "gst_percent": 18,
     "stock": 132,
     "category_id": 12,
-    "image": "/uploads/products/product-126.svg",
+    "image": "/uploads/products/product-126-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-126.png",
     "sku": "SKU-SPT-005",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-126-photo.jpg",
+      "/uploads/products/product-126-photo2.jpg",
+      "/uploads/products/product-126-photo3.jpg"
+    ]
   },
   {
     "id": 127,
@@ -2029,7 +2656,12 @@
     "sku": "SKU-SPT-006",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-127.svg",
+      "/uploads/products/product-127-2.svg",
+      "/uploads/products/product-127-3.svg"
+    ]
   },
   {
     "id": 128,
@@ -2040,12 +2672,17 @@
     "gst_percent": 18,
     "stock": 43,
     "category_id": 12,
-    "image": "/uploads/products/product-128.svg",
+    "image": "/uploads/products/product-128-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-128.png",
     "sku": "SKU-SPT-007",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-128-photo.jpg",
+      "/uploads/products/product-128-photo2.jpg",
+      "/uploads/products/product-128-photo3.jpg"
+    ]
   },
   {
     "id": 129,
@@ -2056,12 +2693,17 @@
     "gst_percent": 18,
     "stock": 160,
     "category_id": 12,
-    "image": "/uploads/products/product-129.svg",
+    "image": "/uploads/products/product-129-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-129.png",
     "sku": "SKU-SPT-008",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-129-photo.jpg",
+      "/uploads/products/product-129-photo2.jpg",
+      "/uploads/products/product-129-photo3.jpg"
+    ]
   },
   {
     "id": 130,
@@ -2072,12 +2714,17 @@
     "gst_percent": 18,
     "stock": 74,
     "category_id": 12,
-    "image": "/uploads/products/product-130.svg",
+    "image": "/uploads/products/product-130-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-130.png",
     "sku": "SKU-SPT-009",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-130-photo.jpg",
+      "/uploads/products/product-130-photo2.jpg",
+      "/uploads/products/product-130-photo3.jpg"
+    ]
   },
   {
     "id": 131,
@@ -2088,12 +2735,17 @@
     "gst_percent": 18,
     "stock": 186,
     "category_id": 12,
-    "image": "/uploads/products/product-131.svg",
+    "image": "/uploads/products/product-131-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-131.png",
     "sku": "SKU-SPT-010",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-131-photo.jpg",
+      "/uploads/products/product-131-photo2.jpg",
+      "/uploads/products/product-131-photo3.jpg"
+    ]
   },
   {
     "id": 132,
@@ -2104,12 +2756,17 @@
     "gst_percent": 18,
     "stock": 23,
     "category_id": 12,
-    "image": "/uploads/products/product-132.svg",
+    "image": "/uploads/products/product-132-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-132.png",
     "sku": "SKU-SPT-011",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-132-photo.jpg",
+      "/uploads/products/product-132-photo2.jpg",
+      "/uploads/products/product-132-photo3.jpg"
+    ]
   },
   {
     "id": 133,
@@ -2120,11 +2777,16 @@
     "gst_percent": 18,
     "stock": 136,
     "category_id": 12,
-    "image": "/uploads/products/product-133.svg",
+    "image": "/uploads/products/product-133-photo.jpg",
     "qr_code": "/uploads/qrcodes/product-133.png",
     "sku": "SKU-SPT-012",
     "is_active": 1,
     "created_at": "2026-12-02T10:49:58.304Z",
-    "updated_at": "2026-12-02T10:49:58.304Z"
+    "updated_at": "2026-12-02T10:49:58.304Z",
+    "images": [
+      "/uploads/products/product-133-photo.jpg",
+      "/uploads/products/product-133-photo2.jpg",
+      "/uploads/products/product-133-photo3.jpg"
+    ]
   }
 ]

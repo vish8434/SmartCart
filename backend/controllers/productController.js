@@ -2,6 +2,16 @@ const productModel = require('../models/productModel');
 const { generateProductQRCode } = require('../utils/qrGenerator');
 const recommendationService = require('../services/recommendationService');
 
+const MAX_IMAGES = 8;
+
+// Public paths of every file uploaded in this request (both the legacy `image` and new `images` fields).
+function uploadedPaths(req) {
+  const files = req.files || {};
+  return [...(files.image || []), ...(files.images || [])]
+    .slice(0, MAX_IMAGES)
+    .map((f) => `/uploads/products/${f.filename}`);
+}
+
 // @route GET /api/products  (supports ?search=&category=&minPrice=&maxPrice=&sortBy=&sortOrder=&page=&limit=)
 async function getProducts(req, res, next) {
   try {
@@ -37,7 +47,7 @@ async function getProductById(req, res, next) {
 async function createProduct(req, res, next) {
   try {
     const { name, description, price, mrp, gst_percent, stock, category_id, sku } = req.body;
-    const image = req.file ? `/uploads/products/${req.file.filename}` : null;
+    const images = uploadedPaths(req);
 
     const existingSku = await productModel.findProductBySKU(sku);
     if (existingSku) {
@@ -52,7 +62,7 @@ async function createProduct(req, res, next) {
       gst_percent,
       stock,
       category_id,
-      image,
+      images,
       sku,
     });
 
@@ -74,8 +84,22 @@ async function updateProduct(req, res, next) {
       return res.status(404).json({ success: false, message: 'Product not found' });
     }
 
-    const { name, description, price, mrp, gst_percent, stock, category_id } = req.body;
-    const image = req.file ? `/uploads/products/${req.file.filename}` : undefined;
+    const { name, description, price, mrp, gst_percent, stock, category_id, kept_images } = req.body;
+
+    // kept_images (JSON array) = existing gallery images the admin chose to keep, in display order.
+    let images;
+    const uploaded = uploadedPaths(req);
+    if (kept_images !== undefined || uploaded.length) {
+      let kept = existing.images;
+      if (kept_images !== undefined) {
+        try {
+          kept = JSON.parse(kept_images).filter((p) => existing.images.includes(p));
+        } catch {
+          return res.status(400).json({ success: false, message: 'Invalid kept_images value' });
+        }
+      }
+      images = [...kept, ...uploaded].slice(0, MAX_IMAGES);
+    }
 
     await productModel.updateProduct(req.params.id, {
       name,
@@ -85,7 +109,7 @@ async function updateProduct(req, res, next) {
       gst_percent,
       stock,
       category_id,
-      image,
+      images,
     });
 
     const product = await productModel.findProductById(req.params.id);

@@ -30,7 +30,7 @@ router.post(
   '/',
   protect,
   admin,
-  upload.single('image'),
+  upload.fields([{ name: 'image', maxCount: 1 }, { name: 'images', maxCount: 8 }]),
   [
     body('name').trim().notEmpty().withMessage('Name is required'),
     body('price').isFloat({ gt: 0 }).withMessage('Price must be a positive number'),
@@ -41,7 +41,13 @@ router.post(
   productController.createProduct
 );
 
-router.put('/:id', protect, admin, upload.single('image'), productController.updateProduct);
+router.put(
+  '/:id',
+  protect,
+  admin,
+  upload.fields([{ name: 'image', maxCount: 1 }, { name: 'images', maxCount: 8 }]),
+  productController.updateProduct
+);
 router.delete('/:id', protect, admin, productController.deleteProduct);
 
 module.exports = router;
