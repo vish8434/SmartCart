@@ -73,6 +73,14 @@ export default function AppRoutes() {
           }
         />
         <Route
+          path="/profile/password"
+          element={
+            <ProtectedRoute>
+              <Profile />
+            </ProtectedRoute>
+          }
+        />
+        <Route
           path="/profile/addresses"
           element={
             <ProtectedRoute>

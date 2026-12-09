@@ -63,6 +63,14 @@ async function updateUser(id, { name, phone, address, gender, email }) {
   writeUsers(users);
 }
 
+async function setPassword(id, hashedPassword) {
+  const users = readUsers();
+  const user = users.find((u) => u.id === Number(id));
+  if (!user) return;
+  user.password = hashedPassword;
+  writeUsers(users);
+}
+
 async function listUsers({ limit, offset }) {
   const users = readUsers()
     .slice()
@@ -96,6 +104,7 @@ module.exports = {
   findUserByEmail,
   findUserById,
   updateUser,
+  setPassword,
   listUsers,
   setUserActive,
   setUserRole,

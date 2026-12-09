@@ -29,5 +29,17 @@ router.post(
 
 router.get('/profile', protect, authController.getProfile);
 router.put('/profile', protect, authController.updateProfile);
+router.put(
+  '/change-password',
+  protect,
+  [
+    body('current_password').notEmpty().withMessage('Current password is required'),
+    body('new_password')
+      .isLength({ min: 6 })
+      .withMessage('New password must be at least 6 characters'),
+  ],
+  validate,
+  authController.changePassword
+);
 
 module.exports = router;

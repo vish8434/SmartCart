@@ -2,6 +2,7 @@ const bcrypt = require('bcrypt');
 const userModel = require('../models/userModel');
 const productModel = require('../models/productModel');
 const orderModel = require('../models/orderModel');
+const { buildReports } = require('../services/reportService');
 
 // @route GET /api/admin/dashboard
 async function getDashboard(req, res, next) {
@@ -31,6 +32,15 @@ async function getDashboard(req, res, next) {
         topProducts,
       },
     });
+  } catch (err) {
+    next(err);
+  }
+}
+
+// @route GET /api/admin/reports
+async function getReports(req, res, next) {
+  try {
+    res.json({ success: true, ...buildReports() });
   } catch (err) {
     next(err);
   }
@@ -95,4 +105,4 @@ async function createUser(req, res, next) {
   }
 }
 
-module.exports = { getDashboard, createUser, getUsers, updateUserStatus, updateUserRole };
+module.exports = { getDashboard, getReports, createUser, getUsers, updateUserStatus, updateUserRole };

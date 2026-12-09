@@ -6,11 +6,13 @@ import PersonIcon from '@mui/icons-material/Person';
 import ChevronRightIcon from '@mui/icons-material/ChevronRight';
 import ProfileInfo from '../../components/ProfileInfo';
 import AddressManager from '../../components/AddressManager';
+import ChangePassword from '../../components/ChangePassword';
 import { useAuth } from '../../hooks/useAuth';
 
 const subLinks = [
   { label: 'Profile Information', to: '/profile' },
   { label: 'Manage Addresses', to: '/profile/addresses' },
+  { label: 'Change Password', to: '/profile/password' },
 ];
 
 export default function Profile() {
@@ -22,6 +24,8 @@ export default function Profile() {
     return (
       <Paper sx={{ p: 4, maxWidth: 800 }}>
         <ProfileInfo />
+        <Divider sx={{ my: 4 }} />
+        <ChangePassword />
       </Paper>
     );
   }
@@ -77,7 +81,9 @@ export default function Profile() {
       </Box>
 
       <Paper sx={{ flex: 1, minWidth: 0, p: { xs: 2, md: 4 }, width: '100%' }}>
-        {pathname === '/profile/addresses' ? <AddressManager /> : <ProfileInfo />}
+        {pathname === '/profile/addresses' && <AddressManager />}
+        {pathname === '/profile/password' && <ChangePassword />}
+        {!['/profile/addresses', '/profile/password'].includes(pathname) && <ProfileInfo />}
       </Paper>
     </Box>
   );

@@ -88,4 +88,25 @@ async function updateProfile(req, res, next) {
   }
 }
 
-module.exports = { register, login, getProfile, updateProfile };
+// @route PUT /api/auth/change-password  (any logged-in user, customer or admin)
+async function changePassword(req, res, next) {
+  try {
+    const { current_password, new_password } = req.body;
+
+    // findUserById strips the hash, so load the full record by email to verify the current password.
+    const user = await userModel.findUserByEmail(req.user.email);
+    if (!user || !(await bcrypt.compare(current_password, user.password))) {
+      return res.status(400).json({ success: false, message: 'Current password is incorrect' });
+    }
+    if (await bcrypt.compare(new_password, user.password)) {
+      return res.status(400).json({ success: false, message: 'New password must be different from the current one' });
+    }
+
+    await userModel.setPassword(user.id, await bcrypt.hash(new_password, 10));
+    res.json({ success: true, message: 'Password updated successfully' });
+  } catch (err) {
+    next(err);
+  }
+}
+
+module.exports = { register, login, getProfile, updateProfile, changePassword };

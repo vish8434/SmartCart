@@ -12,6 +12,7 @@ router.use(protect, admin);
 
 router.get('/dashboard', adminController.getDashboard);
 router.get('/reviews', reviewController.getAllReviews);
+router.get('/reports', adminController.getReports);
 router.get('/users', adminController.getUsers);
 router.post(
   '/users',
