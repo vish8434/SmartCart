@@ -62,6 +62,7 @@ async function createOrder(req, res, next) {
     });
 
     for (const item of cartItems) {
+      const costPrice = (await productModel.findProductById(item.product_id))?.cost_price ?? null;
       await orderDetailModel.addOrderDetail({
         orderId,
         productId: item.product_id,
@@ -69,6 +70,7 @@ async function createOrder(req, res, next) {
         quantity: item.quantity,
         price: item.price,
         subtotal: item.subtotal,
+        costPrice,
       });
       await productModel.decrementStock(item.product_id, item.quantity);
     }
@@ -115,7 +117,17 @@ async function getOrderById(req, res, next) {
 
     const items = await orderDetailModel.findDetailsByOrderId(req.params.id);
     const payment = (await paymentModel.findPaymentByOrderId(req.params.id)) || null;
-    res.json({ success: true, order: { ...order, items, payment } });
+
+    // Cost and profit are business data: only admins see them.
+    if (req.user.role === 'admin') {
+      const result = orderDetailModel.profitOf(items);
+      return res.json({
+        success: true,
+        order: { ...order, items, payment, cost: result?.cost ?? null, profit: result?.profit ?? null },
+      });
+    }
+    const publicItems = items.map(({ cost_price, ...rest }) => rest);
+    res.json({ success: true, order: { ...order, items: publicItems, payment } });
   } catch (err) {
     next(err);
   }
@@ -146,9 +158,17 @@ async function getAllOrders(req, res, next) {
     const offset = (page - 1) * limit;
 
     const { rows, total } = await orderModel.listAllOrders({ limit, offset });
+
+    // Attach profit (admin-only route) so Manage Orders can show it; cancelled orders earn nothing.
+    const allDetails = await orderDetailModel.listAllDetails();
+    const withProfit = rows.map((o) => {
+      if (o.status === 'cancelled') return { ...o, profit: 0 };
+      const result = orderDetailModel.profitOf(allDetails.filter((d) => d.order_id === o.id));
+      return { ...o, profit: result ? result.profit : null };
+    });
     res.json({
       success: true,
-      orders: rows,
+      orders: withProfit,
       pagination: { total, page, limit, totalPages: Math.ceil(total / limit) },
     });
   } catch (err) {

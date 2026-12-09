@@ -180,8 +180,84 @@ function buildReports() {
     }))
     .sort((a, b) => b.date.localeCompare(a.date));
 
+  // ---- Profit (gross): selling subtotal excluding GST minus purchase cost; GST is passed on, never profit ----
+  const orderMonth = new Map(orders.map((o) => [o.id, o.created_at.slice(0, 7)]));
+  const lines = details
+    .filter((d) => activeIds.has(d.order_id))
+    .map((d) => {
+      const cost = d.cost_price ?? productById.get(d.product_id)?.cost_price ?? null;
+      return { ...d, cost, profit: cost === null ? null : d.subtotal - cost * d.quantity };
+    });
+  const costed = lines.filter((l) => l.cost !== null);
+  const netSales = costed.reduce((s, l) => s + l.subtotal, 0);
+  const cogs = costed.reduce((s, l) => s + l.cost * l.quantity, 0);
+  const grossProfit = netSales - cogs;
+
+  const sumInto = (map, key, l, label) => {
+    const row = map.get(key) || { ...label, units: 0, sales: 0, cost: 0, profit: 0 };
+    row.units += l.quantity;
+    row.sales += l.subtotal;
+    row.cost += l.cost * l.quantity;
+    row.profit += l.profit;
+    map.set(key, row);
+  };
+  const finish = (rows) => rows.map((r) => ({
+    ...r,
+    sales: r2(r.sales),
+    cost: r2(r.cost),
+    profit: r2(r.profit),
+    margin: r.sales ? r2((r.profit / r.sales) * 100) : 0,
+  }));
+
+  const profitMonthMap = new Map();
+  const profitCatMap = new Map();
+  const profitProdMap = new Map();
+  for (const l of costed) {
+    sumInto(profitMonthMap, orderMonth.get(l.order_id), l, { month: orderMonth.get(l.order_id) });
+    const cat = catName(productById.get(l.product_id)?.category_id);
+    sumInto(profitCatMap, cat, l, { category: cat });
+    sumInto(profitProdMap, l.product_id, l, { product: l.product_name });
+  }
+  const monthlyProfit = finish([...profitMonthMap.values()]).sort((a, b) => a.month.localeCompare(b.month));
+  const profitByCategory = sortDesc(finish([...profitCatMap.values()]), 'profit');
+  const topProfitProducts = sortDesc(finish([...profitProdMap.values()]), 'profit').slice(0, 10);
+
+  // Per-product price list margins (what every unit earns, independent of sales so far).
+  const margins = products
+    .filter((p) => p.cost_price !== undefined && p.cost_price !== null)
+    .map((p) => ({
+      product: p.name,
+      category: catName(p.category_id),
+      price: p.price,
+      cost: p.cost_price,
+      unitProfit: r2(p.price - p.cost_price),
+      margin: p.price ? r2(((p.price - p.cost_price) / p.price) * 100) : 0,
+      stock: p.stock,
+      stockProfit: r2((p.price - p.cost_price) * p.stock),
+    }));
+  const lowMargin = [...margins].sort((a, b) => a.margin - b.margin).slice(0, 10);
+  const highMargin = [...margins].sort((a, b) => b.margin - a.margin).slice(0, 10);
+  const missingCost = products
+    .filter((p) => p.cost_price === undefined || p.cost_price === null)
+    .map((p) => ({ product: p.name, sku: p.sku, category: catName(p.category_id), price: p.price }));
+
+  const profit = {
+    netSales: r2(netSales),
+    cogs: r2(cogs),
+    grossProfit: r2(grossProfit),
+    margin: netSales ? r2((grossProfit / netSales) * 100) : 0,
+    potentialStockProfit: r2(margins.reduce((s, m) => s + m.stockProfit, 0)),
+    monthlyProfit,
+    profitByCategory,
+    topProfitProducts,
+    lowMargin,
+    highMargin,
+    missingCost,
+  };
+
   return {
-    overview,
+    overview: { ...overview, grossProfit: profit.grossProfit, profitMargin: profit.margin },
+    profit,
     sales: { monthlySales, dailySales, salesByCategory, bestSellers, salesByState },
     orders: { orderStatus, paymentMethods, cancellations },
     customers: { topCustomers },

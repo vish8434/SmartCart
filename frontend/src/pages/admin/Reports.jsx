@@ -248,6 +248,117 @@ function InventoryTab({ inventory }) {
   );
 }
 
+function ProfitTab({ profit }) {
+  const { monthlyProfit, profitByCategory, topProfitProducts, lowMargin, highMargin, missingCost } = profit;
+  const sold = [
+    { key: 'units', label: 'Units', align: 'right', format: num },
+    { key: 'sales', label: 'Sales', align: 'right', format: rupee },
+    { key: 'cost', label: 'Cost', align: 'right', format: rupee },
+    { key: 'profit', label: 'Profit', align: 'right', format: (v) => <b style={{ color: v >= 0 ? '#0f766e' : '#dc2626' }}>{rupee(v)}</b> },
+    { key: 'margin', label: 'Margin', align: 'right', format: (v) => `${v}%` },
+  ];
+  const priceCols = [
+    { key: 'product', label: 'Product' },
+    { key: 'category', label: 'Category' },
+    { key: 'price', label: 'Price', align: 'right', format: rupee },
+    { key: 'cost', label: 'Cost', align: 'right', format: rupee },
+    { key: 'unitProfit', label: 'Profit/unit', align: 'right', format: rupee },
+    { key: 'margin', label: 'Margin', align: 'right', format: (v) => `${v}%` },
+  ];
+  return (
+    <Grid container spacing={3}>
+      <Grid item xs={12}>
+        <Paper sx={{ p: 2 }}>
+          <Typography variant="body2" color="text.secondary">
+            Gross profit = selling price (excluding GST) minus the purchase cost recorded when the order was placed. GST is
+            collected for the government, so it is never counted as profit. Cancelled orders are excluded.
+          </Typography>
+          <Typography variant="body2" mt={1}>
+            Profit still sitting in unsold stock: <b>{rupee(profit.potentialStockProfit)}</b>
+          </Typography>
+        </Paper>
+      </Grid>
+      <Grid item xs={12} md={6}>
+        <ChartCard title="Monthly Profit">
+          {monthlyProfit.length ? (
+            <Bar
+              options={chartOpts}
+              data={{
+                labels: monthlyProfit.map((m) => m.month),
+                datasets: [
+                  { label: 'Cost', data: monthlyProfit.map((m) => m.cost), backgroundColor: '#cbd5e1', borderRadius: 6 },
+                  { label: 'Profit', data: monthlyProfit.map((m) => m.profit), backgroundColor: '#0d9488', borderRadius: 6 },
+                ],
+              }}
+            />
+          ) : <Empty />}
+        </ChartCard>
+      </Grid>
+      <Grid item xs={12} md={6}>
+        <ChartCard title="Profit by Category">
+          {profitByCategory.length ? (
+            <Doughnut
+              data={{ labels: profitByCategory.map((c) => c.category), datasets: [{ data: profitByCategory.map((c) => Math.max(c.profit, 0)), backgroundColor: PALETTE }] }}
+              options={{ plugins: { legend: { position: 'bottom' } } }}
+            />
+          ) : <Empty />}
+        </ChartCard>
+      </Grid>
+      <Grid item xs={12} md={6}>
+        <ReportTable
+          title="Profit by Category"
+          filename="profit-by-category"
+          rows={profitByCategory}
+          columns={[{ key: 'category', label: 'Category' }, ...sold]}
+        />
+      </Grid>
+      <Grid item xs={12} md={6}>
+        <ReportTable
+          title="Most Profitable Products"
+          subtitle="Top 10 by total profit earned"
+          filename="top-profit-products"
+          rows={topProfitProducts}
+          columns={[{ key: 'product', label: 'Product' }, ...sold]}
+        />
+      </Grid>
+      <Grid item xs={12} md={6}>
+        <ReportTable
+          title="Highest Margin Products"
+          subtitle="Best price-list margin, regardless of sales"
+          filename="high-margin"
+          rows={highMargin}
+          columns={priceCols}
+        />
+      </Grid>
+      <Grid item xs={12} md={6}>
+        <ReportTable
+          title="Lowest Margin Products"
+          subtitle="Consider raising the price or negotiating the cost"
+          filename="low-margin"
+          rows={lowMargin}
+          columns={priceCols}
+        />
+      </Grid>
+      {missingCost.length > 0 && (
+        <Grid item xs={12}>
+          <ReportTable
+            title="Products Without Cost Price"
+            subtitle="These are left out of profit figures until a cost is set in Manage Products"
+            filename="missing-cost"
+            rows={missingCost}
+            columns={[
+              { key: 'product', label: 'Product' },
+              { key: 'sku', label: 'SKU' },
+              { key: 'category', label: 'Category' },
+              { key: 'price', label: 'Price', align: 'right', format: rupee },
+            ]}
+          />
+        </Grid>
+      )}
+    </Grid>
+  );
+}
+
 function CustomersTab({ customers }) {
   const { topCustomers } = customers;
   return (
@@ -345,6 +456,7 @@ export default function Reports() {
       <Grid container spacing={2} mb={3}>
         {[
           ['Total Revenue', rupee(overview.totalRevenue)],
+          ['Gross Profit', `${rupee(overview.grossProfit)} (${overview.profitMargin}%)`],
           ['Orders', `${num(overview.activeOrders)} active / ${num(overview.totalOrders)}`],
           ['Avg Order Value', rupee(overview.avgOrderValue)],
           ['Cancellation Rate', `${overview.cancellationRate}%`],
@@ -367,6 +479,7 @@ export default function Reports() {
       <Paper sx={{ mb: 3 }}>
         <Tabs value={tab} onChange={(e, v) => setTab(v)} variant="scrollable" scrollButtons="auto">
           <Tab label="Sales" />
+          <Tab label="Profit" />
           <Tab label="Orders & Payments" />
           <Tab label="Inventory" />
           <Tab label="Customers" />
@@ -375,10 +488,11 @@ export default function Reports() {
       </Paper>
 
       {tab === 0 && <SalesTab sales={data.sales} />}
-      {tab === 1 && <OrdersTab orders={data.orders} />}
-      {tab === 2 && <InventoryTab inventory={data.inventory} />}
-      {tab === 3 && <CustomersTab customers={data.customers} />}
-      {tab === 4 && <ReviewsTab reviews={data.reviews} />}
+      {tab === 1 && <ProfitTab profit={data.profit} />}
+      {tab === 2 && <OrdersTab orders={data.orders} />}
+      {tab === 3 && <InventoryTab inventory={data.inventory} />}
+      {tab === 4 && <CustomersTab customers={data.customers} />}
+      {tab === 5 && <ReviewsTab reviews={data.reviews} />}
     </Box>
   );
 }

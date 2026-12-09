@@ -22,6 +22,7 @@ import QrCode2Icon from '@mui/icons-material/QrCode2';
 import { toast } from 'react-toastify';
 import Loader from '../../components/Loader';
 import { productService } from '../../services/productService';
+import { adminService } from '../../services/adminService';
 import { categoryService } from '../../services/categoryService';
 import { getDiscount } from '../../utils/pricing';
 
@@ -30,6 +31,7 @@ const emptyForm = {
   description: '',
   price: '',
   mrp: '',
+  cost_price: '',
   gst_percent: 5,
   stock: '',
   category_id: '',
@@ -68,7 +70,7 @@ export default function ManageProducts() {
 
   const loadProducts = () => {
     setLoading(true);
-    productService
+    adminService
       .getProducts({ limit: 100 })
       .then((res) => setProducts(res.products))
       .finally(() => setLoading(false));
@@ -91,6 +93,7 @@ export default function ManageProducts() {
       description: product.description || '',
       price: product.price,
       mrp: product.mrp || '',
+      cost_price: product.cost_price ?? '',
       gst_percent: product.gst_percent,
       stock: product.stock,
       category_id: product.category_id || '',
@@ -158,6 +161,31 @@ export default function ManageProducts() {
     { field: 'sku', headerName: 'SKU', width: 130 },
     { field: 'category_name', headerName: 'Category', width: 130 },
     { field: 'price', headerName: 'Price (₹)', width: 100, type: 'number' },
+    {
+      field: 'cost_price',
+      headerName: 'Cost (₹)',
+      width: 100,
+      type: 'number',
+      valueFormatter: (value) => value ?? '—',
+    },
+    {
+      field: 'profit',
+      headerName: 'Profit/unit',
+      width: 130,
+      type: 'number',
+      valueGetter: (value, row) => (row.cost_price == null ? null : Number((row.price - row.cost_price).toFixed(2))),
+      renderCell: (params) => {
+        const { row } = params;
+        if (row.cost_price == null) return <span style={{ color: '#94a3b8' }}>Set cost</span>;
+        const margin = ((row.price - row.cost_price) / row.price) * 100;
+        const loss = row.price < row.cost_price;
+        return (
+          <span style={{ color: loss ? '#dc2626' : '#0f766e', fontWeight: 600 }}>
+            ₹{(row.price - row.cost_price).toFixed(2)} ({margin.toFixed(0)}%)
+          </span>
+        );
+      },
+    },
     { field: 'stock', headerName: 'Stock', width: 90, type: 'number' },
     {
       field: 'mrp',
@@ -239,6 +267,21 @@ export default function ManageProducts() {
           <Box display="flex" gap={2}>
             <TextField label="Price (₹)" name="price" type="number" value={form.price} onChange={handleChange} required fullWidth />
             <TextField label="GST %" name="gst_percent" type="number" value={form.gst_percent} onChange={handleChange} fullWidth />
+          </Box>
+          <Box display="flex" gap={2}>
+            <TextField
+              label="Cost price (₹, what you paid)"
+              name="cost_price"
+              type="number"
+              value={form.cost_price}
+              onChange={handleChange}
+              fullWidth
+              helperText={
+                form.cost_price !== '' && form.price !== ''
+                  ? `Profit per unit: ₹${(Number(form.price) - Number(form.cost_price)).toFixed(2)}`
+                  : 'Used for profit reports. Customers never see this.'
+              }
+            />
           </Box>
           <Box display="flex" gap={2}>
             <TextField label="MRP (original price, optional)" name="mrp" type="number" value={form.mrp} onChange={handleChange} fullWidth helperText="Set above the price to show a discount" />

@@ -18,7 +18,8 @@
       "/uploads/products/product-1-photo.jpg",
       "/uploads/products/product-1-photo2.jpg",
       "/uploads/products/product-1-photo3.jpg"
-    ]
+    ],
+    "cost_price": 397.45
   },
   {
     "id": 2,
@@ -39,7 +40,8 @@
       "/uploads/products/product-2-photo.jpg",
       "/uploads/products/product-2-photo2.jpg",
       "/uploads/products/product-2-photo3.jpg"
-    ]
+    ],
+    "cost_price": 195.85
   },
   {
     "id": 3,
@@ -60,7 +62,8 @@
       "/uploads/products/product-3-photo.jpg",
       "/uploads/products/product-3-photo2.jpg",
       "/uploads/products/product-3-photo3.jpg"
-    ]
+    ],
+    "cost_price": 135.42
   },
   {
     "id": 4,
@@ -81,7 +84,8 @@
       "/uploads/products/product-4-photo.jpg",
       "/uploads/products/product-4-photo2.jpg",
       "/uploads/products/product-4-photo3.jpg"
-    ]
+    ],
+    "cost_price": 35.27
   },
   {
     "id": 5,
@@ -102,7 +106,8 @@
       "/uploads/products/product-5-photo.jpg",
       "/uploads/products/product-5-photo2.jpg",
       "/uploads/products/product-5-photo3.jpg"
-    ]
+    ],
+    "cost_price": 85.09
   },
   {
     "id": 6,
@@ -123,7 +128,8 @@
       "/uploads/products/product-6.svg",
       "/uploads/products/product-6-2.svg",
       "/uploads/products/product-6-3.svg"
-    ]
+    ],
+    "cost_price": 15.79
   },
   {
     "id": 7,
@@ -144,7 +150,8 @@
       "/uploads/products/product-7-photo.jpg",
       "/uploads/products/product-7-photo2.jpg",
       "/uploads/products/product-7-photo3.jpg"
-    ]
+    ],
+    "cost_price": 24.73
   },
   {
     "id": 8,
@@ -165,7 +172,8 @@
       "/uploads/products/product-8-photo.jpg",
       "/uploads/products/product-8-photo2.jpg",
       "/uploads/products/product-8-photo3.jpg"
-    ]
+    ],
+    "cost_price": 43.59
   },
   {
     "id": 9,
@@ -186,7 +194,8 @@
       "/uploads/products/product-9-photo.jpg",
       "/uploads/products/product-9-photo2.jpg",
       "/uploads/products/product-9-photo3.jpg"
-    ]
+    ],
+    "cost_price": 46.4
   },
   {
     "id": 10,
@@ -207,7 +216,8 @@
       "/uploads/products/product-10-photo.jpg",
       "/uploads/products/product-10-photo2.jpg",
       "/uploads/products/product-10-photo3.jpg"
-    ]
+    ],
+    "cost_price": 111.17
   },
   {
     "id": 11,
@@ -227,7 +237,8 @@
     "images": [
       "/uploads/products/product-11-photo.jpg",
       "/uploads/products/product-11-photo2.jpg"
-    ]
+    ],
+    "cost_price": 26.73
   },
   {
     "id": 12,
@@ -248,7 +259,8 @@
       "/uploads/products/product-12-photo.jpg",
       "/uploads/products/product-12-photo2.jpg",
       "/uploads/products/product-12-photo3.jpg"
-    ]
+    ],
+    "cost_price": 107.35
   },
   {
     "id": 13,
@@ -269,7 +281,8 @@
       "/uploads/products/product-13-photo.jpg",
       "/uploads/products/product-13-photo2.jpg",
       "/uploads/products/product-13-photo3.jpg"
-    ]
+    ],
+    "cost_price": 7590.35
   },
   {
     "id": 14,
@@ -290,7 +303,8 @@
       "/uploads/products/product-14.svg",
       "/uploads/products/product-14-2.svg",
       "/uploads/products/product-14-3.svg"
-    ]
+    ],
+    "cost_price": 140.17
   },
   {
     "id": 15,
@@ -311,7 +325,8 @@
       "/uploads/products/product-15-photo.jpg",
       "/uploads/products/product-15-photo2.jpg",
       "/uploads/products/product-15-photo3.jpg"
-    ]
+    ],
+    "cost_price": 124.86
   },
   {
     "id": 16,
@@ -332,7 +347,8 @@
       "/uploads/products/product-16.svg",
       "/uploads/products/product-16-2.svg",
       "/uploads/products/product-16-3.svg"
-    ]
+    ],
+    "cost_price": 42.75
   },
   {
     "id": 17,
@@ -353,7 +369,8 @@
       "/uploads/products/product-17.svg",
       "/uploads/products/product-17-2.svg",
       "/uploads/products/product-17-3.svg"
-    ]
+    ],
+    "cost_price": 22.02
   },
   {
     "id": 18,
@@ -374,7 +391,8 @@
       "/uploads/products/product-18.svg",
       "/uploads/products/product-18-2.svg",
       "/uploads/products/product-18-3.svg"
-    ]
+    ],
+    "cost_price": 224.69
   },
   {
     "id": 19,
@@ -395,7 +413,8 @@
       "/uploads/products/product-19-photo.jpg",
       "/uploads/products/product-19-photo2.jpg",
       "/uploads/products/product-19-photo3.jpg"
-    ]
+    ],
+    "cost_price": 298.29
   },
   {
     "id": 20,
@@ -416,7 +435,8 @@
       "/uploads/products/product-20-photo.jpg",
       "/uploads/products/product-20-photo2.jpg",
       "/uploads/products/product-20-photo3.jpg"
-    ]
+    ],
+    "cost_price": 64.16
   },
   {
     "id": 21,
@@ -437,7 +457,8 @@
       "/uploads/products/product-21-photo.jpg",
       "/uploads/products/product-21-photo2.jpg",
       "/uploads/products/product-21-photo3.jpg"
-    ]
+    ],
+    "cost_price": 77.69
   },
   {
     "id": 22,
@@ -458,7 +479,8 @@
       "/uploads/products/product-22-photo.jpg",
       "/uploads/products/product-22-photo2.jpg",
       "/uploads/products/product-22-photo3.jpg"
-    ]
+    ],
+    "cost_price": 40.33
   },
   {
     "id": 23,
@@ -479,7 +501,8 @@
       "/uploads/products/product-23-photo.jpg",
       "/uploads/products/product-23-photo2.jpg",
       "/uploads/products/product-23-photo3.jpg"
-    ]
+    ],
+    "cost_price": 174.54
   },
   {
     "id": 24,
@@ -500,7 +523,8 @@
       "/uploads/products/product-24-photo.jpg",
       "/uploads/products/product-24-photo2.jpg",
       "/uploads/products/product-24-photo3.jpg"
-    ]
+    ],
+    "cost_price": 33.02
   },
   {
     "id": 25,
@@ -521,7 +545,8 @@
       "/uploads/products/product-25-photo.jpg",
       "/uploads/products/product-25-photo2.jpg",
       "/uploads/products/product-25-photo3.jpg"
-    ]
+    ],
+    "cost_price": 35.2
   },
   {
     "id": 26,
@@ -542,7 +567,8 @@
       "/uploads/products/product-26-photo.jpg",
       "/uploads/products/product-26-photo2.jpg",
       "/uploads/products/product-26-photo3.jpg"
-    ]
+    ],
+    "cost_price": 94.26
   },
   {
     "id": 27,
@@ -563,7 +589,8 @@
       "/uploads/products/product-27-photo.jpg",
       "/uploads/products/product-27-photo2.jpg",
       "/uploads/products/product-27-photo3.jpg"
-    ]
+    ],
+    "cost_price": 94.18
   },
   {
     "id": 28,
@@ -584,7 +611,8 @@
       "/uploads/products/product-28-photo.jpg",
       "/uploads/products/product-28-photo2.jpg",
       "/uploads/products/product-28-photo3.jpg"
-    ]
+    ],
+    "cost_price": 114.88
   },
   {
     "id": 29,
@@ -605,7 +633,8 @@
       "/uploads/products/product-29-photo.jpg",
       "/uploads/products/product-29-photo2.jpg",
       "/uploads/products/product-29-photo3.jpg"
-    ]
+    ],
+    "cost_price": 46.6
   },
   {
     "id": 30,
@@ -626,7 +655,8 @@
       "/uploads/products/product-30-photo.jpg",
       "/uploads/products/product-30-photo2.jpg",
       "/uploads/products/product-30-photo3.jpg"
-    ]
+    ],
+    "cost_price": 82.49
   },
   {
     "id": 31,
@@ -647,7 +677,8 @@
       "/uploads/products/product-31-photo.jpg",
       "/uploads/products/product-31-photo2.jpg",
       "/uploads/products/product-31-photo3.jpg"
-    ]
+    ],
+    "cost_price": 26.62
   },
   {
     "id": 32,
@@ -668,7 +699,8 @@
       "/uploads/products/product-32-photo.jpg",
       "/uploads/products/product-32-photo2.jpg",
       "/uploads/products/product-32-photo3.jpg"
-    ]
+    ],
+    "cost_price": 29.79
   },
   {
     "id": 33,
@@ -689,7 +721,8 @@
       "/uploads/products/product-33-photo.jpg",
       "/uploads/products/product-33-photo2.jpg",
       "/uploads/products/product-33-photo3.jpg"
-    ]
+    ],
+    "cost_price": 39.34
   },
   {
     "id": 34,
@@ -710,7 +743,8 @@
       "/uploads/products/product-34-photo.jpg",
       "/uploads/products/product-34-photo2.jpg",
       "/uploads/products/product-34-photo3.jpg"
-    ]
+    ],
+    "cost_price": 37.47
   },
   {
     "id": 35,
@@ -731,7 +765,8 @@
       "/uploads/products/product-35-photo.jpg",
       "/uploads/products/product-35-photo2.jpg",
       "/uploads/products/product-35-photo3.jpg"
-    ]
+    ],
+    "cost_price": 19.78
   },
   {
     "id": 36,
@@ -752,7 +787,8 @@
       "/uploads/products/product-36-photo.jpg",
       "/uploads/products/product-36-photo2.jpg",
       "/uploads/products/product-36-photo3.jpg"
-    ]
+    ],
+    "cost_price": 58.4
   },
   {
     "id": 37,
@@ -773,7 +809,8 @@
       "/uploads/products/product-37-photo.jpg",
       "/uploads/products/product-37-photo2.jpg",
       "/uploads/products/product-37-photo3.jpg"
-    ]
+    ],
+    "cost_price": 37.31
   },
   {
     "id": 38,
@@ -794,7 +831,8 @@
       "/uploads/products/product-38.svg",
       "/uploads/products/product-38-2.svg",
       "/uploads/products/product-38-3.svg"
-    ]
+    ],
+    "cost_price": 64.64
   },
   {
     "id": 39,
@@ -815,7 +853,8 @@
       "/uploads/products/product-39-photo.jpg",
       "/uploads/products/product-39-photo2.jpg",
       "/uploads/products/product-39-photo3.jpg"
-    ]
+    ],
+    "cost_price": 152.74
   },
   {
     "id": 40,
@@ -836,7 +875,8 @@
       "/uploads/products/product-40-photo.jpg",
       "/uploads/products/product-40-photo2.jpg",
       "/uploads/products/product-40-photo3.jpg"
-    ]
+    ],
+    "cost_price": 189.59
   },
   {
     "id": 41,
@@ -857,7 +897,8 @@
       "/uploads/products/product-41-photo.jpg",
       "/uploads/products/product-41-photo2.jpg",
       "/uploads/products/product-41-photo3.jpg"
-    ]
+    ],
+    "cost_price": 33.36
   },
   {
     "id": 42,
@@ -878,7 +919,8 @@
       "/uploads/products/product-42-photo.jpg",
       "/uploads/products/product-42-photo2.jpg",
       "/uploads/products/product-42-photo3.jpg"
-    ]
+    ],
+    "cost_price": 51.04
   },
   {
     "id": 43,
@@ -899,7 +941,8 @@
       "/uploads/products/product-43-photo.jpg",
       "/uploads/products/product-43-photo2.jpg",
       "/uploads/products/product-43-photo3.jpg"
-    ]
+    ],
+    "cost_price": 46.02
   },
   {
     "id": 44,
@@ -920,7 +963,8 @@
       "/uploads/products/product-44.svg",
       "/uploads/products/product-44-2.svg",
       "/uploads/products/product-44-3.svg"
-    ]
+    ],
+    "cost_price": 237.71
   },
   {
     "id": 45,
@@ -941,7 +985,8 @@
       "/uploads/products/product-45-photo.jpg",
       "/uploads/products/product-45-photo2.jpg",
       "/uploads/products/product-45-photo3.jpg"
-    ]
+    ],
+    "cost_price": 78.49
   },
   {
     "id": 46,
@@ -962,7 +1007,8 @@
       "/uploads/products/product-46.svg",
       "/uploads/products/product-46-2.svg",
       "/uploads/products/product-46-3.svg"
-    ]
+    ],
+    "cost_price": 33.8
   },
   {
     "id": 47,
@@ -983,7 +1029,8 @@
       "/uploads/products/product-47.svg",
       "/uploads/products/product-47-2.svg",
       "/uploads/products/product-47-3.svg"
-    ]
+    ],
+    "cost_price": 303.09
   },
   {
     "id": 48,
@@ -1004,7 +1051,8 @@
       "/uploads/products/product-48.svg",
       "/uploads/products/product-48-2.svg",
       "/uploads/products/product-48-3.svg"
-    ]
+    ],
+    "cost_price": 55.83
   },
   {
     "id": 49,
@@ -1025,7 +1073,8 @@
       "/uploads/products/product-49-photo.jpg",
       "/uploads/products/product-49-photo2.jpg",
       "/uploads/products/product-49-photo3.jpg"
-    ]
+    ],
+    "cost_price": 130.6
   },
   {
     "id": 50,
@@ -1046,7 +1095,8 @@
       "/uploads/products/product-50.svg",
       "/uploads/products/product-50-2.svg",
       "/uploads/products/product-50-3.svg"
-    ]
+    ],
+    "cost_price": 24.79
   },
   {
     "id": 51,
@@ -1067,7 +1117,8 @@
       "/uploads/products/product-51-photo.jpg",
       "/uploads/products/product-51-photo2.jpg",
       "/uploads/products/product-51-photo3.jpg"
-    ]
+    ],
+    "cost_price": 47.46
   },
   {
     "id": 52,
@@ -1088,7 +1139,8 @@
       "/uploads/products/product-52-photo.jpg",
       "/uploads/products/product-52-photo2.jpg",
       "/uploads/products/product-52-photo3.jpg"
-    ]
+    ],
+    "cost_price": 20.55
   },
   {
     "id": 53,
@@ -1109,7 +1161,8 @@
       "/uploads/products/product-53-photo.jpg",
       "/uploads/products/product-53-photo2.jpg",
       "/uploads/products/product-53-photo3.jpg"
-    ]
+    ],
+    "cost_price": 110.38
   },
   {
     "id": 54,
@@ -1130,7 +1183,8 @@
       "/uploads/products/product-54-photo.jpg",
       "/uploads/products/product-54-photo2.jpg",
       "/uploads/products/product-54-photo3.jpg"
-    ]
+    ],
+    "cost_price": 64.5
   },
   {
     "id": 55,
@@ -1151,7 +1205,8 @@
       "/uploads/products/product-55-photo.jpg",
       "/uploads/products/product-55-photo2.jpg",
       "/uploads/products/product-55-photo3.jpg"
-    ]
+    ],
+    "cost_price": 24.11
   },
   {
     "id": 56,
@@ -1172,7 +1227,8 @@
       "/uploads/products/product-56-photo.jpg",
       "/uploads/products/product-56-photo2.jpg",
       "/uploads/products/product-56-photo3.jpg"
-    ]
+    ],
+    "cost_price": 186.71
   },
   {
     "id": 57,
@@ -1193,7 +1249,8 @@
       "/uploads/products/product-57-photo.jpg",
       "/uploads/products/product-57-photo2.jpg",
       "/uploads/products/product-57-photo3.jpg"
-    ]
+    ],
+    "cost_price": 111.47
   },
   {
     "id": 58,
@@ -1214,7 +1271,8 @@
       "/uploads/products/product-58-photo.jpg",
       "/uploads/products/product-58-photo2.jpg",
       "/uploads/products/product-58-photo3.jpg"
-    ]
+    ],
+    "cost_price": 142.31
   },
   {
     "id": 59,
@@ -1235,7 +1293,8 @@
       "/uploads/products/product-59.svg",
       "/uploads/products/product-59-2.svg",
       "/uploads/products/product-59-3.svg"
-    ]
+    ],
+    "cost_price": 57.88
   },
   {
     "id": 60,
@@ -1256,7 +1315,8 @@
       "/uploads/products/product-60-photo.jpg",
       "/uploads/products/product-60-photo2.jpg",
       "/uploads/products/product-60-photo3.jpg"
-    ]
+    ],
+    "cost_price": 82.75
   },
   {
     "id": 61,
@@ -1277,7 +1337,8 @@
       "/uploads/products/product-61-photo.jpg",
       "/uploads/products/product-61-photo2.jpg",
       "/uploads/products/product-61-photo3.jpg"
-    ]
+    ],
+    "cost_price": 263.22
   },
   {
     "id": 62,
@@ -1298,7 +1359,8 @@
       "/uploads/products/product-62-photo.jpg",
       "/uploads/products/product-62-photo2.jpg",
       "/uploads/products/product-62-photo3.jpg"
-    ]
+    ],
+    "cost_price": 99.97
   },
   {
     "id": 63,
@@ -1319,7 +1381,8 @@
       "/uploads/products/product-63-photo.jpg",
       "/uploads/products/product-63-photo2.jpg",
       "/uploads/products/product-63-photo3.jpg"
-    ]
+    ],
+    "cost_price": 120.95
   },
   {
     "id": 64,
@@ -1340,7 +1403,8 @@
       "/uploads/products/product-64-photo.jpg",
       "/uploads/products/product-64-photo2.jpg",
       "/uploads/products/product-64-photo3.jpg"
-    ]
+    ],
+    "cost_price": 1601.87
   },
   {
     "id": 65,
@@ -1361,7 +1425,8 @@
       "/uploads/products/product-65-photo.jpg",
       "/uploads/products/product-65-photo2.jpg",
       "/uploads/products/product-65-photo3.jpg"
-    ]
+    ],
+    "cost_price": 1144.96
   },
   {
     "id": 66,
@@ -1382,7 +1447,8 @@
       "/uploads/products/product-66-photo.jpg",
       "/uploads/products/product-66-photo2.jpg",
       "/uploads/products/product-66-photo3.jpg"
-    ]
+    ],
+    "cost_price": 1028.66
   },
   {
     "id": 67,
@@ -1403,7 +1469,8 @@
       "/uploads/products/product-67.svg",
       "/uploads/products/product-67-2.svg",
       "/uploads/products/product-67-3.svg"
-    ]
+    ],
+    "cost_price": 229.27
   },
   {
     "id": 68,
@@ -1424,7 +1491,8 @@
       "/uploads/products/product-68-photo.jpg",
       "/uploads/products/product-68-photo2.jpg",
       "/uploads/products/product-68-photo3.jpg"
-    ]
+    ],
+    "cost_price": 2476.91
   },
   {
     "id": 69,
@@ -1445,7 +1513,8 @@
       "/uploads/products/product-69-photo.jpg",
       "/uploads/products/product-69-photo2.jpg",
       "/uploads/products/product-69-photo3.jpg"
-    ]
+    ],
+    "cost_price": 659.18
   },
   {
     "id": 70,
@@ -1466,7 +1535,8 @@
       "/uploads/products/product-70-photo.jpg",
       "/uploads/products/product-70-photo2.jpg",
       "/uploads/products/product-70-photo3.jpg"
-    ]
+    ],
+    "cost_price": 461.92
   },
   {
     "id": 71,
@@ -1487,7 +1557,8 @@
       "/uploads/products/product-71-photo.jpg",
       "/uploads/products/product-71-photo2.jpg",
       "/uploads/products/product-71-photo3.jpg"
-    ]
+    ],
+    "cost_price": 2074.46
   },
   {
     "id": 72,
@@ -1508,7 +1579,8 @@
       "/uploads/products/product-72-photo.jpg",
       "/uploads/products/product-72-photo2.jpg",
       "/uploads/products/product-72-photo3.jpg"
-    ]
+    ],
+    "cost_price": 758.34
   },
   {
     "id": 73,
@@ -1529,7 +1601,8 @@
       "/uploads/products/product-73-photo.jpg",
       "/uploads/products/product-73-photo2.jpg",
       "/uploads/products/product-73-photo3.jpg"
-    ]
+    ],
+    "cost_price": 921.31
   },
   {
     "id": 74,
@@ -1550,7 +1623,8 @@
       "/uploads/products/product-74.svg",
       "/uploads/products/product-74-2.svg",
       "/uploads/products/product-74-3.svg"
-    ]
+    ],
+    "cost_price": 307.62
   },
   {
     "id": 75,
@@ -1571,7 +1645,8 @@
       "/uploads/products/product-75-photo.jpg",
       "/uploads/products/product-75-photo2.jpg",
       "/uploads/products/product-75-photo3.jpg"
-    ]
+    ],
+    "cost_price": 673.09
   },
   {
     "id": 76,
@@ -1591,7 +1666,8 @@
     "images": [
       "/uploads/products/product-76-photo.jpg",
       "/uploads/products/product-76-photo2.jpg"
-    ]
+    ],
+    "cost_price": 535.17
   },
   {
     "id": 77,
@@ -1612,7 +1688,8 @@
       "/uploads/products/product-77-photo.jpg",
       "/uploads/products/product-77-photo2.jpg",
       "/uploads/products/product-77-photo3.jpg"
-    ]
+    ],
+    "cost_price": 592.64
   },
   {
     "id": 78,
@@ -1633,7 +1710,8 @@
       "/uploads/products/product-78-photo.jpg",
       "/uploads/products/product-78-photo2.jpg",
       "/uploads/products/product-78-photo3.jpg"
-    ]
+    ],
+    "cost_price": 1092.45
   },
   {
     "id": 79,
@@ -1654,7 +1732,8 @@
       "/uploads/products/product-79.svg",
       "/uploads/products/product-79-2.svg",
       "/uploads/products/product-79-3.svg"
-    ]
+    ],
+    "cost_price": 279.86
   },
   {
     "id": 80,
@@ -1675,7 +1754,8 @@
       "/uploads/products/product-80-photo.jpg",
       "/uploads/products/product-80-photo2.jpg",
       "/uploads/products/product-80-photo3.jpg"
-    ]
+    ],
+    "cost_price": 138.97
   },
   {
     "id": 81,
@@ -1696,7 +1776,8 @@
       "/uploads/products/product-81-photo.jpg",
       "/uploads/products/product-81-photo2.jpg",
       "/uploads/products/product-81-photo3.jpg"
-    ]
+    ],
+    "cost_price": 438.8
   },
   {
     "id": 82,
@@ -1717,7 +1798,8 @@
       "/uploads/products/product-82-photo.jpg",
       "/uploads/products/product-82-photo2.jpg",
       "/uploads/products/product-82-photo3.jpg"
-    ]
+    ],
+    "cost_price": 658.52
   },
   {
     "id": 83,
@@ -1737,7 +1819,8 @@
     "images": [
       "/uploads/products/product-83-photo.jpg",
       "/uploads/products/product-83.svg"
-    ]
+    ],
+    "cost_price": 102.94
   },
   {
     "id": 84,
@@ -1758,7 +1841,8 @@
       "/uploads/products/product-84-photo.jpg",
       "/uploads/products/product-84-photo2.jpg",
       "/uploads/products/product-84-photo3.jpg"
-    ]
+    ],
+    "cost_price": 762.82
   },
   {
     "id": 85,
@@ -1779,7 +1863,8 @@
       "/uploads/products/product-85-photo.jpg",
       "/uploads/products/product-85-photo2.jpg",
       "/uploads/products/product-85-photo3.jpg"
-    ]
+    ],
+    "cost_price": 312.86
   },
   {
     "id": 86,
@@ -1800,7 +1885,8 @@
       "/uploads/products/product-86-photo.jpg",
       "/uploads/products/product-86-photo2.jpg",
       "/uploads/products/product-86-photo3.jpg"
-    ]
+    ],
+    "cost_price": 613.07
   },
   {
     "id": 87,
@@ -1821,7 +1907,8 @@
       "/uploads/products/product-87-photo.jpg",
       "/uploads/products/product-87-photo2.jpg",
       "/uploads/products/product-87-photo3.jpg"
-    ]
+    ],
+    "cost_price": 1116.36
   },
   {
     "id": 88,
@@ -1842,7 +1929,8 @@
       "/uploads/products/product-88-photo.jpg",
       "/uploads/products/product-88-photo2.jpg",
       "/uploads/products/product-88-photo3.jpg"
-    ]
+    ],
+    "cost_price": 256.43
   },
   {
     "id": 89,
@@ -1863,7 +1951,8 @@
       "/uploads/products/product-89.svg",
       "/uploads/products/product-89-2.svg",
       "/uploads/products/product-89-3.svg"
-    ]
+    ],
+    "cost_price": 1393.32
   },
   {
     "id": 90,
@@ -1884,7 +1973,8 @@
       "/uploads/products/product-90.svg",
       "/uploads/products/product-90-2.svg",
       "/uploads/products/product-90-3.svg"
-    ]
+    ],
+    "cost_price": 531.43
   },
   {
     "id": 91,
@@ -1905,7 +1995,8 @@
       "/uploads/products/product-91-photo.jpg",
       "/uploads/products/product-91-photo2.jpg",
       "/uploads/products/product-91-photo3.jpg"
-    ]
+    ],
+    "cost_price": 333.33
   },
   {
     "id": 92,
@@ -1926,7 +2017,8 @@
       "/uploads/products/product-92-photo.jpg",
       "/uploads/products/product-92-photo2.jpg",
       "/uploads/products/product-92-photo3.jpg"
-    ]
+    ],
+    "cost_price": 386.52
   },
   {
     "id": 93,
@@ -1947,7 +2039,8 @@
       "/uploads/products/product-93-photo.jpg",
       "/uploads/products/product-93-photo2.jpg",
       "/uploads/products/product-93-photo3.jpg"
-    ]
+    ],
+    "cost_price": 509.65
   },
   {
     "id": 94,
@@ -1968,7 +2061,8 @@
       "/uploads/products/product-94-photo.jpg",
       "/uploads/products/product-94-photo2.jpg",
       "/uploads/products/product-94-photo3.jpg"
-    ]
+    ],
+    "cost_price": 451.59
   },
   {
     "id": 95,
@@ -1989,7 +2083,8 @@
       "/uploads/products/product-95-photo.jpg",
       "/uploads/products/product-95-photo2.jpg",
       "/uploads/products/product-95-photo3.jpg"
-    ]
+    ],
+    "cost_price": 226.78
   },
   {
     "id": 96,
@@ -2010,7 +2105,8 @@
       "/uploads/products/product-96-photo.jpg",
       "/uploads/products/product-96-photo2.jpg",
       "/uploads/products/product-96-photo3.jpg"
-    ]
+    ],
+    "cost_price": 182.77
   },
   {
     "id": 97,
@@ -2031,7 +2127,8 @@
       "/uploads/products/product-97-photo.jpg",
       "/uploads/products/product-97-photo2.jpg",
       "/uploads/products/product-97-photo3.jpg"
-    ]
+    ],
+    "cost_price": 252.52
   },
   {
     "id": 98,
@@ -2052,7 +2149,8 @@
       "/uploads/products/product-98-photo.jpg",
       "/uploads/products/product-98-photo2.jpg",
       "/uploads/products/product-98-photo3.jpg"
-    ]
+    ],
+    "cost_price": 52.59
   },
   {
     "id": 99,
@@ -2073,7 +2171,8 @@
       "/uploads/products/product-99.svg",
       "/uploads/products/product-99-2.svg",
       "/uploads/products/product-99-3.svg"
-    ]
+    ],
+    "cost_price": 70.53
   },
   {
     "id": 100,
@@ -2094,7 +2193,8 @@
       "/uploads/products/product-100-photo.jpg",
       "/uploads/products/product-100-photo2.jpg",
       "/uploads/products/product-100-photo3.jpg"
-    ]
+    ],
+    "cost_price": 98.88
   },
   {
     "id": 101,
@@ -2115,7 +2215,8 @@
       "/uploads/products/product-101-photo.jpg",
       "/uploads/products/product-101-photo2.jpg",
       "/uploads/products/product-101-photo3.jpg"
-    ]
+    ],
+    "cost_price": 41.19
   },
   {
     "id": 102,
@@ -2136,7 +2237,8 @@
       "/uploads/products/product-102-photo.jpg",
       "/uploads/products/product-102-photo2.jpg",
       "/uploads/products/product-102-photo3.jpg"
-    ]
+    ],
+    "cost_price": 82.51
   },
   {
     "id": 103,
@@ -2157,7 +2259,8 @@
       "/uploads/products/product-103-photo.jpg",
       "/uploads/products/product-103-photo2.jpg",
       "/uploads/products/product-103-photo3.jpg"
-    ]
+    ],
+    "cost_price": 101.29
   },
   {
     "id": 104,
@@ -2178,7 +2281,8 @@
       "/uploads/products/product-104.svg",
       "/uploads/products/product-104-2.svg",
       "/uploads/products/product-104-3.svg"
-    ]
+    ],
+    "cost_price": 66.86
   },
   {
     "id": 105,
@@ -2199,7 +2303,8 @@
       "/uploads/products/product-105.svg",
       "/uploads/products/product-105-2.svg",
       "/uploads/products/product-105-3.svg"
-    ]
+    ],
+    "cost_price": 179.7
   },
   {
     "id": 106,
@@ -2220,7 +2325,8 @@
       "/uploads/products/product-106.svg",
       "/uploads/products/product-106-2.svg",
       "/uploads/products/product-106-3.svg"
-    ]
+    ],
+    "cost_price": 287.51
   },
   {
     "id": 107,
@@ -2241,7 +2347,8 @@
       "/uploads/products/product-107-photo.jpg",
       "/uploads/products/product-107-photo2.jpg",
       "/uploads/products/product-107-photo3.jpg"
-    ]
+    ],
+    "cost_price": 123.85
   },
   {
     "id": 108,
@@ -2262,7 +2369,8 @@
       "/uploads/products/product-108-photo.jpg",
       "/uploads/products/product-108-photo2.jpg",
       "/uploads/products/product-108-photo3.jpg"
-    ]
+    ],
+    "cost_price": 208.3
   },
   {
     "id": 109,
@@ -2283,7 +2391,8 @@
       "/uploads/products/product-109-photo.jpg",
       "/uploads/products/product-109-photo2.jpg",
       "/uploads/products/product-109-photo3.jpg"
-    ]
+    ],
+    "cost_price": 77.65
   },
   {
     "id": 110,
@@ -2304,7 +2413,8 @@
       "/uploads/products/product-110.svg",
       "/uploads/products/product-110-2.svg",
       "/uploads/products/product-110-3.svg"
-    ]
+    ],
+    "cost_price": 417.85
   },
   {
     "id": 111,
@@ -2325,7 +2435,8 @@
       "/uploads/products/product-111-photo.jpg",
       "/uploads/products/product-111-photo2.jpg",
       "/uploads/products/product-111-photo3.jpg"
-    ]
+    ],
+    "cost_price": 759.6
   },
   {
     "id": 112,
@@ -2346,7 +2457,8 @@
       "/uploads/products/product-112-photo.jpg",
       "/uploads/products/product-112-photo2.jpg",
       "/uploads/products/product-112-photo3.jpg"
-    ]
+    ],
+    "cost_price": 291.81
   },
   {
     "id": 113,
@@ -2367,7 +2479,8 @@
       "/uploads/products/product-113-photo.jpg",
       "/uploads/products/product-113-photo2.jpg",
       "/uploads/products/product-113-photo3.jpg"
-    ]
+    ],
+    "cost_price": 219.58
   },
   {
     "id": 114,
@@ -2388,7 +2501,8 @@
       "/uploads/products/product-114-photo.jpg",
       "/uploads/products/product-114-photo2.jpg",
       "/uploads/products/product-114-photo3.jpg"
-    ]
+    ],
+    "cost_price": 169.41
   },
   {
     "id": 115,
@@ -2409,7 +2523,8 @@
       "/uploads/products/product-115-photo.jpg",
       "/uploads/products/product-115-photo2.jpg",
       "/uploads/products/product-115-photo3.jpg"
-    ]
+    ],
+    "cost_price": 300.16
   },
   {
     "id": 116,
@@ -2430,7 +2545,8 @@
       "/uploads/products/product-116-photo.jpg",
       "/uploads/products/product-116-photo2.jpg",
       "/uploads/products/product-116-photo3.jpg"
-    ]
+    ],
+    "cost_price": 131.09
   },
   {
     "id": 117,
@@ -2451,7 +2567,8 @@
       "/uploads/products/product-117.svg",
       "/uploads/products/product-117-2.svg",
       "/uploads/products/product-117-3.svg"
-    ]
+    ],
+    "cost_price": 619.44
   },
   {
     "id": 118,
@@ -2472,7 +2589,8 @@
       "/uploads/products/product-118-photo.jpg",
       "/uploads/products/product-118-photo2.jpg",
       "/uploads/products/product-118-photo3.jpg"
-    ]
+    ],
+    "cost_price": 838.44
   },
   {
     "id": 119,
@@ -2493,7 +2611,8 @@
       "/uploads/products/product-119.svg",
       "/uploads/products/product-119-2.svg",
       "/uploads/products/product-119-3.svg"
-    ]
+    ],
+    "cost_price": 233.68
   },
   {
     "id": 120,
@@ -2514,7 +2633,8 @@
       "/uploads/products/product-120.svg",
       "/uploads/products/product-120-2.svg",
       "/uploads/products/product-120-3.svg"
-    ]
+    ],
+    "cost_price": 62.51
   },
   {
     "id": 121,
@@ -2535,7 +2655,8 @@
       "/uploads/products/product-121.svg",
       "/uploads/products/product-121-2.svg",
       "/uploads/products/product-121-3.svg"
-    ]
+    ],
+    "cost_price": 342.02
   },
   {
     "id": 122,
@@ -2556,7 +2677,8 @@
       "/uploads/products/product-122-photo.jpg",
       "/uploads/products/product-122-photo2.jpg",
       "/uploads/products/product-122-photo3.jpg"
-    ]
+    ],
+    "cost_price": 422.87
   },
   {
     "id": 123,
@@ -2577,7 +2699,8 @@
       "/uploads/products/product-123.svg",
       "/uploads/products/product-123-2.svg",
       "/uploads/products/product-123-3.svg"
-    ]
+    ],
+    "cost_price": 1073.38
   },
   {
     "id": 124,
@@ -2598,7 +2721,8 @@
       "/uploads/products/product-124-photo.jpg",
       "/uploads/products/product-124-photo2.jpg",
       "/uploads/products/product-124-photo3.jpg"
-    ]
+    ],
+    "cost_price": 122.14
   },
   {
     "id": 125,
@@ -2619,7 +2743,8 @@
       "/uploads/products/product-125-photo.jpg",
       "/uploads/products/product-125-photo2.jpg",
       "/uploads/products/product-125-photo3.jpg"
-    ]
+    ],
+    "cost_price": 669.26
   },
   {
     "id": 126,
@@ -2640,7 +2765,8 @@
       "/uploads/products/product-126-photo.jpg",
       "/uploads/products/product-126-photo2.jpg",
       "/uploads/products/product-126-photo3.jpg"
-    ]
+    ],
+    "cost_price": 1337.13
   },
   {
     "id": 127,
@@ -2661,7 +2787,8 @@
       "/uploads/products/product-127.svg",
       "/uploads/products/product-127-2.svg",
       "/uploads/products/product-127-3.svg"
-    ]
+    ],
+    "cost_price": 160.2
   },
   {
     "id": 128,
@@ -2682,7 +2809,8 @@
       "/uploads/products/product-128-photo.jpg",
       "/uploads/products/product-128-photo2.jpg",
       "/uploads/products/product-128-photo3.jpg"
-    ]
+    ],
+    "cost_price": 501.29
   },
   {
     "id": 129,
@@ -2703,7 +2831,8 @@
       "/uploads/products/product-129-photo.jpg",
       "/uploads/products/product-129-photo2.jpg",
       "/uploads/products/product-129-photo3.jpg"
-    ]
+    ],
+    "cost_price": 284.97
   },
   {
     "id": 130,
@@ -2724,7 +2853,8 @@
       "/uploads/products/product-130-photo.jpg",
       "/uploads/products/product-130-photo2.jpg",
       "/uploads/products/product-130-photo3.jpg"
-    ]
+    ],
+    "cost_price": 227.66
   },
   {
     "id": 131,
@@ -2745,7 +2875,8 @@
       "/uploads/products/product-131-photo.jpg",
       "/uploads/products/product-131-photo2.jpg",
       "/uploads/products/product-131-photo3.jpg"
-    ]
+    ],
+    "cost_price": 180.53
   },
   {
     "id": 132,
@@ -2766,7 +2897,8 @@
       "/uploads/products/product-132-photo.jpg",
       "/uploads/products/product-132-photo2.jpg",
       "/uploads/products/product-132-photo3.jpg"
-    ]
+    ],
+    "cost_price": 1270.42
   },
   {
     "id": 133,
@@ -2787,6 +2919,7 @@
       "/uploads/products/product-133-photo.jpg",
       "/uploads/products/product-133-photo2.jpg",
       "/uploads/products/product-133-photo3.jpg"
-    ]
+    ],
+    "cost_price": 192.28
   }
 ]

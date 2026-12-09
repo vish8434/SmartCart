@@ -13,19 +13,24 @@ function uploadedPaths(req) {
 }
 
 // @route GET /api/products  (supports ?search=&category=&minPrice=&maxPrice=&sortBy=&sortOrder=&page=&limit=)
-async function getProducts(req, res, next) {
-  try {
-    const { rows, total, page, limit, totalPages } = await productModel.listProducts(req.query);
-
-    res.json({
-      success: true,
-      products: rows,
-      pagination: { total, page, limit, totalPages },
-    });
-  } catch (err) {
-    next(err);
-  }
+// With includeCost (admin route) the purchase price is kept; the public route always strips it.
+function makeListHandler(includeCost) {
+  return async function listHandler(req, res, next) {
+    try {
+      const { rows, total, page, limit, totalPages } = await productModel.listProducts(req.query);
+      res.json({
+        success: true,
+        products: includeCost ? rows : rows.map(productModel.stripCost),
+        pagination: { total, page, limit, totalPages },
+      });
+    } catch (err) {
+      next(err);
+    }
+  };
 }
+
+const getProducts = makeListHandler(false);
+const getAdminProducts = makeListHandler(true);
 
 // @route GET /api/products/:id
 async function getProductById(req, res, next) {
@@ -35,9 +40,9 @@ async function getProductById(req, res, next) {
       return res.status(404).json({ success: false, message: 'Product not found' });
     }
 
-    const recommendations = await recommendationService.getRecommendations(product.id);
+    const recommendations = (await recommendationService.getRecommendations(product.id)).map(productModel.stripCost);
 
-    res.json({ success: true, product, recommendations });
+    res.json({ success: true, product: productModel.stripCost(product), recommendations });
   } catch (err) {
     next(err);
   }
@@ -46,7 +51,7 @@ async function getProductById(req, res, next) {
 // @route POST /api/products  (admin)
 async function createProduct(req, res, next) {
   try {
-    const { name, description, price, mrp, gst_percent, stock, category_id, sku } = req.body;
+    const { name, description, price, mrp, cost_price, gst_percent, stock, category_id, sku } = req.body;
     const images = uploadedPaths(req);
 
     const existingSku = await productModel.findProductBySKU(sku);
@@ -54,11 +59,16 @@ async function createProduct(req, res, next) {
       return res.status(409).json({ success: false, message: 'SKU already exists' });
     }
 
+    if (cost_price && Number(cost_price) < 0) {
+      return res.status(400).json({ success: false, message: 'Cost price cannot be negative' });
+    }
+
     const productId = await productModel.createProduct({
       name,
       description,
       price,
       mrp,
+      cost_price,
       gst_percent,
       stock,
       category_id,
@@ -84,7 +94,7 @@ async function updateProduct(req, res, next) {
       return res.status(404).json({ success: false, message: 'Product not found' });
     }
 
-    const { name, description, price, mrp, gst_percent, stock, category_id, kept_images } = req.body;
+    const { name, description, price, mrp, cost_price, gst_percent, stock, category_id, kept_images } = req.body;
 
     // kept_images (JSON array) = existing gallery images the admin chose to keep, in display order.
     let images;
@@ -106,6 +116,7 @@ async function updateProduct(req, res, next) {
       description,
       price,
       mrp,
+      cost_price,
       gst_percent,
       stock,
       category_id,
@@ -141,7 +152,7 @@ async function getProductBySKU(req, res, next) {
     if (!product) {
       return res.status(404).json({ success: false, message: 'Product not found for scanned QR code' });
     }
-    res.json({ success: true, product });
+    res.json({ success: true, product: productModel.stripCost(product) });
   } catch (err) {
     next(err);
   }
@@ -149,6 +160,7 @@ async function getProductBySKU(req, res, next) {
 
 module.exports = {
   getProducts,
+  getAdminProducts,
   getProductById,
   createProduct,
   updateProduct,

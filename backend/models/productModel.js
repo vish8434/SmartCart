@@ -29,6 +29,7 @@ async function createProduct(data) {
     description: data.description || null,
     price: Number(data.price),
     mrp: data.mrp ? Number(data.mrp) : null,
+    cost_price: data.cost_price ? Number(data.cost_price) : null,
     gst_percent: Number(data.gst_percent ?? 5),
     stock: Number(data.stock),
     category_id: data.category_id ? Number(data.category_id) : null,
@@ -61,6 +62,7 @@ async function updateProduct(id, data) {
   if (data.description !== undefined) product.description = data.description;
   if (data.price !== undefined) product.price = Number(data.price);
   if (data.mrp !== undefined) product.mrp = data.mrp ? Number(data.mrp) : null;
+  if (data.cost_price !== undefined) product.cost_price = data.cost_price ? Number(data.cost_price) : null;
   if (data.gst_percent !== undefined) product.gst_percent = Number(data.gst_percent);
   if (data.stock !== undefined) product.stock = Number(data.stock);
   if (data.category_id !== undefined) product.category_id = data.category_id ? Number(data.category_id) : null;
@@ -166,7 +168,15 @@ async function topSellingProducts(limit = 5) {
     .slice(0, limit);
 }
 
+// Purchase (cost) price is admin-only business data: remove it from anything a shopper can see.
+function stripCost(product) {
+  if (!product) return product;
+  const { cost_price, ...rest } = product;
+  return rest;
+}
+
 module.exports = {
+  stripCost,
   createProduct,
   setProductQRCode,
   updateProduct,

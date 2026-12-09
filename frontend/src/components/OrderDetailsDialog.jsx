@@ -130,6 +130,28 @@ export default function OrderDetailsDialog({ orderId, onClose }) {
             <Divider sx={{ my: 1 }} />
             <Row label="Grand Total" value={money(order.grand_total)} bold />
 
+            {order.profit !== undefined && (
+              <Box mt={2} p={1.5} borderRadius={2} bgcolor="rgba(13,148,136,0.08)">
+                <Typography variant="subtitle2" fontWeight={700}>
+                  Profit (admin only)
+                </Typography>
+                {order.profit === null ? (
+                  <Typography variant="body2" color="text.secondary">
+                    Cost price missing for one or more items.
+                  </Typography>
+                ) : order.status === 'cancelled' ? (
+                  <Typography variant="body2" color="text.secondary">
+                    No profit: order was cancelled.
+                  </Typography>
+                ) : (
+                  <>
+                    <Row label="Purchase cost" value={money(order.cost)} />
+                    <Row label="Gross profit (excl. GST)" value={money(order.profit)} bold />
+                  </>
+                )}
+              </Box>
+            )}
+
             {order.payment && (
               <Box mt={2}>
                 <Typography variant="subtitle2" fontWeight={700}>

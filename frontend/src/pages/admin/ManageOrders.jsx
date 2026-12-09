@@ -59,6 +59,20 @@ export default function ManageOrders() {
       valueFormatter: (value) => Number(value).toFixed(2),
     },
     {
+      field: 'profit',
+      headerName: 'Profit (₹)',
+      width: 120,
+      type: 'number',
+      renderCell: (params) =>
+        params.value === null || params.value === undefined ? (
+          <span style={{ color: '#94a3b8' }}>—</span>
+        ) : (
+          <span style={{ color: params.value > 0 ? '#0f766e' : '#64748b', fontWeight: 600 }}>
+            {Number(params.value).toFixed(2)}
+          </span>
+        ),
+    },
+    {
       field: 'status',
       headerName: 'Status',
       width: 180,
