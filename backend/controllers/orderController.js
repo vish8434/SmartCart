@@ -98,7 +98,15 @@ async function createOrder(req, res, next) {
 async function getOrderHistory(req, res, next) {
   try {
     const orders = await orderModel.findOrdersByUser(req.user.id);
-    res.json({ success: true, orders });
+    const details = await orderDetailModel.listAllDetails();
+    // Attach a short item list (no cost price) so the order cards can show what was bought.
+    const withItems = orders.map((o) => ({
+      ...o,
+      items: details
+        .filter((d) => d.order_id === o.id)
+        .map(({ product_name, quantity, price }) => ({ product_name, quantity, price })),
+    }));
+    res.json({ success: true, orders: withItems });
   } catch (err) {
     next(err);
   }
@@ -213,12 +221,20 @@ async function cancelOrder(req, res, next) {
   }
 }
 
-// @route PUT /api/orders/:id/status (admin)
+// Orders move forward one step at a time; they can only be cancelled before they ship.
+const ALLOWED_TRANSITIONS = {
+  pending: ['paid', 'cancelled'],
+  paid: ['shipped', 'cancelled'],
+  shipped: ['completed'],
+  completed: [],
+  cancelled: [],
+};
+
+// @route PUT /api/orders/:id/status (admin)  body: { status, courier_name?, tracking_number? }
 async function updateOrderStatus(req, res, next) {
   try {
-    const { status } = req.body;
-    const validStatuses = ['pending', 'paid', 'shipped', 'completed', 'cancelled'];
-    if (!validStatuses.includes(status)) {
+    const { status, courier_name, tracking_number } = req.body;
+    if (!Object.keys(ALLOWED_TRANSITIONS).includes(status)) {
       return res.status(400).json({ success: false, message: 'Invalid status value' });
     }
 
@@ -226,14 +242,30 @@ async function updateOrderStatus(req, res, next) {
     if (!existing) {
       return res.status(404).json({ success: false, message: 'Order not found' });
     }
-    if (existing.status === 'cancelled' && status !== 'cancelled') {
-      return res.status(400).json({ success: false, message: 'A cancelled order cannot be reactivated' });
+    if (existing.status === status) {
+      return res.status(400).json({ success: false, message: `Order is already ${status}` });
+    }
+    if (!ALLOWED_TRANSITIONS[existing.status].includes(status)) {
+      const next = ALLOWED_TRANSITIONS[existing.status];
+      return res.status(400).json({
+        success: false,
+        message: next.length
+          ? `A ${existing.status} order can only move to: ${next.join(' or ')}`
+          : `A ${existing.status} order cannot be changed any more`,
+      });
     }
 
-    if (status === 'cancelled' && existing.status !== 'cancelled') {
+    if (status === 'shipped' && (!courier_name?.trim() || !tracking_number?.trim())) {
+      return res.status(400).json({ success: false, message: 'Courier name and tracking number are required to ship an order' });
+    }
+
+    if (status === 'cancelled') {
       await applyCancellation(existing, 'Cancelled by admin');
     } else {
-      await orderModel.updateOrderStatus(req.params.id, status);
+      await orderModel.updateOrderStatus(req.params.id, status, {
+        courier_name: courier_name?.trim(),
+        tracking_number: tracking_number?.trim(),
+      });
     }
     const order = await orderModel.findOrderById(req.params.id);
     res.json({ success: true, message: 'Order status updated', order });

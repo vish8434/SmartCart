@@ -6,8 +6,8 @@
     "product_name": "Basmati Rice 5kg",
     "quantity": 1,
     "price": 450,
-    "subtotal": 450,
-    "cost_price": 397.45
+    "cost_price": 397.45,
+    "subtotal": 450
   },
   {
     "id": 2,
@@ -16,8 +16,8 @@
     "product_name": "Sunflower Oil 1L",
     "quantity": 2,
     "price": 150,
-    "subtotal": 300,
-    "cost_price": 135.42
+    "cost_price": 135.42,
+    "subtotal": 300
   },
   {
     "id": 3,
@@ -26,8 +26,8 @@
     "product_name": "Toned Milk 1L",
     "quantity": 3,
     "price": 55,
-    "subtotal": 165,
-    "cost_price": 46.4
+    "cost_price": 46.4,
+    "subtotal": 165
   },
   {
     "id": 4,
@@ -36,8 +36,8 @@
     "product_name": "Herbal Soap 100g",
     "quantity": 2,
     "price": 40,
-    "subtotal": 80,
-    "cost_price": 26.73
+    "cost_price": 26.73,
+    "subtotal": 80
   },
   {
     "id": 5,
@@ -46,8 +46,8 @@
     "product_name": "Shampoo 200ml",
     "quantity": 1,
     "price": 180,
-    "subtotal": 180,
-    "cost_price": 107.35
+    "cost_price": 107.35,
+    "subtotal": 180
   },
   {
     "id": 6,
@@ -56,8 +56,8 @@
     "product_name": "Coca Cola 750ml",
     "quantity": 4,
     "price": 45,
-    "subtotal": 180,
-    "cost_price": 35.27
+    "cost_price": 35.27,
+    "subtotal": 180
   },
   {
     "id": 7,
@@ -66,8 +66,8 @@
     "product_name": "Potato Chips 100g",
     "quantity": 2,
     "price": 35,
-    "subtotal": 70,
-    "cost_price": 24.73
+    "cost_price": 24.73,
+    "subtotal": 70
   },
   {
     "id": 8,
@@ -76,8 +76,8 @@
     "product_name": "Wheat Flour 5kg",
     "quantity": 2,
     "price": 220,
-    "subtotal": 440,
-    "cost_price": 195.85
+    "cost_price": 195.85,
+    "subtotal": 440
   },
   {
     "id": 9,
@@ -86,8 +86,8 @@
     "product_name": "Processed Cheese 200g",
     "quantity": 1,
     "price": 130,
-    "subtotal": 130,
-    "cost_price": 111.17
+    "cost_price": 111.17,
+    "subtotal": 130
   },
   {
     "id": 10,
@@ -96,8 +96,8 @@
     "product_name": "Orange Juice 1L",
     "quantity": 1,
     "price": 110,
-    "subtotal": 110,
-    "cost_price": 85.09
+    "cost_price": 85.09,
+    "subtotal": 110
   },
   {
     "id": 11,
@@ -106,8 +106,8 @@
     "product_name": "Namkeen Mix 200g",
     "quantity": 3,
     "price": 60,
-    "subtotal": 180,
-    "cost_price": 43.59
+    "cost_price": 43.59,
+    "subtotal": 180
   },
   {
     "id": 12,
@@ -116,8 +116,8 @@
     "product_name": "Mineral Water 1L",
     "quantity": 6,
     "price": 20,
-    "subtotal": 120,
-    "cost_price": 15.79
+    "cost_price": 15.79,
+    "subtotal": 120
   },
   {
     "id": 13,
@@ -126,8 +126,8 @@
     "product_name": "Processed Cheese 200g",
     "quantity": 1,
     "price": 130,
-    "subtotal": 130,
-    "cost_price": 111.17
+    "cost_price": 111.17,
+    "subtotal": 130
   },
   {
     "id": 14,
@@ -136,8 +136,8 @@
     "product_name": "Potato Chips 100g",
     "quantity": 3,
     "price": 35,
-    "subtotal": 105,
-    "cost_price": 24.73
+    "cost_price": 24.73,
+    "subtotal": 105
   },
   {
     "id": 15,
@@ -146,8 +146,8 @@
     "product_name": "Redmi Note 4 Foldable",
     "quantity": 1,
     "price": 10000,
-    "subtotal": 10000,
-    "cost_price": 7590.35
+    "cost_price": 7590.35,
+    "subtotal": 10000
   },
   {
     "id": 16,
@@ -156,8 +156,8 @@
     "product_name": "Mechanical Keyboard",
     "quantity": 2,
     "price": 2499,
-    "subtotal": 4998,
-    "cost_price": 2074.46
+    "cost_price": 2074.46,
+    "subtotal": 4998
   },
   {
     "id": 17,
@@ -166,8 +166,8 @@
     "product_name": "Redmi Note 4 Foldable",
     "quantity": 2,
     "price": 10000,
-    "subtotal": 20000,
-    "cost_price": 7590.35
+    "cost_price": 7590.35,
+    "subtotal": 20000
   },
   {
     "id": 18,
@@ -176,8 +176,8 @@
     "product_name": "Phone Charger 25W",
     "quantity": 1,
     "price": 899,
-    "subtotal": 899,
-    "cost_price": 758.34
+    "cost_price": 758.34,
+    "subtotal": 899
   },
   {
     "id": 19,
@@ -186,8 +186,8 @@
     "product_name": "Chess Set",
     "quantity": 1,
     "price": 449,
-    "subtotal": 449,
-    "cost_price": 300.16
+    "cost_price": 300.16,
+    "subtotal": 449
   },
   {
     "id": 20,
@@ -196,8 +196,8 @@
     "product_name": "Board Game Ludo",
     "quantity": 1,
     "price": 299,
-    "subtotal": 299,
-    "cost_price": 169.41
+    "cost_price": 169.41,
+    "subtotal": 299
   },
   {
     "id": 21,
@@ -206,8 +206,8 @@
     "product_name": "Coca Cola 750ml",
     "quantity": 1,
     "price": 45,
-    "subtotal": 45,
-    "cost_price": 35.27
+    "cost_price": 35.27,
+    "subtotal": 45
   },
   {
     "id": 22,
@@ -216,8 +216,8 @@
     "product_name": "Apple Juice 1L",
     "quantity": 1,
     "price": 125,
-    "subtotal": 125,
-    "cost_price": 94.18
+    "cost_price": 94.18,
+    "subtotal": 125
   },
   {
     "id": 23,
@@ -226,8 +226,8 @@
     "product_name": "Sugar 1kg",
     "quantity": 1,
     "price": 48,
-    "subtotal": 48,
-    "cost_price": 42.75
+    "cost_price": 42.75,
+    "subtotal": 48
   },
   {
     "id": 24,
@@ -236,7 +236,27 @@
     "product_name": "Moong Dal 1kg",
     "quantity": 1,
     "price": 140,
-    "subtotal": 140,
-    "cost_price": 124.86
+    "cost_price": 124.86,
+    "subtotal": 140
+  },
+  {
+    "id": 25,
+    "order_id": 9,
+    "product_id": 27,
+    "product_name": "Apple Juice 1L",
+    "quantity": 3,
+    "price": 125,
+    "cost_price": 94.18,
+    "subtotal": 375
+  },
+  {
+    "id": 26,
+    "order_id": 9,
+    "product_id": 108,
+    "product_name": "A4 Paper Ream",
+    "quantity": 3,
+    "price": 320,
+    "cost_price": 208.3,
+    "subtotal": 960
   }
 ]

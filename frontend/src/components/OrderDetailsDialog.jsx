@@ -17,6 +17,7 @@ import {
   Alert,
 } from '@mui/material';
 import Loader from './Loader';
+import OrderTimeline from './OrderTimeline';
 import { orderService } from '../services/orderService';
 import { formatAddress } from '../utils/address';
 
@@ -103,6 +104,8 @@ export default function OrderDetailsDialog({ orderId, onClose }) {
                 {order.cancel_reason ? ` — ${order.cancel_reason}` : ''}
               </Alert>
             )}
+
+            <OrderTimeline order={order} />
 
             <Table size="small" sx={{ my: 2 }}>
               <TableHead>

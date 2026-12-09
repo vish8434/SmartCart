@@ -3,12 +3,6 @@ import { useNavigate } from 'react-router-dom';
 import {
   Box,
   Typography,
-  Paper,
-  Table,
-  TableHead,
-  TableBody,
-  TableRow,
-  TableCell,
   Chip,
   Button,
   Dialog,
@@ -17,8 +11,10 @@ import {
   DialogActions,
   TextField,
   Link,
+  Alert,
 } from '@mui/material';
 import { toast } from 'react-toastify';
+import AccountLayout from '../../components/AccountLayout';
 import Loader from '../../components/Loader';
 import OrderDetailsDialog from '../../components/OrderDetailsDialog';
 import { orderService } from '../../services/orderService';
@@ -32,6 +28,13 @@ const statusColors = {
   completed: 'success',
   cancelled: 'error',
 };
+
+// "Coca Cola 750ml × 2, Sugar 1kg × 1, +1 more"
+function itemSummary(items = []) {
+  const shown = items.slice(0, 3).map((i) => `${i.product_name} × ${i.quantity}`);
+  const more = items.length - shown.length;
+  return more > 0 ? `${shown.join(', ')}, +${more} more` : shown.join(', ');
+}
 
 export default function OrderHistory() {
   const [orders, setOrders] = useState([]);
@@ -64,58 +67,74 @@ export default function OrderHistory() {
     }
   };
 
-  if (loading) return <Loader />;
-
   return (
-    <Box>
-      <Typography variant="h5" fontWeight={700} mb={3}>
-        My Order History
+    <AccountLayout>
+      <Typography variant="h6" fontWeight={700} mb={2}>
+        My Orders
       </Typography>
 
-      {orders.length === 0 ? (
-        <Paper sx={{ p: 4, textAlign: 'center' }}>
-          <Typography color="text.secondary">You have not placed any orders yet.</Typography>
-        </Paper>
+      {loading ? (
+        <Loader height="20vh" />
+      ) : orders.length === 0 ? (
+        <>
+          <Alert severity="info" sx={{ mb: 2 }}>
+            You have not placed any orders yet.
+          </Alert>
+          <Button variant="contained" disableElevation onClick={() => navigate('/products')}>
+            Start Shopping
+          </Button>
+        </>
       ) : (
-        <Paper>
-          <Table>
-            <TableHead>
-              <TableRow>
-                <TableCell>Order Number</TableCell>
-                <TableCell>Date</TableCell>
-                <TableCell align="right">Grand Total</TableCell>
-                <TableCell>Status</TableCell>
-                <TableCell align="right">Actions</TableCell>
-              </TableRow>
-            </TableHead>
-            <TableBody>
-              {orders.map((order) => (
-                <TableRow key={order.id} hover>
-                  <TableCell>
-                    <Link component="button" underline="hover" onClick={() => setDetailsId(order.id)}>
-                      {order.order_number}
-                    </Link>
-                  </TableCell>
-                  <TableCell>{new Date(order.created_at).toLocaleString('en-IN')}</TableCell>
-                  <TableCell align="right">₹{Number(order.grand_total).toFixed(2)}</TableCell>
-                  <TableCell>
-                    <Chip label={order.status} color={statusColors[order.status] || 'default'} size="small" />
-                  </TableCell>
-                  <TableCell align="right">
-                    <Button size="small" onClick={() => navigate(`/orders/${order.id}/invoice`)}>
-                      Invoice
-                    </Button>
-                    {CANCELLABLE.includes(order.status) && (
-                      <Button size="small" color="error" onClick={() => setCancelTarget(order)}>
-                        Cancel
-                      </Button>
-                    )}
-                  </TableCell>
-                </TableRow>
-              ))}
-            </TableBody>
-          </Table>
-        </Paper>
+        orders.map((order) => (
+          <Box key={order.id} sx={{ border: '1px solid', borderColor: 'divider', borderRadius: 2, p: 2, mb: 1.5 }}>
+            <Box display="flex" alignItems="center" gap={1} flexWrap="wrap">
+              <Chip label={order.status.toUpperCase()} color={statusColors[order.status] || 'default'} size="small" />
+              <Typography variant="caption" color="text.secondary">
+                {new Date(order.created_at).toLocaleString('en-IN')}
+              </Typography>
+            </Box>
+
+            <Box display="flex" justifyContent="space-between" alignItems="baseline" gap={2} mt={1} flexWrap="wrap">
+              <Typography fontWeight={700}>
+                <Link component="button" underline="hover" onClick={() => setDetailsId(order.id)} sx={{ fontWeight: 700 }}>
+                  {order.order_number}
+                </Link>
+              </Typography>
+              <Typography fontWeight={700}>₹{Number(order.grand_total).toFixed(2)}</Typography>
+            </Box>
+
+            {order.items?.length > 0 && (
+              <Typography variant="body2" color="text.secondary" mt={0.5}>
+                {itemSummary(order.items)}
+              </Typography>
+            )}
+
+            {order.status === 'shipped' && order.courier_name && (
+              <Typography variant="body2" mt={0.5} sx={{ color: 'primary.main', fontWeight: 600 }}>
+                Shipped via {order.courier_name} · Tracking no. {order.tracking_number}
+              </Typography>
+            )}
+            {order.status === 'completed' && order.delivered_at && (
+              <Typography variant="body2" mt={0.5} sx={{ color: 'success.main', fontWeight: 600 }}>
+                Delivered on {new Date(order.delivered_at).toLocaleDateString('en-IN')}
+              </Typography>
+            )}
+
+            <Box mt={1}>
+              <Button size="small" onClick={() => setDetailsId(order.id)}>
+                Details
+              </Button>
+              <Button size="small" onClick={() => navigate(`/orders/${order.id}/invoice`)}>
+                Invoice
+              </Button>
+              {CANCELLABLE.includes(order.status) && (
+                <Button size="small" color="error" onClick={() => setCancelTarget(order)}>
+                  Cancel
+                </Button>
+              )}
+            </Box>
+          </Box>
+        ))
       )}
 
       <Dialog open={Boolean(cancelTarget)} onClose={() => setCancelTarget(null)} fullWidth maxWidth="xs">
@@ -145,6 +164,6 @@ export default function OrderHistory() {
         </DialogActions>
       </Dialog>
       <OrderDetailsDialog orderId={detailsId} onClose={() => setDetailsId(null)} />
-    </Box>
+    </AccountLayout>
   );
 }
