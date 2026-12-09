@@ -1,0 +1,92 @@
+import React, { useEffect, useState } from 'react';
+import {
+  Dialog,
+  DialogTitle,
+  DialogContent,
+  DialogActions,
+  Button,
+  Autocomplete,
+  TextField,
+  Typography,
+  Box,
+} from '@mui/material';
+import LocalShippingIcon from '@mui/icons-material/LocalShipping';
+import { toast } from 'react-toastify';
+import { orderService } from '../services/orderService';
+
+export const COURIERS = ['Delhivery', 'Blue Dart', 'DTDC', 'India Post', 'Ecom Express', 'Xpressbees', 'Shadowfax', 'Own delivery'];
+
+// Collects courier + tracking number and marks the order as shipped.
+export default function ShipOrderDialog({ order, onClose, onShipped }) {
+  const [courier, setCourier] = useState('');
+  const [tracking, setTracking] = useState('');
+  const [saving, setSaving] = useState(false);
+
+  useEffect(() => {
+    if (order) {
+      setCourier('');
+      setTracking('');
+    }
+  }, [order]);
+
+  const canSave = courier.trim() && tracking.trim();
+
+  const handleShip = async () => {
+    setSaving(true);
+    try {
+      await orderService.updateOrderStatus(order.id, 'shipped', { courier_name: courier, tracking_number: tracking });
+      toast.success(`Order ${order.order_number} marked as shipped`);
+      onShipped();
+    } catch (err) {
+      toast.error(err.response?.data?.message || 'Failed to ship order');
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  return (
+    <Dialog open={Boolean(order)} onClose={onClose} fullWidth maxWidth="xs">
+      <DialogTitle>Ship order {order?.order_number}</DialogTitle>
+      <DialogContent>
+        <Typography variant="body2" color="text.secondary" mb={2}>
+          Hand the parcel to the courier, then enter their details. The customer will see them on their order.
+          {order?.shipping_address && (
+            <Box component="span" display="block" mt={1}>
+              Deliver to: <b>{order.shipping_address.full_name}</b>, {order.shipping_address.city}, {order.shipping_address.state} -{' '}
+              {order.shipping_address.pincode}
+            </Box>
+          )}
+        </Typography>
+        <Autocomplete
+          freeSolo
+          options={COURIERS}
+          inputValue={courier}
+          onInputChange={(e, v) => setCourier(v)}
+          renderInput={(params) => <TextField {...params} label="Courier / delivery partner" margin="dense" required />}
+        />
+        <TextField
+          fullWidth
+          margin="dense"
+          label="Tracking number (AWB)"
+          value={tracking}
+          onChange={(e) => setTracking(e.target.value)}
+          required
+        />
+      </DialogContent>
+      <DialogActions>
+        <Button onClick={onClose} disabled={saving}>
+          Cancel
+        </Button>
+        <Button
+          variant="contained"
+          disableElevation
+          startIcon={<LocalShippingIcon />}
+          onClick={handleShip}
+          disabled={!canSave || saving}
+        >
+          {saving ? 'Saving...' : 'Mark as Shipped'}
+        </Button>
+      </DialogActions>
+    </Dialog>
+  );
+}

@@ -214,5 +214,23 @@
     "quantity": 1,
     "price": 140,
     "subtotal": 140
+  },
+  {
+    "id": 25,
+    "order_id": 9,
+    "product_id": 27,
+    "product_name": "Apple Juice 1L",
+    "quantity": 3,
+    "price": 125,
+    "subtotal": 375
+  },
+  {
+    "id": 26,
+    "order_id": 9,
+    "product_id": 108,
+    "product_name": "A4 Paper Ream",
+    "quantity": 3,
+    "price": 320,
+    "subtotal": 960
   }
 ]

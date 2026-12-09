@@ -31,6 +31,7 @@ async function createOrder({ orderNumber, userId, totalAmount, gstAmount, grandT
     gst_amount: Number(gstAmount.toFixed(2)),
     grand_total: Number(grandTotal.toFixed(2)),
     status: 'pending',
+    status_history: [{ status: 'pending', at: now }],
     created_at: now,
     updated_at: now,
   });
@@ -38,12 +39,24 @@ async function createOrder({ orderNumber, userId, totalAmount, gstAmount, grandT
   return id;
 }
 
-async function updateOrderStatus(orderId, status) {
+// Moves an order to a new status and records it in the timeline. `extra` carries shipping details
+// (courier_name, tracking_number) when the order is marked shipped.
+async function updateOrderStatus(orderId, status, extra = {}) {
   const orders = readJSON(DATA_FILE);
   const order = orders.find((o) => o.id === Number(orderId));
   if (!order) return;
+  const now = new Date().toISOString();
+  if (order.status !== status) {
+    order.status_history = [...(order.status_history || []), { status, at: now }];
+  }
   order.status = status;
-  order.updated_at = new Date().toISOString();
+  order.updated_at = now;
+  if (status === 'shipped') {
+    order.courier_name = extra.courier_name || order.courier_name || null;
+    order.tracking_number = extra.tracking_number || order.tracking_number || null;
+    order.shipped_at = now;
+  }
+  if (status === 'completed') order.delivered_at = now;
   writeJSON(DATA_FILE, orders);
 }
 
@@ -53,6 +66,7 @@ async function markCancelled(orderId, reason) {
   if (!order) return;
   const now = new Date().toISOString();
   order.status = 'cancelled';
+  order.status_history = [...(order.status_history || []), { status: 'cancelled', at: now }];
   order.cancel_reason = reason || null;
   order.cancelled_at = now;
   order.updated_at = now;

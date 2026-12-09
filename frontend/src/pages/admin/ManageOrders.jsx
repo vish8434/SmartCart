@@ -1,9 +1,12 @@
 import React, { useEffect, useState } from 'react';
-import { Box, Typography, Chip, MenuItem, Select, Link } from '@mui/material';
+import { Box, Typography, Chip, Link, Button, ToggleButtonGroup, ToggleButton } from '@mui/material';
 import { DataGrid } from '@mui/x-data-grid';
+import LocalShippingIcon from '@mui/icons-material/LocalShipping';
+import TaskAltIcon from '@mui/icons-material/TaskAlt';
 import { toast } from 'react-toastify';
 import Loader from '../../components/Loader';
 import OrderDetailsDialog from '../../components/OrderDetailsDialog';
+import ShipOrderDialog from '../../components/ShipOrderDialog';
 import { orderService } from '../../services/orderService';
 
 const statusColors = {
@@ -14,12 +17,14 @@ const statusColors = {
   cancelled: 'error',
 };
 
-const STATUS_OPTIONS = ['pending', 'paid', 'shipped', 'completed', 'cancelled'];
+const FILTERS = ['all', 'pending', 'paid', 'shipped', 'completed', 'cancelled'];
 
 export default function ManageOrders() {
   const [orders, setOrders] = useState([]);
   const [loading, setLoading] = useState(true);
   const [detailsId, setDetailsId] = useState(null);
+  const [shipTarget, setShipTarget] = useState(null);
+  const [filter, setFilter] = useState('all');
 
   const loadOrders = () => {
     setLoading(true);
@@ -33,73 +38,146 @@ export default function ManageOrders() {
     loadOrders();
   }, []);
 
-  const handleStatusChange = async (id, status) => {
+  const changeStatus = async (order, status, confirmText) => {
+    if (confirmText && !window.confirm(confirmText)) return;
     try {
-      await orderService.updateOrderStatus(id, status);
-      toast.success('Order status updated');
+      await orderService.updateOrderStatus(order.id, status);
+      toast.success(`Order ${order.order_number} is now ${status}`);
       loadOrders();
     } catch (err) {
       toast.error(err.response?.data?.message || 'Failed to update status');
     }
   };
 
+  // Each status offers only its valid next step, so orders can't skip stages.
+  const renderActions = ({ row }) => {
+    switch (row.status) {
+      case 'pending':
+        return (
+          <Button size="small" onClick={() => changeStatus(row, 'paid', `Mark ${row.order_number} as paid?`)}>
+            Mark Paid
+          </Button>
+        );
+      case 'paid':
+        return (
+          <>
+            <Button size="small" startIcon={<LocalShippingIcon />} onClick={() => setShipTarget(row)}>
+              Ship
+            </Button>
+            <Button
+              size="small"
+              color="error"
+              onClick={() => changeStatus(row, 'cancelled', `Cancel ${row.order_number}? Stock will be restored and the payment refunded.`)}
+            >
+              Cancel
+            </Button>
+          </>
+        );
+      case 'shipped':
+        return (
+          <Button
+            size="small"
+            color="success"
+            startIcon={<TaskAltIcon />}
+            onClick={() => changeStatus(row, 'completed', `Confirm ${row.order_number} was delivered to the customer?`)}
+          >
+            Mark Delivered
+          </Button>
+        );
+      default:
+        return <Typography variant="caption" color="text.secondary">—</Typography>;
+    }
+  };
+
   const columns = [
-    { field: 'order_number', headerName: 'Order Number', width: 180, renderCell: (params) => (
+    {
+      field: 'order_number',
+      headerName: 'Order Number',
+      width: 180,
+      renderCell: (params) => (
         <Link component="button" underline="hover" onClick={() => setDetailsId(params.row.id)}>
           {params.value}
         </Link>
       ),
     },
-    { field: 'customer_name', headerName: 'Customer', flex: 1 },
-    { field: 'customer_email', headerName: 'Email', flex: 1 },
+    { field: 'customer_name', headerName: 'Customer', flex: 1, minWidth: 130 },
     {
       field: 'grand_total',
       headerName: 'Grand Total (₹)',
-      width: 140,
+      width: 130,
       valueFormatter: (value) => Number(value).toFixed(2),
     },
     {
       field: 'status',
       headerName: 'Status',
-      width: 180,
-      renderCell: (params) => (
-        <Select
-          size="small"
-          value={params.value}
-          onChange={(e) => handleStatusChange(params.row.id, e.target.value)}
-        >
-          {STATUS_OPTIONS.map((s) => (
-            <MenuItem key={s} value={s}>
-              <Chip label={s} color={statusColors[s]} size="small" />
-            </MenuItem>
-          ))}
-        </Select>
-      ),
+      width: 120,
+      renderCell: (params) => <Chip label={params.value} color={statusColors[params.value]} size="small" />,
+    },
+    {
+      field: 'courier_name',
+      headerName: 'Courier / Tracking',
+      width: 200,
+      sortable: false,
+      valueGetter: (value, row) => (row.courier_name ? `${row.courier_name} · ${row.tracking_number}` : ''),
+      renderCell: (params) => params.value || <span style={{ color: '#94a3b8' }}>—</span>,
     },
     {
       field: 'created_at',
       headerName: 'Date',
-      width: 180,
+      width: 170,
       valueFormatter: (value) => new Date(value).toLocaleString('en-IN'),
     },
+    { field: 'actions', headerName: 'Next step', width: 230, sortable: false, renderCell: renderActions },
   ];
 
-  if (loading) return <Loader />;
+  if (loading && !orders.length) return <Loader />;
+
+  const counts = FILTERS.reduce((acc, f) => ({ ...acc, [f]: f === 'all' ? orders.length : orders.filter((o) => o.status === f).length }), {});
+  const visible = filter === 'all' ? orders : orders.filter((o) => o.status === filter);
 
   return (
     <Box>
-      <Typography variant="h5" fontWeight={700} mb={3}>
+      <Typography variant="h5" fontWeight={700} mb={1}>
         Manage Orders
       </Typography>
+      <Typography variant="body2" color="text.secondary" mb={2}>
+        Flow: Paid → Ship (courier + tracking number) → Mark Delivered. Orders can only be cancelled before they ship.
+      </Typography>
+
+      <ToggleButtonGroup
+        exclusive
+        size="small"
+        color="primary"
+        value={filter}
+        onChange={(e, v) => v && setFilter(v)}
+        sx={{ mb: 2, flexWrap: 'wrap' }}
+      >
+        {FILTERS.map((f) => (
+          <ToggleButton key={f} value={f} sx={{ textTransform: 'capitalize', px: 2 }}>
+            {f} ({counts[f]})
+          </ToggleButton>
+        ))}
+      </ToggleButtonGroup>
+
       <Box sx={{ height: 560, bgcolor: 'background.paper' }}>
         <DataGrid
-          rows={orders}
+          rows={visible}
           columns={columns}
           pageSizeOptions={[10, 25, 50]}
           initialState={{ pagination: { paginationModel: { pageSize: 10 } } }}
+          loading={loading}
         />
       </Box>
+
       <OrderDetailsDialog orderId={detailsId} onClose={() => setDetailsId(null)} />
+      <ShipOrderDialog
+        order={shipTarget}
+        onClose={() => setShipTarget(null)}
+        onShipped={() => {
+          setShipTarget(null);
+          loadOrders();
+        }}
+      />
     </Box>
   );
 }
