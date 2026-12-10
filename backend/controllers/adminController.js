@@ -46,6 +46,16 @@ async function getReports(req, res, next) {
   }
 }
 
+// @route GET /api/admin/delivery-staff  - active delivery people, for the "assign" dropdown
+async function getDeliveryStaff(req, res, next) {
+  try {
+    const staff = await userModel.listByRole('delivery');
+    res.json({ success: true, staff: staff.map(({ id, name, phone }) => ({ id, name, phone })) });
+  } catch (err) {
+    next(err);
+  }
+}
+
 // @route GET /api/admin/users
 async function getUsers(req, res, next) {
   try {
@@ -79,7 +89,7 @@ async function updateUserStatus(req, res, next) {
 async function updateUserRole(req, res, next) {
   try {
     const { role } = req.body;
-    if (!['customer', 'admin'].includes(role)) {
+    if (!['customer', 'admin', 'delivery'].includes(role)) {
       return res.status(400).json({ success: false, message: 'Invalid role value' });
     }
     await userModel.setUserRole(req.params.id, role);
@@ -105,4 +115,4 @@ async function createUser(req, res, next) {
   }
 }
 
-module.exports = { getDashboard, getReports, createUser, getUsers, updateUserStatus, updateUserRole };
+module.exports = { getDashboard, getReports, getDeliveryStaff, createUser, getUsers, updateUserStatus, updateUserRole };

@@ -5,6 +5,10 @@ import MainLayout from '../layouts/MainLayout';
 import AdminLayout from '../layouts/AdminLayout';
 import ProtectedRoute from './ProtectedRoute';
 import AdminRoute from './AdminRoute';
+import DeliveryRoute from './DeliveryRoute';
+import DeliveryLayout from '../layouts/DeliveryLayout';
+import Deliveries from '../pages/delivery/Deliveries';
+import DeliveryPassword from '../pages/delivery/DeliveryPassword';
 import ScrollToTop from '../components/ScrollToTop';
 
 import Login from '../pages/public/Login';
@@ -96,6 +100,19 @@ export default function AppRoutes() {
             </ProtectedRoute>
           }
         />
+      </Route>
+
+      {/* Delivery staff get their own minimal layout */}
+      <Route
+        path="/delivery"
+        element={
+          <DeliveryRoute>
+            <DeliveryLayout />
+          </DeliveryRoute>
+        }
+      >
+        <Route index element={<Deliveries />} />
+        <Route path="password" element={<DeliveryPassword />} />
       </Route>
 
       {/* Admin routes use a dedicated sidebar layout */}

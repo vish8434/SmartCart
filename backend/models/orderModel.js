@@ -55,8 +55,31 @@ async function updateOrderStatus(orderId, status, extra = {}) {
     order.courier_name = extra.courier_name || order.courier_name || null;
     order.tracking_number = extra.tracking_number || order.tracking_number || null;
     order.shipped_at = now;
+    // The customer reads this 4-digit code to the delivery person at the door to confirm the handover.
+    order.delivery_otp = order.delivery_otp || String(1000 + Math.floor(Math.random() * 9000));
+    if (extra.assigned_to !== undefined) order.assigned_to = extra.assigned_to;
   }
-  if (status === 'completed') order.delivered_at = now;
+  if (status === 'completed') {
+    order.delivered_at = now;
+    if (extra.delivered_by !== undefined) order.delivered_by = extra.delivered_by;
+  }
+  writeJSON(DATA_FILE, orders);
+}
+
+// Orders handed to a delivery person, newest first.
+async function listByAssignee(userId) {
+  const rows = readJSON(DATA_FILE)
+    .filter((o) => o.assigned_to === Number(userId) && ['shipped', 'completed'].includes(o.status))
+    .sort(byNewest);
+  return Promise.all(rows.map(withCustomer));
+}
+
+async function assignOrder(orderId, userId) {
+  const orders = readJSON(DATA_FILE);
+  const order = orders.find((o) => o.id === Number(orderId));
+  if (!order) return;
+  order.assigned_to = userId === null ? null : Number(userId);
+  order.updated_at = new Date().toISOString();
   writeJSON(DATA_FILE, orders);
 }
 
@@ -135,6 +158,8 @@ async function activeOrderIds() {
 module.exports = {
   createOrder,
   updateOrderStatus,
+  listByAssignee,
+  assignOrder,
   markCancelled,
   findOrderById,
   findOrdersByUser,

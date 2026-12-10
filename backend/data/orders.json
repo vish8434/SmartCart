@@ -30,7 +30,18 @@
     "courier_name": "Delhivery",
     "tracking_number": "DLV1007919",
     "shipped_at": "2026-11-26T10:58:30.304Z",
-    "delivered_at": "2026-11-26T11:58:30.304Z"
+    "delivered_at": "2026-11-26T11:58:30.304Z",
+    "shipping_address": {
+      "full_name": "Vishal Jadhav",
+      "phone": "9876789876",
+      "pincode": "123356",
+      "line1": "New Raod",
+      "line2": "Near TownHall",
+      "landmark": "",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "type": "Home"
+    }
   },
   {
     "id": 2,
@@ -58,7 +69,20 @@
     ],
     "courier_name": "Delhivery",
     "tracking_number": "DLV1015838",
-    "shipped_at": "2026-11-28T10:58:30.306Z"
+    "shipped_at": "2026-11-28T10:58:30.306Z",
+    "assigned_to": 5,
+    "delivery_otp": "3152",
+    "shipping_address": {
+      "full_name": "Vishal Jadhav",
+      "phone": "9876789876",
+      "pincode": "123356",
+      "line1": "New Raod",
+      "line2": "Near TownHall",
+      "landmark": "",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "type": "Home"
+    }
   },
   {
     "id": 3,
@@ -75,7 +99,18 @@
         "status": "pending",
         "at": "2026-11-30T08:58:30.306Z"
       }
-    ]
+    ],
+    "shipping_address": {
+      "full_name": "Vishal Jadhav",
+      "phone": "9876789876",
+      "pincode": "123356",
+      "line1": "New Raod",
+      "line2": "Near TownHall",
+      "landmark": "",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "type": "Home"
+    }
   },
   {
     "id": 4,
@@ -108,7 +143,18 @@
     "courier_name": "Delhivery",
     "tracking_number": "DLV1031676",
     "shipped_at": "2026-11-24T10:58:30.306Z",
-    "delivered_at": "2026-11-24T11:58:30.306Z"
+    "delivered_at": "2026-11-24T11:58:30.306Z",
+    "shipping_address": {
+      "full_name": "Swati More",
+      "phone": "9876789764",
+      "pincode": "345678",
+      "line1": "Old Road",
+      "line2": "Near Ship Road",
+      "landmark": "",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "type": "Home"
+    }
   },
   {
     "id": 5,
@@ -129,7 +175,18 @@
         "status": "paid",
         "at": "2026-11-29T09:58:30.306Z"
       }
-    ]
+    ],
+    "shipping_address": {
+      "full_name": "Swati More",
+      "phone": "9876789764",
+      "pincode": "345678",
+      "line1": "Old Road",
+      "line2": "Near Ship Road",
+      "landmark": "",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "type": "Home"
+    }
   },
   {
     "id": 6,
@@ -156,7 +213,18 @@
         "status": "cancelled",
         "at": "2026-12-01T10:27:12.569Z"
       }
-    ]
+    ],
+    "shipping_address": {
+      "full_name": "Vishal Jadhav",
+      "phone": "9876789876",
+      "pincode": "123356",
+      "line1": "New Raod",
+      "line2": "Near TownHall",
+      "landmark": "",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "type": "Home"
+    }
   },
   {
     "id": 7,
@@ -165,9 +233,9 @@
     "total_amount": 26645,
     "gst_amount": 2151.22,
     "grand_total": 28796.22,
-    "status": "paid",
+    "status": "completed",
     "created_at": "2026-12-02T12:40:31.788Z",
-    "updated_at": "2026-12-02T12:40:31.815Z",
+    "updated_at": "2026-12-10T05:04:24.358Z",
     "status_history": [
       {
         "status": "pending",
@@ -176,8 +244,34 @@
       {
         "status": "paid",
         "at": "2026-12-02T13:40:31.788Z"
+      },
+      {
+        "status": "shipped",
+        "at": "2026-12-10T04:58:33.591Z"
+      },
+      {
+        "status": "completed",
+        "at": "2026-12-10T05:04:24.358Z"
       }
-    ]
+    ],
+    "courier_name": "Xpressbees",
+    "tracking_number": "WEWE9988",
+    "shipped_at": "2026-12-10T04:58:33.591Z",
+    "delivery_otp": "3840",
+    "assigned_to": 6,
+    "shipping_address": {
+      "full_name": "Vishal Jadhav",
+      "phone": "9876789876",
+      "pincode": "123356",
+      "line1": "New Raod",
+      "line2": "Near TownHall",
+      "landmark": "",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "type": "Home"
+    },
+    "delivered_at": "2026-12-10T05:04:24.358Z",
+    "delivered_by": 6
   },
   {
     "id": 8,

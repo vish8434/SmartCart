@@ -7,6 +7,7 @@ import { toast } from 'react-toastify';
 import Loader from '../../components/Loader';
 import OrderDetailsDialog from '../../components/OrderDetailsDialog';
 import ShipOrderDialog from '../../components/ShipOrderDialog';
+import AssignDeliveryDialog from '../../components/AssignDeliveryDialog';
 import { orderService } from '../../services/orderService';
 
 const statusColors = {
@@ -24,6 +25,7 @@ export default function ManageOrders() {
   const [loading, setLoading] = useState(true);
   const [detailsId, setDetailsId] = useState(null);
   const [shipTarget, setShipTarget] = useState(null);
+  const [assignTarget, setAssignTarget] = useState(null);
   const [filter, setFilter] = useState('all');
 
   const loadOrders = () => {
@@ -75,14 +77,19 @@ export default function ManageOrders() {
         );
       case 'shipped':
         return (
-          <Button
-            size="small"
-            color="success"
-            startIcon={<TaskAltIcon />}
-            onClick={() => changeStatus(row, 'completed', `Confirm ${row.order_number} was delivered to the customer?`)}
-          >
-            Mark Delivered
-          </Button>
+          <>
+            <Button size="small" onClick={() => setAssignTarget(row)}>
+              {row.assigned_name ? 'Reassign' : 'Assign'}
+            </Button>
+            <Button
+              size="small"
+              color="success"
+              startIcon={<TaskAltIcon />}
+              onClick={() => changeStatus(row, 'completed', `Confirm ${row.order_number} was delivered to the customer? (Delivery staff normally confirm this with the customer's OTP.)`)}
+            >
+              Delivered
+            </Button>
+          </>
         );
       default:
         return <Typography variant="caption" color="text.secondary">—</Typography>;
@@ -136,12 +143,19 @@ export default function ManageOrders() {
       renderCell: (params) => params.value || <span style={{ color: '#94a3b8' }}>—</span>,
     },
     {
+      field: 'assigned_name',
+      headerName: 'Delivery by',
+      width: 150,
+      valueGetter: (value) => value || '',
+      renderCell: (params) => params.value || <span style={{ color: '#94a3b8' }}>—</span>,
+    },
+    {
       field: 'created_at',
       headerName: 'Date',
       width: 170,
       valueFormatter: (value) => new Date(value).toLocaleString('en-IN'),
     },
-    { field: 'actions', headerName: 'Next step', width: 230, sortable: false, renderCell: renderActions },
+    { field: 'actions', headerName: 'Next step', width: 260, sortable: false, renderCell: renderActions },
   ];
 
   if (loading && !orders.length) return <Loader />;
@@ -184,6 +198,14 @@ export default function ManageOrders() {
       </Box>
 
       <OrderDetailsDialog orderId={detailsId} onClose={() => setDetailsId(null)} />
+      <AssignDeliveryDialog
+        order={assignTarget}
+        onClose={() => setAssignTarget(null)}
+        onSaved={() => {
+          setAssignTarget(null);
+          loadOrders();
+        }}
+      />
       <ShipOrderDialog
         order={shipTarget}
         onClose={() => setShipTarget(null)}

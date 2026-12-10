@@ -18,6 +18,7 @@ import {
 } from '@mui/material';
 import Loader from './Loader';
 import OrderTimeline from './OrderTimeline';
+import DeliveryOtpNotice from './DeliveryOtpNotice';
 import { orderService } from '../services/orderService';
 import { formatAddress } from '../utils/address';
 
@@ -106,6 +107,13 @@ export default function OrderDetailsDialog({ orderId, onClose }) {
             )}
 
             <OrderTimeline order={order} />
+            {order.status === 'shipped' && <DeliveryOtpNotice otp={order.delivery_otp} />}
+            {order.assigned_name && order.status === 'shipped' && (
+              <Typography variant="body2" color="text.secondary" mt={1}>
+                Delivery person: <b>{order.assigned_name}</b>
+                {order.assigned_phone ? ` · ${order.assigned_phone}` : ''}
+              </Typography>
+            )}
 
             <Table size="small" sx={{ my: 2 }}>
               <TableHead>

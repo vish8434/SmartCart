@@ -17,6 +17,7 @@ import { toast } from 'react-toastify';
 import AccountLayout from '../../components/AccountLayout';
 import Loader from '../../components/Loader';
 import OrderDetailsDialog from '../../components/OrderDetailsDialog';
+import DeliveryOtpNotice from '../../components/DeliveryOtpNotice';
 import { orderService } from '../../services/orderService';
 
 const CANCELLABLE = ['pending', 'paid'];
@@ -114,6 +115,7 @@ export default function OrderHistory() {
                 Shipped via {order.courier_name} · Tracking no. {order.tracking_number}
               </Typography>
             )}
+            {order.status === 'shipped' && <DeliveryOtpNotice otp={order.delivery_otp} />}
             {order.status === 'completed' && order.delivered_at && (
               <Typography variant="body2" mt={0.5} sx={{ color: 'success.main', fontWeight: 600 }}>
                 Delivered on {new Date(order.delivered_at).toLocaleDateString('en-IN')}

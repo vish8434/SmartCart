@@ -13,6 +13,7 @@ router.use(protect, admin);
 
 router.get('/dashboard', adminController.getDashboard);
 router.get('/products', productController.getAdminProducts);
+router.get('/delivery-staff', adminController.getDeliveryStaff);
 router.get('/reviews', reviewController.getAllReviews);
 router.get('/reports', adminController.getReports);
 router.get('/users', adminController.getUsers);
@@ -22,7 +23,7 @@ router.post(
     body('name').trim().notEmpty().withMessage('Name is required'),
     body('email').isEmail().withMessage('Valid email is required'),
     body('password').isLength({ min: 6 }).withMessage('Password must be at least 6 characters'),
-    body('role').optional().isIn(['customer', 'admin']).withMessage('Invalid role value'),
+    body('role').optional().isIn(['customer', 'admin', 'delivery']).withMessage('Invalid role value'),
   ],
   validate,
   adminController.createUser

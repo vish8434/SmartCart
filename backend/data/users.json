@@ -43,5 +43,27 @@
     "role": "customer",
     "is_active": 1,
     "created_at": "2026-11-18T06:59:22.851Z"
+  },
+  {
+    "id": 5,
+    "name": "Ravi Delivery",
+    "email": "delivery@smartcart.com",
+    "password": "$2b$10$P2H0YUUNbQRmU6QDRsB52.pQ1.1BOHhus/p3okOiR1Vxw6xkOxIbu",
+    "phone": "9812345670",
+    "address": null,
+    "role": "delivery",
+    "is_active": 1,
+    "created_at": "2026-12-09T13:07:57.102Z"
+  },
+  {
+    "id": 6,
+    "name": "Vimal Delivery",
+    "email": "vimal@example.com",
+    "password": "$2b$10$GUPzdXcGYati10qE1qUqYuHKeJ3/PIGDMF42hNEO.MEx7zyyIFwOC",
+    "phone": "1231231234",
+    "address": "New Road",
+    "role": "delivery",
+    "is_active": 1,
+    "created_at": "2026-12-10T04:56:50.290Z"
   }
 ]

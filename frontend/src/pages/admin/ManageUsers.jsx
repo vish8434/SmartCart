@@ -71,6 +71,7 @@ export default function ManageUsers() {
         <Select size="small" value={params.value} onChange={(e) => handleRoleChange(params.row.id, e.target.value)}>
           <MenuItem value="customer">Customer</MenuItem>
           <MenuItem value="admin">Admin</MenuItem>
+          <MenuItem value="delivery">Delivery</MenuItem>
         </Select>
       ),
     },
@@ -145,6 +146,7 @@ export default function ManageUsers() {
               <TextField select label="Role" name="role" value={form.role} onChange={handleChange}>
                 <MenuItem value="admin">Admin</MenuItem>
                 <MenuItem value="customer">Customer</MenuItem>
+                <MenuItem value="delivery">Delivery person (sees only assigned deliveries)</MenuItem>
               </TextField>
             </Stack>
           </DialogContent>

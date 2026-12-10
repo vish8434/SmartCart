@@ -99,7 +99,15 @@ async function countUsers() {
   return readUsers().length;
 }
 
+// Active users with the given role, without password hashes (e.g. delivery staff for the assign dropdown).
+async function listByRole(role) {
+  return readUsers()
+    .filter((u) => u.role === role && u.is_active)
+    .map(stripPassword);
+}
+
 module.exports = {
+  listByRole,
   createUser,
   findUserByEmail,
   findUserById,

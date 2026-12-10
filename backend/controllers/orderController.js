@@ -5,11 +5,26 @@ const orderModel = require('../models/orderModel');
 const orderDetailModel = require('../models/orderDetailModel');
 const paymentModel = require('../models/paymentModel');
 const invoiceService = require('../services/invoiceService');
+const userModel = require('../models/userModel');
 
 function generateOrderNumber() {
   const timestamp = Date.now().toString(36).toUpperCase();
   const random = Math.floor(Math.random() * 1000).toString().padStart(3, '0');
   return `SC-${timestamp}-${random}`;
+}
+
+// The delivery OTP is for the customer who owns the order, and only while it is out for delivery.
+// Admins and delivery staff never receive it, so it can't be used to fake a handover.
+function withVisibleOtp(order, viewer) {
+  const { delivery_otp, ...rest } = order;
+  return viewer && viewer.id === order.user_id && order.status === 'shipped' ? { ...rest, delivery_otp } : rest;
+}
+
+// Adds the assigned delivery person's name/phone for admin and delivery views.
+async function withAssignee(order) {
+  if (!order.assigned_to) return { ...order, assigned_name: null, assigned_phone: null };
+  const person = await userModel.findUserById(order.assigned_to);
+  return { ...order, assigned_name: person?.name || null, assigned_phone: person?.phone || null };
 }
 
 // @route POST /api/orders/create  (body: payment_method, address_id)
@@ -101,7 +116,7 @@ async function getOrderHistory(req, res, next) {
     const details = await orderDetailModel.listAllDetails();
     // Attach a short item list (no cost price) so the order cards can show what was bought.
     const withItems = orders.map((o) => ({
-      ...o,
+      ...withVisibleOtp(o, req.user),
       items: details
         .filter((d) => d.order_id === o.id)
         .map(({ product_name, quantity, price }) => ({ product_name, quantity, price })),
@@ -127,15 +142,16 @@ async function getOrderById(req, res, next) {
     const payment = (await paymentModel.findPaymentByOrderId(req.params.id)) || null;
 
     // Cost and profit are business data: only admins see them.
+    const view = await withAssignee(withVisibleOtp(order, req.user));
     if (req.user.role === 'admin') {
       const result = orderDetailModel.profitOf(items);
       return res.json({
         success: true,
-        order: { ...order, items, payment, cost: result?.cost ?? null, profit: result?.profit ?? null },
+        order: { ...view, items, payment, cost: result?.cost ?? null, profit: result?.profit ?? null },
       });
     }
     const publicItems = items.map(({ cost_price, ...rest }) => rest);
-    res.json({ success: true, order: { ...order, items: publicItems, payment } });
+    res.json({ success: true, order: { ...view, items: publicItems, payment } });
   } catch (err) {
     next(err);
   }
@@ -169,11 +185,14 @@ async function getAllOrders(req, res, next) {
 
     // Attach profit (admin-only route) so Manage Orders can show it; cancelled orders earn nothing.
     const allDetails = await orderDetailModel.listAllDetails();
-    const withProfit = rows.map((o) => {
-      if (o.status === 'cancelled') return { ...o, profit: 0 };
-      const result = orderDetailModel.profitOf(allDetails.filter((d) => d.order_id === o.id));
-      return { ...o, profit: result ? result.profit : null };
-    });
+    const withProfit = await Promise.all(
+      rows.map(async (o) => {
+        const base = await withAssignee(withVisibleOtp(o, null));
+        if (o.status === 'cancelled') return { ...base, profit: 0 };
+        const result = orderDetailModel.profitOf(allDetails.filter((d) => d.order_id === o.id));
+        return { ...base, profit: result ? result.profit : null };
+      })
+    );
     res.json({
       success: true,
       orders: withProfit,
@@ -215,7 +234,7 @@ async function cancelOrder(req, res, next) {
 
     await applyCancellation(order, req.body.reason?.trim());
     const updated = await orderModel.findOrderById(order.id);
-    res.json({ success: true, message: 'Order cancelled', order: updated });
+    res.json({ success: true, message: 'Order cancelled', order: withVisibleOtp(updated, req.user) });
   } catch (err) {
     next(err);
   }
@@ -230,10 +249,10 @@ const ALLOWED_TRANSITIONS = {
   cancelled: [],
 };
 
-// @route PUT /api/orders/:id/status (admin)  body: { status, courier_name?, tracking_number? }
+// @route PUT /api/orders/:id/status (admin)  body: { status, courier_name?, tracking_number?, assigned_to? }
 async function updateOrderStatus(req, res, next) {
   try {
-    const { status, courier_name, tracking_number } = req.body;
+    const { status, courier_name, tracking_number, assigned_to } = req.body;
     if (!Object.keys(ALLOWED_TRANSITIONS).includes(status)) {
       return res.status(400).json({ success: false, message: 'Invalid status value' });
     }
@@ -255,8 +274,17 @@ async function updateOrderStatus(req, res, next) {
       });
     }
 
-    if (status === 'shipped' && (!courier_name?.trim() || !tracking_number?.trim())) {
-      return res.status(400).json({ success: false, message: 'Courier name and tracking number are required to ship an order' });
+    let assignee = null;
+    if (status === 'shipped') {
+      if (!courier_name?.trim() || !tracking_number?.trim()) {
+        return res.status(400).json({ success: false, message: 'Courier name and tracking number are required to ship an order' });
+      }
+      if (assigned_to) {
+        assignee = await userModel.findUserById(assigned_to);
+        if (!assignee || assignee.role !== 'delivery' || !assignee.is_active) {
+          return res.status(400).json({ success: false, message: 'Choose an active delivery person' });
+        }
+      }
     }
 
     if (status === 'cancelled') {
@@ -265,10 +293,34 @@ async function updateOrderStatus(req, res, next) {
       await orderModel.updateOrderStatus(req.params.id, status, {
         courier_name: courier_name?.trim(),
         tracking_number: tracking_number?.trim(),
+        assigned_to: assignee ? assignee.id : undefined,
+        delivered_by: status === 'completed' ? req.user.id : undefined,
       });
     }
     const order = await orderModel.findOrderById(req.params.id);
-    res.json({ success: true, message: 'Order status updated', order });
+    res.json({ success: true, message: 'Order status updated', order: withVisibleOtp(order, null) });
+  } catch (err) {
+    next(err);
+  }
+}
+
+// @route PUT /api/orders/:id/assign (admin)  body: { assigned_to }  - reassign a shipped order
+async function assignOrder(req, res, next) {
+  try {
+    const order = await orderModel.findOrderById(req.params.id);
+    if (!order) {
+      return res.status(404).json({ success: false, message: 'Order not found' });
+    }
+    if (order.status !== 'shipped') {
+      return res.status(400).json({ success: false, message: 'Only shipped orders can be assigned to a delivery person' });
+    }
+    const person = req.body.assigned_to ? await userModel.findUserById(req.body.assigned_to) : null;
+    if (req.body.assigned_to && (!person || person.role !== 'delivery' || !person.is_active)) {
+      return res.status(400).json({ success: false, message: 'Choose an active delivery person' });
+    }
+    await orderModel.assignOrder(order.id, person ? person.id : null);
+    const updated = await withAssignee(withVisibleOtp(await orderModel.findOrderById(order.id), null));
+    res.json({ success: true, message: person ? `Assigned to ${person.name}` : 'Assignment removed', order: updated });
   } catch (err) {
     next(err);
   }
@@ -282,4 +334,5 @@ module.exports = {
   getAllOrders,
   cancelOrder,
   updateOrderStatus,
+  assignOrder,
 };

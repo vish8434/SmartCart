@@ -7,12 +7,14 @@ import {
   Button,
   Autocomplete,
   TextField,
+  MenuItem,
   Typography,
   Box,
 } from '@mui/material';
 import LocalShippingIcon from '@mui/icons-material/LocalShipping';
 import { toast } from 'react-toastify';
 import { orderService } from '../services/orderService';
+import { adminService } from '../services/adminService';
 
 export const COURIERS = ['Delhivery', 'Blue Dart', 'DTDC', 'India Post', 'Ecom Express', 'Xpressbees', 'Shadowfax', 'Own delivery'];
 
@@ -20,12 +22,16 @@ export const COURIERS = ['Delhivery', 'Blue Dart', 'DTDC', 'India Post', 'Ecom E
 export default function ShipOrderDialog({ order, onClose, onShipped }) {
   const [courier, setCourier] = useState('');
   const [tracking, setTracking] = useState('');
+  const [assignee, setAssignee] = useState('');
+  const [staff, setStaff] = useState([]);
   const [saving, setSaving] = useState(false);
 
   useEffect(() => {
     if (order) {
       setCourier('');
       setTracking('');
+      setAssignee('');
+      adminService.getDeliveryStaff().then((res) => setStaff(res.staff)).catch(() => setStaff([]));
     }
   }, [order]);
 
@@ -34,7 +40,11 @@ export default function ShipOrderDialog({ order, onClose, onShipped }) {
   const handleShip = async () => {
     setSaving(true);
     try {
-      await orderService.updateOrderStatus(order.id, 'shipped', { courier_name: courier, tracking_number: tracking });
+      await orderService.updateOrderStatus(order.id, 'shipped', {
+        courier_name: courier,
+        tracking_number: tracking,
+        assigned_to: assignee || undefined,
+      });
       toast.success(`Order ${order.order_number} marked as shipped`);
       onShipped();
     } catch (err) {
@@ -72,6 +82,29 @@ export default function ShipOrderDialog({ order, onClose, onShipped }) {
           onChange={(e) => setTracking(e.target.value)}
           required
         />
+        <TextField
+          select
+          fullWidth
+          margin="dense"
+          label="Assign delivery person"
+          value={assignee}
+          onChange={(e) => setAssignee(e.target.value)}
+          helperText={
+            staff.length
+              ? 'They will see this order on their Deliveries page and confirm it with the customer\u2019s OTP.'
+              : 'No delivery staff yet. Add one in Manage Users with the Delivery role, or leave this empty and mark delivery yourself.'
+          }
+        >
+          <MenuItem value="">
+            <em>Not assigned</em>
+          </MenuItem>
+          {staff.map((s) => (
+            <MenuItem key={s.id} value={s.id}>
+              {s.name}
+              {s.phone ? ` · ${s.phone}` : ''}
+            </MenuItem>
+          ))}
+        </TextField>
       </DialogContent>
       <DialogActions>
         <Button onClick={onClose} disabled={saving}>

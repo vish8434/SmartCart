@@ -22,7 +22,9 @@ export default function Login() {
     try {
       const user = await login(form);
       toast.success(`Welcome back, ${user.name}!`);
-      const redirectTo = location.state?.from?.pathname || (user.role === 'admin' ? '/admin/dashboard' : '/');
+      const redirectTo =
+        location.state?.from?.pathname ||
+        (user.role === 'admin' ? '/admin/dashboard' : user.role === 'delivery' ? '/delivery' : '/');
       navigate(redirectTo, { replace: true });
     } catch (err) {
       setError(err.response?.data?.message || 'Login failed');
