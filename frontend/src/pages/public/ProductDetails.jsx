@@ -56,7 +56,7 @@ export default function ProductDetails() {
     }
     try {
       await addToCart(product.id, 1);
-      navigate('/checkout');
+      navigate('/checkout', { state: { buyNowProductId: product.id } });
     } catch (err) {
       toast.error(err.response?.data?.message || 'Failed to proceed');
     }

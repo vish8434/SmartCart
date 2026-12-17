@@ -1,5 +1,5 @@
-import React, { useEffect, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import React, { useEffect, useMemo, useState } from 'react';
+import { useLocation, useNavigate } from 'react-router-dom';
 import {
   Box,
   Typography,
@@ -20,11 +20,26 @@ import { useCart } from '../../hooks/useCart';
 import { orderService } from '../../services/orderService';
 
 export default function Checkout() {
-  const { cart, summary, loading, refreshCart, clearLocalCart } = useCart();
+  const { cart: fullCart, loading, refreshCart, clearLocalCart } = useCart();
   const [paymentMethod, setPaymentMethod] = useState('card');
   const [placing, setPlacing] = useState(false);
   const [addressId, setAddressId] = useState(null);
   const navigate = useNavigate();
+  const location = useLocation();
+  const buyNowProductId = location.state?.buyNowProductId ?? null;
+
+  const cart = useMemo(
+    () =>
+      buyNowProductId === null
+        ? fullCart
+        : fullCart.filter((i) => Number(i.product_id) === Number(buyNowProductId)),
+    [fullCart, buyNowProductId]
+  );
+  const summary = useMemo(() => {
+    const totalAmount = cart.reduce((sum, i) => sum + Number(i.subtotal), 0);
+    const gstAmount = cart.reduce((sum, i) => sum + (Number(i.subtotal) * Number(i.gst_percent)) / 100, 0);
+    return { totalAmount, gstAmount, grandTotal: totalAmount + gstAmount };
+  }, [cart]);
 
   useEffect(() => {
     refreshCart();
@@ -38,8 +53,13 @@ export default function Checkout() {
     }
     setPlacing(true);
     try {
-      const res = await orderService.createOrder(paymentMethod, addressId);
-      clearLocalCart();
+      const res = await orderService.createOrder(
+        paymentMethod,
+        addressId,
+        buyNowProductId === null ? undefined : [buyNowProductId]
+      );
+      if (buyNowProductId === null) clearLocalCart();
+      else await refreshCart();
       toast.success('Order placed successfully!');
       navigate(`/orders/${res.order.id}/invoice`);
     } catch (err) {
