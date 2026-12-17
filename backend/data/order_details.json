@@ -258,5 +258,15 @@
     "price": 320,
     "cost_price": 208.3,
     "subtotal": 960
+  },
+  {
+    "id": 27,
+    "order_id": 10,
+    "product_id": 21,
+    "product_name": "Red Chilli Powder 200g",
+    "quantity": 1,
+    "price": 85,
+    "cost_price": 77.69,
+    "subtotal": 85
   }
 ]

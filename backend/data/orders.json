@@ -332,5 +332,37 @@
         "at": "2026-12-09T12:42:17.180Z"
       }
     ]
+  },
+  {
+    "id": 10,
+    "order_number": "SC-MXR0Y60X-980",
+    "user_id": 4,
+    "shipping_address": {
+      "full_name": "Swati More",
+      "phone": "9876789764",
+      "pincode": "345678",
+      "line1": "Old Road",
+      "line2": "Near Ship Road",
+      "landmark": "",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "type": "Home"
+    },
+    "total_amount": 85,
+    "gst_amount": 4.25,
+    "grand_total": 89.25,
+    "status": "paid",
+    "status_history": [
+      {
+        "status": "pending",
+        "at": "2026-12-17T03:53:28.093Z"
+      },
+      {
+        "status": "paid",
+        "at": "2026-12-17T03:53:28.125Z"
+      }
+    ],
+    "created_at": "2026-12-17T03:53:28.093Z",
+    "updated_at": "2026-12-17T03:53:28.125Z"
   }
 ]

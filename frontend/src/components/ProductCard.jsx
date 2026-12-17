@@ -98,10 +98,21 @@ export default function ProductCard({ product }) {
             </Typography>
           )}
           <Button
-            fullWidth
+            size="small"
             variant="contained"
             disableElevation
-            sx={{ mt: 1, bgcolor: '#0d9488', '&:hover': { bgcolor: '#0f766e' }, textTransform: 'none', fontWeight: 600 }}
+            sx={{
+              mt: 1,
+              alignSelf: 'center',
+              px: 3,
+              py: 0.6,
+              fontSize: 14,
+              fontWeight: 600,
+              textTransform: 'none',
+              bgcolor: '#0d9488',
+              borderRadius: 3,
+              '&:hover': { bgcolor: '#0f766e' },
+            }}
             onClick={handleAddToCart}
           >
             Add to Cart

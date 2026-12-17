@@ -46,7 +46,12 @@ async function createOrder(req, res, next) {
       type: address.type,
     };
 
-    const cartItems = await cartModel.getCartByUser(req.user.id);
+    let cartItems = await cartModel.getCartByUser(req.user.id);
+    // Buy Now sends product_ids so only those items are ordered; otherwise the whole cart is.
+    const selectedIds = Array.isArray(req.body.product_ids) ? req.body.product_ids.map(Number) : null;
+    if (selectedIds && selectedIds.length > 0) {
+      cartItems = cartItems.filter((i) => selectedIds.includes(Number(i.product_id)));
+    }
     if (cartItems.length === 0) {
       return res.status(400).json({ success: false, message: 'Cart is empty' });
     }
@@ -100,7 +105,11 @@ async function createOrder(req, res, next) {
     });
 
     await orderModel.updateOrderStatus(orderId, 'paid');
-    await cartModel.clearCart(req.user.id);
+    if (selectedIds && selectedIds.length > 0) {
+      for (const item of cartItems) await cartModel.removeFromCart(req.user.id, item.product_id);
+    } else {
+      await cartModel.clearCart(req.user.id);
+    }
 
     const order = await orderModel.findOrderById(orderId);
     res.status(201).json({ success: true, message: 'Order placed successfully', order });
