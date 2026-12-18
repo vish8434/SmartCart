@@ -9,18 +9,16 @@ import {
   RadioGroup,
   FormControlLabel,
   Radio,
-  List,
-  ListItem,
-  ListItemText,
 } from '@mui/material';
 import { toast } from 'react-toastify';
+import CartItem from '../../components/CartItem';
 import Loader from '../../components/Loader';
 import AddressPicker from '../../components/AddressPicker';
 import { useCart } from '../../hooks/useCart';
 import { orderService } from '../../services/orderService';
 
 export default function Checkout() {
-  const { cart: fullCart, loading, refreshCart, clearLocalCart } = useCart();
+  const { cart: fullCart, loading, refreshCart, clearLocalCart, updateQuantity, removeItem } = useCart();
   const [paymentMethod, setPaymentMethod] = useState('card');
   const [placing, setPlacing] = useState(false);
   const [addressId, setAddressId] = useState(null);
@@ -45,6 +43,23 @@ export default function Checkout() {
     refreshCart();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  const handleQuantity = async (productId, quantity) => {
+    try {
+      await updateQuantity(productId, quantity);
+    } catch (err) {
+      toast.error(err.response?.data?.message || 'Failed to update quantity');
+    }
+  };
+
+  const handleRemove = async (productId) => {
+    try {
+      await removeItem(productId);
+      toast.info('Item removed');
+    } catch (err) {
+      toast.error(err.response?.data?.message || 'Failed to remove item');
+    }
+  };
 
   const handlePlaceOrder = async () => {
     if (!addressId) {
@@ -93,16 +108,14 @@ export default function Checkout() {
           <Typography variant="h6" fontWeight={700} mb={2}>
             Order Items
           </Typography>
-          <List disablePadding>
-            {cart.map((item) => (
-              <ListItem key={item.cart_id} disableGutters>
-                <ListItemText
-                  primary={`${item.name} x ${item.quantity}`}
-                  secondary={`₹${Number(item.subtotal).toFixed(2)}`}
-                />
-              </ListItem>
-            ))}
-          </List>
+          {cart.map((item) => (
+            <CartItem
+              key={item.cart_id}
+              item={item}
+              onUpdateQuantity={handleQuantity}
+              onRemove={handleRemove}
+            />
+          ))}
         </Paper>
 
         <Paper sx={{ p: 3 }}>
