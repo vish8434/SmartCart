@@ -6,12 +6,10 @@ import {
   Paper,
   Button,
   Divider,
-  RadioGroup,
-  FormControlLabel,
-  Radio,
 } from '@mui/material';
 import { toast } from 'react-toastify';
 import CartItem from '../../components/CartItem';
+import PaymentMethodSelector, { EMPTY_PAYMENT, validatePaymentDetails } from '../../components/PaymentMethodSelector';
 import Loader from '../../components/Loader';
 import AddressPicker from '../../components/AddressPicker';
 import { useCart } from '../../hooks/useCart';
@@ -20,6 +18,8 @@ import { orderService } from '../../services/orderService';
 export default function Checkout() {
   const { cart: fullCart, loading, refreshCart, clearLocalCart, updateQuantity, removeItem } = useCart();
   const [paymentMethod, setPaymentMethod] = useState('card');
+  const [paymentDetails, setPaymentDetails] = useState(EMPTY_PAYMENT);
+  const [showErrors, setShowErrors] = useState(false);
   const [placing, setPlacing] = useState(false);
   const [addressId, setAddressId] = useState(null);
   const navigate = useNavigate();
@@ -66,12 +66,18 @@ export default function Checkout() {
       toast.error('Please select or add a delivery address');
       return;
     }
+    if (Object.keys(validatePaymentDetails(paymentMethod, paymentDetails)).length > 0) {
+      setShowErrors(true);
+      toast.error('Please check your payment details');
+      return;
+    }
     setPlacing(true);
     try {
       const res = await orderService.createOrder(
         paymentMethod,
         addressId,
-        buyNowProductId === null ? undefined : [buyNowProductId]
+        buyNowProductId === null ? undefined : [buyNowProductId],
+        paymentDetails
       );
       if (buyNowProductId === null) clearLocalCart();
       else await refreshCart();
@@ -122,12 +128,13 @@ export default function Checkout() {
           <Typography variant="h6" fontWeight={700} mb={2}>
             Payment Method
           </Typography>
-          <RadioGroup value={paymentMethod} onChange={(e) => setPaymentMethod(e.target.value)}>
-            <FormControlLabel value="card" control={<Radio />} label="Credit / Debit Card" />
-            <FormControlLabel value="upi" control={<Radio />} label="UPI" />
-            <FormControlLabel value="wallet" control={<Radio />} label="Wallet" />
-            <FormControlLabel value="cash" control={<Radio />} label="Cash on Pickup" />
-          </RadioGroup>
+          <PaymentMethodSelector
+            method={paymentMethod}
+            onMethodChange={setPaymentMethod}
+            details={paymentDetails}
+            onDetailsChange={setPaymentDetails}
+            showErrors={showErrors}
+          />
         </Paper>
       </Box>
 

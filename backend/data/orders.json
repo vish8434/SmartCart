@@ -364,5 +364,75 @@
     ],
     "created_at": "2026-12-17T03:53:28.093Z",
     "updated_at": "2026-12-17T03:53:28.125Z"
+  },
+  {
+    "id": 11,
+    "order_number": "SC-MXSG0KEJ-582",
+    "user_id": 3,
+    "shipping_address": {
+      "full_name": "Vishal Jadhav",
+      "phone": "9876789876",
+      "pincode": "123356",
+      "line1": "New Raod",
+      "line2": "Near TownHall",
+      "landmark": "",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "type": "Home"
+    },
+    "total_amount": 30000,
+    "gst_amount": 1500,
+    "grand_total": 31500,
+    "status": "cancelled",
+    "status_history": [
+      {
+        "status": "pending",
+        "at": "2026-12-18T03:43:00.456Z"
+      },
+      {
+        "status": "paid",
+        "at": "2026-12-18T03:43:00.490Z"
+      },
+      {
+        "status": "cancelled",
+        "at": "2026-12-18T03:44:35.456Z"
+      }
+    ],
+    "created_at": "2026-12-18T03:43:00.456Z",
+    "updated_at": "2026-12-18T03:44:35.456Z",
+    "cancel_reason": "Not Require",
+    "cancelled_at": "2026-12-18T03:44:35.456Z"
+  },
+  {
+    "id": 12,
+    "order_number": "SC-MXSG3Z22-036",
+    "user_id": 3,
+    "shipping_address": {
+      "full_name": "Vishal Jadhav",
+      "phone": "9876789876",
+      "pincode": "123356",
+      "line1": "New Raod",
+      "line2": "Near TownHall",
+      "landmark": "",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "type": "Home"
+    },
+    "total_amount": 50,
+    "gst_amount": 2.5,
+    "grand_total": 52.5,
+    "status": "paid",
+    "status_history": [
+      {
+        "status": "pending",
+        "at": "2026-12-18T03:45:39.387Z"
+      },
+      {
+        "status": "paid",
+        "at": "2026-12-18T03:45:39.407Z"
+      }
+    ],
+    "created_at": "2026-12-18T03:45:39.387Z",
+    "updated_at": "2026-12-18T03:45:39.407Z"
   }
 ]

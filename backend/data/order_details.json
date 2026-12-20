@@ -268,5 +268,25 @@
     "price": 85,
     "cost_price": 77.69,
     "subtotal": 85
+  },
+  {
+    "id": 28,
+    "order_id": 11,
+    "product_id": 13,
+    "product_name": "Redmi Note 4 Foldable",
+    "quantity": 3,
+    "price": 10000,
+    "cost_price": 7590.35,
+    "subtotal": 30000
+  },
+  {
+    "id": 29,
+    "order_id": 12,
+    "product_id": 17,
+    "product_name": "Iodized Salt 1kg",
+    "quantity": 2,
+    "price": 25,
+    "cost_price": 22.02,
+    "subtotal": 50
   }
 ]
