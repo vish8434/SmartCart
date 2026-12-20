@@ -66,7 +66,12 @@ export default function Login() {
           {submitting ? 'Logging in...' : 'Login'}
         </Button>
       </Box>
-      <Typography variant="body2" mt={4} align="center">
+      <Typography variant="body2" mt={2} align="center">
+        <Link component={RouterLink} to="/forgot-password" underline="none" fontWeight={600}>
+          Forgot your password?
+        </Link>
+      </Typography>
+      <Typography variant="body2" mt={2} align="center">
         <Link component={RouterLink} to="/register" underline="none" fontWeight={600}>
           New to Smart Cart? Create an account
         </Link>

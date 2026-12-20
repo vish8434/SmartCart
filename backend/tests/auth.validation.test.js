@@ -28,3 +28,45 @@ describe('POST /api/auth/login validation', () => {
     expect(res.body.success).toBe(false);
   });
 });
+
+describe('POST /api/auth/forgot-password', () => {
+  it('rejects an invalid email', async () => {
+    const res = await request(app).post('/api/auth/forgot-password').send({ email: 'not-an-email' });
+
+    expect(res.statusCode).toBe(400);
+    expect(res.body.success).toBe(false);
+  });
+
+  it('responds with a generic success message even for an unregistered email', async () => {
+    // Prevents the endpoint from being used to discover which emails have an account.
+    const res = await request(app)
+      .post('/api/auth/forgot-password')
+      .send({ email: 'definitely-not-registered@example.com' });
+
+    expect(res.statusCode).toBe(200);
+    expect(res.body.success).toBe(true);
+  });
+});
+
+describe('POST /api/auth/reset-password', () => {
+  it('rejects a missing token and short password', async () => {
+    const res = await request(app).post('/api/auth/reset-password').send({
+      email: 'user@example.com',
+      new_password: '123',
+    });
+
+    expect(res.statusCode).toBe(400);
+    expect(res.body.success).toBe(false);
+  });
+
+  it('rejects an invalid or expired token', async () => {
+    const res = await request(app).post('/api/auth/reset-password').send({
+      email: 'definitely-not-registered@example.com',
+      token: 'bogus-token',
+      new_password: 'newpassword123',
+    });
+
+    expect(res.statusCode).toBe(400);
+    expect(res.body.success).toBe(false);
+  });
+});
