@@ -71,6 +71,25 @@ async function setPassword(id, hashedPassword) {
   writeUsers(users);
 }
 
+// Only the hash + expiry are stored; the raw token is emailed to the user and never persisted.
+async function setResetToken(id, { tokenHash, expiresAt }) {
+  const users = readUsers();
+  const user = users.find((u) => u.id === Number(id));
+  if (!user) return;
+  user.reset_token_hash = tokenHash;
+  user.reset_token_expires = expiresAt;
+  writeUsers(users);
+}
+
+async function clearResetToken(id) {
+  const users = readUsers();
+  const user = users.find((u) => u.id === Number(id));
+  if (!user) return;
+  delete user.reset_token_hash;
+  delete user.reset_token_expires;
+  writeUsers(users);
+}
+
 async function listUsers({ limit, offset }) {
   const users = readUsers()
     .slice()
@@ -113,6 +132,8 @@ module.exports = {
   findUserById,
   updateUser,
   setPassword,
+  setResetToken,
+  clearResetToken,
   listUsers,
   setUserActive,
   setUserRole,

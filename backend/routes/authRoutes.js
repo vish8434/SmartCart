@@ -42,4 +42,22 @@ router.put(
   authController.changePassword
 );
 
+router.post(
+  '/forgot-password',
+  [body('email').isEmail().withMessage('Valid email is required')],
+  validate,
+  authController.forgotPassword
+);
+
+router.post(
+  '/reset-password',
+  [
+    body('email').isEmail().withMessage('Valid email is required'),
+    body('token').notEmpty().withMessage('Reset token is required'),
+    body('new_password').isLength({ min: 6 }).withMessage('New password must be at least 6 characters'),
+  ],
+  validate,
+  authController.resetPassword
+);
+
 module.exports = router;

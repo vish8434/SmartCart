@@ -1,6 +1,8 @@
 const bcrypt = require('bcrypt');
 const userModel = require('../models/userModel');
 const { generateToken } = require('../utils/generateToken');
+const { createResetToken, hashResetToken } = require('../utils/passwordReset');
+const { sendPasswordResetEmail } = require('../services/emailService');
 
 // @route POST /api/auth/register
 async function register(req, res, next) {
@@ -109,4 +111,54 @@ async function changePassword(req, res, next) {
   }
 }
 
-module.exports = { register, login, getProfile, updateProfile, changePassword };
+// @route POST /api/auth/forgot-password
+async function forgotPassword(req, res, next) {
+  try {
+    const { email } = req.body;
+    const user = await userModel.findUserByEmail(email);
+
+    // Always respond the same way whether or not the email is registered, so this
+    // endpoint can't be used to discover which addresses have an account.
+    if (user && user.is_active) {
+      const { token, tokenHash, expiresAt } = createResetToken();
+      await userModel.setResetToken(user.id, { tokenHash, expiresAt });
+      const resetUrl = `${process.env.CLIENT_URL || 'http://localhost:5173'}/reset-password?token=${token}&email=${encodeURIComponent(email)}`;
+      await sendPasswordResetEmail(email, resetUrl);
+    }
+
+    res.json({
+      success: true,
+      message: 'If an account exists for that email, a password reset link has been sent.',
+    });
+  } catch (err) {
+    next(err);
+  }
+}
+
+// @route POST /api/auth/reset-password
+async function resetPassword(req, res, next) {
+  try {
+    const { email, token, new_password } = req.body;
+    const user = await userModel.findUserByEmail(email);
+    const tokenHash = hashResetToken(token);
+
+    const isValid =
+      user &&
+      user.reset_token_hash === tokenHash &&
+      user.reset_token_expires &&
+      new Date(user.reset_token_expires) > new Date();
+
+    if (!isValid) {
+      return res.status(400).json({ success: false, message: 'This reset link is invalid or has expired' });
+    }
+
+    await userModel.setPassword(user.id, await bcrypt.hash(new_password, 10));
+    await userModel.clearResetToken(user.id);
+
+    res.json({ success: true, message: 'Password reset successfully. You can now log in.' });
+  } catch (err) {
+    next(err);
+  }
+}
+
+module.exports = { register, login, getProfile, updateProfile, changePassword, forgotPassword, resetPassword };
