@@ -88,5 +88,26 @@
     "transaction_id": "TXN-1797479608117",
     "amount": 89.25,
     "created_at": "2026-12-17T03:53:28.120Z"
+  },
+  {
+    "id": 11,
+    "order_id": 11,
+    "payment_method": "card",
+    "payment_status": "refunded",
+    "transaction_id": "TXN-1797565380484",
+    "amount": 31500,
+    "card_brand": "RuPay",
+    "card_last4": "7895",
+    "created_at": "2026-12-18T03:43:00.486Z"
+  },
+  {
+    "id": 12,
+    "order_id": 12,
+    "payment_method": "upi",
+    "payment_status": "success",
+    "transaction_id": "TXN-1797565539403",
+    "amount": 52.5,
+    "upi_id": "vishal@test",
+    "created_at": "2026-12-18T03:45:39.404Z"
   }
 ]

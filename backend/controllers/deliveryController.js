@@ -70,6 +70,7 @@ async function completeDelivery(req, res, next) {
     }
 
     await orderModel.updateOrderStatus(order.id, 'completed', { delivered_by: req.user.id });
+    await paymentModel.markSuccess(order.id);
     const updated = await orderModel.findOrderById(order.id);
     res.json({ success: true, message: 'Delivery confirmed', order: await toDeliveryView(updated) });
   } catch (err) {

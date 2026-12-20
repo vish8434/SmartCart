@@ -6,6 +6,7 @@ const orderDetailModel = require('../models/orderDetailModel');
 const paymentModel = require('../models/paymentModel');
 const invoiceService = require('../services/invoiceService');
 const userModel = require('../models/userModel');
+const { validatePayment } = require('../utils/paymentValidator');
 
 function generateOrderNumber() {
   const timestamp = Date.now().toString(36).toUpperCase();
@@ -30,6 +31,12 @@ async function withAssignee(order) {
 // @route POST /api/orders/create  (body: payment_method, address_id)
 async function createOrder(req, res, next) {
   try {
+    const { payment_method = 'cash', payment_details } = req.body;
+    const payment = validatePayment(payment_method, payment_details);
+    if (payment.error) {
+      return res.status(400).json({ success: false, message: payment.error });
+    }
+
     const address = await addressModel.findById(req.body.address_id);
     if (!address || address.user_id !== req.user.id) {
       return res.status(400).json({ success: false, message: 'Please select a delivery address' });
@@ -95,16 +102,16 @@ async function createOrder(req, res, next) {
       await productModel.decrementStock(item.product_id, item.quantity);
     }
 
-    const { payment_method = 'cash' } = req.body;
     await paymentModel.createPayment({
       orderId,
       paymentMethod: payment_method,
       amount: grandTotal,
       transactionId: `TXN-${Date.now()}`,
-      status: 'success',
+      status: payment.paid ? 'success' : 'pending',
+      details: payment.summary,
     });
 
-    await orderModel.updateOrderStatus(orderId, 'paid');
+    if (payment.paid) await orderModel.updateOrderStatus(orderId, 'paid');
     if (selectedIds && selectedIds.length > 0) {
       for (const item of cartItems) await cartModel.removeFromCart(req.user.id, item.product_id);
     } else {
@@ -307,6 +314,7 @@ async function updateOrderStatus(req, res, next) {
       });
     }
     const order = await orderModel.findOrderById(req.params.id);
+    if (status === 'paid' || status === 'completed') await paymentModel.markSuccess(req.params.id);
     res.json({ success: true, message: 'Order status updated', order: withVisibleOtp(order, null) });
   } catch (err) {
     next(err);
