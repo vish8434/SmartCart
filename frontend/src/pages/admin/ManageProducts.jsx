@@ -12,8 +12,10 @@ import {
   IconButton,
   Avatar,
   Tooltip,
+  InputAdornment,
 } from '@mui/material';
 import { DataGrid } from '@mui/x-data-grid';
+import SearchIcon from '@mui/icons-material/Search';
 import AddIcon from '@mui/icons-material/Add';
 import AddBoxIcon from '@mui/icons-material/AddBox';
 import EditIcon from '@mui/icons-material/Edit';
@@ -69,6 +71,7 @@ export default function ManageProducts() {
   const [form, setForm] = useState(emptyForm);
   const [qrDialog, setQrDialog] = useState(null);
   const [stockTarget, setStockTarget] = useState(null);
+  const [search, setSearch] = useState('');
   const [stockQty, setStockQty] = useState('');
   const [stockNote, setStockNote] = useState('');
   const [stockSaving, setStockSaving] = useState(false);
@@ -93,12 +96,20 @@ export default function ManageProducts() {
     }
   };
 
-  const loadProducts = () => {
+  // The server returns at most 100 products per page, so fetch every page to search the full catalogue.
+  const loadProducts = async () => {
     setLoading(true);
-    adminService
-      .getProducts({ limit: 100 })
-      .then((res) => setProducts(res.products))
-      .finally(() => setLoading(false));
+    try {
+      const first = await adminService.getProducts({ limit: 100, page: 1 });
+      let all = first.products;
+      for (let page = 2; page <= (first.pagination?.totalPages || 1); page += 1) {
+        const next = await adminService.getProducts({ limit: 100, page });
+        all = all.concat(next.products);
+      }
+      setProducts(all);
+    } finally {
+      setLoading(false);
+    }
   };
 
   useEffect(() => {
@@ -277,7 +288,12 @@ export default function ManageProducts() {
     },
   ];
 
-  if (loading) return <Loader />;
+  if (loading && !products.length) return <Loader />;
+
+  const term = search.trim().toLowerCase();
+  const visible = term
+    ? products.filter((p) => [p.name, p.sku, p.category_name].some((v) => (v || '').toLowerCase().includes(term)))
+    : products;
 
   return (
     <Box>
@@ -290,10 +306,35 @@ export default function ManageProducts() {
         </Button>
       </Box>
 
+      <TextField
+        size="small"
+        fullWidth
+        placeholder="Search by product name, SKU or category..."
+        value={search}
+        onChange={(e) => setSearch(e.target.value)}
+        sx={{ mb: 2, maxWidth: 480, bgcolor: 'background.paper' }}
+        InputProps={{
+          startAdornment: (
+            <InputAdornment position="start">
+              <SearchIcon fontSize="small" />
+            </InputAdornment>
+          ),
+          endAdornment: search ? (
+            <IconButton size="small" aria-label="Clear search" onClick={() => setSearch('')}>
+              <CloseIcon fontSize="small" />
+            </IconButton>
+          ) : null,
+        }}
+      />
+      <Typography variant="caption" color="text.secondary" display="block" mb={1}>
+        Showing {visible.length} of {products.length} products
+      </Typography>
+
       <Box sx={{ height: 560, bgcolor: 'background.paper' }}>
         <DataGrid
-          rows={products}
+          rows={visible}
           columns={columns}
+          loading={loading}
           pageSizeOptions={[10, 25, 50]}
           initialState={{ pagination: { paginationModel: { pageSize: 10 } } }}
         />
