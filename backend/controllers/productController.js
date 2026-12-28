@@ -145,6 +145,26 @@ async function deleteProduct(req, res, next) {
   }
 }
 
+// @route PUT /api/products/:id/stock (admin)  body: { quantity, note? }  - adds to the current stock
+async function addStock(req, res, next) {
+  try {
+    const quantity = Number(req.body.quantity);
+    if (!Number.isInteger(quantity) || quantity < 1 || quantity > 100000) {
+      return res.status(400).json({ success: false, message: 'Quantity must be a whole number between 1 and 100000' });
+    }
+    const updated = await productModel.addStock(req.params.id, quantity, {
+      userId: req.user.id,
+      note: req.body.note?.trim().slice(0, 255),
+    });
+    if (!updated) {
+      return res.status(404).json({ success: false, message: 'Product not found' });
+    }
+    res.json({ success: true, message: `Added ${quantity} to stock. New stock: ${updated.stock}`, product: updated });
+  } catch (err) {
+    next(err);
+  }
+}
+
 // @route GET /api/products/scan/:sku  - used by the QR scanner workflow
 async function getProductBySKU(req, res, next) {
   try {
@@ -165,5 +185,6 @@ module.exports = {
   createProduct,
   updateProduct,
   deleteProduct,
+  addStock,
   getProductBySKU,
 };

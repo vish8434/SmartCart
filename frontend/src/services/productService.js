@@ -16,4 +16,5 @@ export const productService = {
       .put(`/products/${id}`, formData, { headers: { 'Content-Type': 'multipart/form-data' } })
       .then((res) => res.data),
   deleteProduct: (id) => api.delete(`/products/${id}`).then((res) => res.data),
+  addStock: (id, quantity, note) => api.put(`/products/${id}/stock`, { quantity, note }).then((res) => res.data),
 };

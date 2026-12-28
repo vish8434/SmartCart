@@ -150,6 +150,20 @@ async function incrementStock(productId, quantity) {
   }
 }
 
+// Admin restock: adds to the current stock and keeps a log of who added how much and why.
+async function addStock(productId, quantity, { userId, note } = {}) {
+  const products = readJSON(DATA_FILE);
+  const product = products.find((p) => p.id === Number(productId));
+  if (!product) return undefined;
+  product.stock += Number(quantity);
+  product.stock_history = [
+    ...(product.stock_history || []),
+    { quantity: Number(quantity), note: note || null, added_by: userId ?? null, at: new Date().toISOString() },
+  ];
+  writeJSON(DATA_FILE, products);
+  return product;
+}
+
 async function countProducts() {
   return readJSON(DATA_FILE).length;
 }
@@ -171,7 +185,7 @@ async function topSellingProducts(limit = 5) {
 // Purchase (cost) price is admin-only business data: remove it from anything a shopper can see.
 function stripCost(product) {
   if (!product) return product;
-  const { cost_price, ...rest } = product;
+  const { cost_price, stock_history, ...rest } = product;
   return rest;
 }
 
@@ -186,6 +200,7 @@ module.exports = {
   listProducts,
   decrementStock,
   incrementStock,
+  addStock,
   countProducts,
   topSellingProducts,
 };
