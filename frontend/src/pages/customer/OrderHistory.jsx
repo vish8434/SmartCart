@@ -21,6 +21,14 @@ import DeliveryOtpNotice from '../../components/DeliveryOtpNotice';
 import { orderService } from '../../services/orderService';
 
 const CANCELLABLE = ['pending', 'paid'];
+const RETURN_WINDOW_DAYS = 7;
+
+const canReturn = (o) =>
+  o.status === 'completed' &&
+  !o.return_request &&
+  Date.now() - new Date(o.delivered_at || o.updated_at).getTime() <= RETURN_WINDOW_DAYS * 24 * 60 * 60 * 1000;
+
+const returnLabel = { requested: 'Return requested', approved: 'Return approved - refunded', rejected: 'Return rejected' };
 
 const statusColors = {
   pending: 'warning',
@@ -28,6 +36,7 @@ const statusColors = {
   shipped: 'primary',
   completed: 'success',
   cancelled: 'error',
+  returned: 'default',
 };
 
 // "Coca Cola 750ml × 2, Sugar 1kg × 1, +1 more"
@@ -44,6 +53,9 @@ export default function OrderHistory() {
   const [reason, setReason] = useState('');
   const [cancelling, setCancelling] = useState(false);
   const [detailsId, setDetailsId] = useState(null);
+  const [returnTarget, setReturnTarget] = useState(null);
+  const [returnReason, setReturnReason] = useState('');
+  const [returning, setReturning] = useState(false);
   const navigate = useNavigate();
 
   useEffect(() => {
@@ -65,6 +77,25 @@ export default function OrderHistory() {
       toast.error(err.response?.data?.message || 'Failed to cancel order');
     } finally {
       setCancelling(false);
+    }
+  };
+
+  const handleReturn = async () => {
+    if (!returnReason.trim()) {
+      toast.error('Please enter a reason for the return');
+      return;
+    }
+    setReturning(true);
+    try {
+      const res = await orderService.requestReturn(returnTarget.id, returnReason);
+      setOrders((prev) => prev.map((o) => (o.id === res.order.id ? { ...o, return_request: res.order.return_request } : o)));
+      toast.success('Return requested. We will review it shortly.');
+      setReturnTarget(null);
+      setReturnReason('');
+    } catch (err) {
+      toast.error(err.response?.data?.message || 'Failed to request return');
+    } finally {
+      setReturning(false);
     }
   };
 
@@ -121,6 +152,18 @@ export default function OrderHistory() {
                 Delivered on {new Date(order.delivered_at).toLocaleDateString('en-IN')}
               </Typography>
             )}
+            {order.return_request && (
+              <Typography
+                variant="body2"
+                mt={0.5}
+                sx={{ fontWeight: 600, color: order.return_request.status === 'rejected' ? 'error.main' : 'warning.main' }}
+              >
+                {returnLabel[order.return_request.status]}
+                {order.return_request.status === 'rejected' && order.return_request.admin_note
+                  ? ` - ${order.return_request.admin_note}`
+                  : ''}
+              </Typography>
+            )}
 
             <Box mt={1}>
               <Button size="small" onClick={() => setDetailsId(order.id)}>
@@ -134,10 +177,42 @@ export default function OrderHistory() {
                   Cancel
                 </Button>
               )}
+              {canReturn(order) && (
+                <Button size="small" color="warning" onClick={() => setReturnTarget(order)}>
+                  Return
+                </Button>
+              )}
             </Box>
           </Box>
         ))
       )}
+
+      <Dialog open={Boolean(returnTarget)} onClose={() => setReturnTarget(null)} fullWidth maxWidth="xs">
+        <DialogTitle>Return order {returnTarget?.order_number}?</DialogTitle>
+        <DialogContent>
+          <Typography variant="body2" color="text.secondary" mb={2}>
+            Returns are accepted within {RETURN_WINDOW_DAYS} days of delivery. Once approved, your payment is refunded.
+          </Typography>
+          <TextField
+            fullWidth
+            multiline
+            minRows={2}
+            required
+            label="Reason for return"
+            value={returnReason}
+            onChange={(e) => setReturnReason(e.target.value)}
+            inputProps={{ maxLength: 255 }}
+          />
+        </DialogContent>
+        <DialogActions>
+          <Button onClick={() => setReturnTarget(null)} disabled={returning}>
+            Close
+          </Button>
+          <Button color="warning" variant="contained" disableElevation onClick={handleReturn} disabled={returning}>
+            {returning ? 'Submitting...' : 'Request Return'}
+          </Button>
+        </DialogActions>
+      </Dialog>
 
       <Dialog open={Boolean(cancelTarget)} onClose={() => setCancelTarget(null)} fullWidth maxWidth="xs">
         <DialogTitle>Cancel order {cancelTarget?.order_number}?</DialogTitle>

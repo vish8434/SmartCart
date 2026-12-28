@@ -6,7 +6,8 @@ const userModel = require('./userModel');
 const DATA_FILE = path.join(__dirname, '..', 'data', 'orders.json');
 
 const byNewest = (a, b) => b.created_at.localeCompare(a.created_at);
-const notCancelled = (o) => o.status !== 'cancelled';
+// Cancelled and returned orders no longer count as sales.
+const notCancelled = (o) => o.status !== 'cancelled' && o.status !== 'returned';
 
 async function withCustomer(order) {
   const user = await userModel.findUserById(order.user_id);
@@ -96,6 +97,37 @@ async function markCancelled(orderId, reason) {
   writeJSON(DATA_FILE, orders);
 }
 
+// A delivered order stays 'completed' while its return is pending; return_request tracks the request.
+async function requestReturn(orderId, reason) {
+  const orders = readJSON(DATA_FILE);
+  const order = orders.find((o) => o.id === Number(orderId));
+  if (!order) return;
+  const now = new Date().toISOString();
+  order.return_request = { status: 'requested', reason, requested_at: now };
+  order.updated_at = now;
+  writeJSON(DATA_FILE, orders);
+}
+
+async function resolveReturn(orderId, approved, adminNote) {
+  const orders = readJSON(DATA_FILE);
+  const order = orders.find((o) => o.id === Number(orderId));
+  if (!order) return;
+  const now = new Date().toISOString();
+  order.return_request = {
+    ...order.return_request,
+    status: approved ? 'approved' : 'rejected',
+    admin_note: adminNote || null,
+    resolved_at: now,
+  };
+  if (approved) {
+    order.status = 'returned';
+    order.status_history = [...(order.status_history || []), { status: 'returned', at: now }];
+    order.returned_at = now;
+  }
+  order.updated_at = now;
+  writeJSON(DATA_FILE, orders);
+}
+
 async function findOrderById(id) {
   const order = readJSON(DATA_FILE).find((o) => o.id === Number(id));
   return order ? withCustomer(order) : undefined;
@@ -161,6 +193,8 @@ module.exports = {
   listByAssignee,
   assignOrder,
   markCancelled,
+  requestReturn,
+  resolveReturn,
   findOrderById,
   findOrdersByUser,
   listAllOrders,

@@ -17,7 +17,7 @@ function buildReports() {
   const users = readJSON(dataFile('users'));
   const reviews = readJSON(dataFile('reviews'));
 
-  const active = orders.filter((o) => o.status !== 'cancelled');
+  const active = orders.filter((o) => o.status !== 'cancelled' && o.status !== 'returned');
   const activeIds = new Set(active.map((o) => o.id));
   const productById = new Map(products.map((p) => [p.id, p]));
   const catName = (id) => categories.find((c) => c.id === id)?.name || 'Uncategorized';
