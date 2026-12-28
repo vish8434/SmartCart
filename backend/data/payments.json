@@ -104,7 +104,7 @@
     "id": 12,
     "order_id": 12,
     "payment_method": "upi",
-    "payment_status": "success",
+    "payment_status": "refunded",
     "transaction_id": "TXN-1797565539403",
     "amount": 52.5,
     "upi_id": "vishal@test",

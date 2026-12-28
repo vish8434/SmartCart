@@ -323,13 +323,17 @@
     "total_amount": 1335,
     "gst_amount": 160.2,
     "grand_total": 1495.2,
-    "status": "pending",
+    "status": "paid",
     "created_at": "2026-12-09T12:42:17.180Z",
-    "updated_at": "2026-12-09T12:44:12.109Z",
+    "updated_at": "2026-12-28T18:06:01.891Z",
     "status_history": [
       {
         "status": "pending",
         "at": "2026-12-09T12:42:17.180Z"
+      },
+      {
+        "status": "paid",
+        "at": "2026-12-28T18:06:01.891Z"
       }
     ]
   },
@@ -421,7 +425,7 @@
     "total_amount": 50,
     "gst_amount": 2.5,
     "grand_total": 52.5,
-    "status": "paid",
+    "status": "returned",
     "status_history": [
       {
         "status": "pending",
@@ -430,9 +434,36 @@
       {
         "status": "paid",
         "at": "2026-12-18T03:45:39.407Z"
+      },
+      {
+        "status": "shipped",
+        "at": "2026-12-28T18:03:27.710Z"
+      },
+      {
+        "status": "completed",
+        "at": "2026-12-28T18:04:02.862Z"
+      },
+      {
+        "status": "returned",
+        "at": "2026-12-28T18:05:22.034Z"
       }
     ],
     "created_at": "2026-12-18T03:45:39.387Z",
-    "updated_at": "2026-12-18T03:45:39.407Z"
+    "updated_at": "2026-12-28T18:05:22.034Z",
+    "courier_name": "Blue Dart",
+    "tracking_number": "12344567",
+    "shipped_at": "2026-12-28T18:03:27.710Z",
+    "delivery_otp": "2793",
+    "assigned_to": 6,
+    "delivered_at": "2026-12-28T18:04:02.862Z",
+    "delivered_by": 6,
+    "return_request": {
+      "status": "approved",
+      "reason": "Not as Expected",
+      "requested_at": "2026-12-28T18:04:57.396Z",
+      "admin_note": null,
+      "resolved_at": "2026-12-28T18:05:22.034Z"
+    },
+    "returned_at": "2026-12-28T18:05:22.034Z"
   }
 ]
