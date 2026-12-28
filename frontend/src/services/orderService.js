@@ -10,7 +10,8 @@ export const orderService = {
     api.put(`/orders/${id}/status`, { status, ...extra }).then((res) => res.data),
   cancelOrder: (id, reason) => api.put(`/orders/${id}/cancel`, { reason }).then((res) => res.data),
   requestReturn: (id, reason) => api.put(`/orders/${id}/return`, { reason }).then((res) => res.data),
-  resolveReturn: (id, approve, note) => api.put(`/orders/${id}/return/resolve`, { approve, note }).then((res) => res.data),
+  resolveReturn: (id, approve, note, assigned_to) =>
+    api.put(`/orders/${id}/return/resolve`, { approve, note, assigned_to }).then((res) => res.data),
   assignOrder: (id, assigned_to) => api.put(`/orders/${id}/assign`, { assigned_to }).then((res) => res.data),
   downloadInvoiceUrl: (id) => `${api.defaults.baseURL}/orders/${id}/invoice`,
 };

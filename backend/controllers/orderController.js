@@ -15,17 +15,30 @@ function generateOrderNumber() {
 }
 
 // The delivery OTP is for the customer who owns the order, and only while it is out for delivery.
-// Admins and delivery staff never receive it, so it can't be used to fake a handover.
+// The return pickup OTP is likewise shown only to the owner while a pickup is pending.
+// Admins and delivery staff never receive them, so they can't be used to fake a handover.
 function withVisibleOtp(order, viewer) {
   const { delivery_otp, ...rest } = order;
-  return viewer && viewer.id === order.user_id && order.status === 'shipped' ? { ...rest, delivery_otp } : rest;
+  const isOwner = viewer && viewer.id === order.user_id;
+  if (rest.return_request) {
+    const { pickup_otp, ...request } = rest.return_request;
+    rest.return_request = isOwner && request.status === 'approved' ? { ...request, pickup_otp } : request;
+  }
+  return isOwner && order.status === 'shipped' ? { ...rest, delivery_otp } : rest;
 }
 
 // Adds the assigned delivery person's name/phone for admin and delivery views.
 async function withAssignee(order) {
-  if (!order.assigned_to) return { ...order, assigned_name: null, assigned_phone: null };
-  const person = await userModel.findUserById(order.assigned_to);
-  return { ...order, assigned_name: person?.name || null, assigned_phone: person?.phone || null };
+  let view = { ...order, assigned_name: null, assigned_phone: null };
+  if (order.assigned_to) {
+    const person = await userModel.findUserById(order.assigned_to);
+    view = { ...view, assigned_name: person?.name || null, assigned_phone: person?.phone || null };
+  }
+  if (order.return_request?.pickup_assigned_to) {
+    const picker = await userModel.findUserById(order.return_request.pickup_assigned_to);
+    view.return_request = { ...order.return_request, pickup_assigned_name: picker?.name || null };
+  }
+  return view;
 }
 
 // @route POST /api/orders/create  (body: payment_method, address_id)
@@ -291,8 +304,8 @@ async function requestReturn(req, res, next) {
   }
 }
 
-// @route PUT /api/orders/:id/return/resolve (admin)  body: { approve: boolean, note? }
-// Approving restocks the items and refunds the payment.
+// @route PUT /api/orders/:id/return/resolve (admin)  body: { approve: boolean, note?, assigned_to? }
+// Approving needs a delivery person for the pickup; stock and refund follow once they collect the item.
 async function resolveReturn(req, res, next) {
   try {
     const order = await orderModel.findOrderById(req.params.id);
@@ -303,19 +316,19 @@ async function resolveReturn(req, res, next) {
       return res.status(400).json({ success: false, message: 'This order has no pending return request' });
     }
     const approve = req.body.approve === true;
+    let picker = null;
     if (approve) {
-      const items = await orderDetailModel.findDetailsByOrderId(order.id);
-      for (const item of items) {
-        await productModel.incrementStock(item.product_id, item.quantity);
+      picker = req.body.assigned_to ? await userModel.findUserById(req.body.assigned_to) : null;
+      if (!picker || picker.role !== 'delivery' || !picker.is_active) {
+        return res.status(400).json({ success: false, message: 'Choose an active delivery person for the pickup' });
       }
-      await paymentModel.markRefunded(order.id);
     }
-    await orderModel.resolveReturn(order.id, approve, req.body.note?.trim());
-    const updated = await orderModel.findOrderById(order.id);
+    await orderModel.resolveReturn(order.id, approve, req.body.note?.trim(), picker?.id);
+    const updated = await withAssignee(withVisibleOtp(await orderModel.findOrderById(order.id), null));
     res.json({
       success: true,
-      message: approve ? 'Return approved and payment refunded' : 'Return rejected',
-      order: withVisibleOtp(updated, null),
+      message: approve ? `Return approved. Pickup assigned to ${picker.name}` : 'Return rejected',
+      order: updated,
     });
   } catch (err) {
     next(err);
