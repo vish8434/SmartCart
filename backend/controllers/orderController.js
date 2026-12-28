@@ -204,7 +204,7 @@ async function getAllOrders(req, res, next) {
     const withProfit = await Promise.all(
       rows.map(async (o) => {
         const base = await withAssignee(withVisibleOtp(o, null));
-        if (o.status === 'cancelled') return { ...base, profit: 0 };
+        if (o.status === 'cancelled' || o.status === 'returned') return { ...base, profit: 0 };
         const result = orderDetailModel.profitOf(allDetails.filter((d) => d.order_id === o.id));
         return { ...base, profit: result ? result.profit : null };
       })
@@ -256,6 +256,72 @@ async function cancelOrder(req, res, next) {
   }
 }
 
+const RETURN_WINDOW_DAYS = 7;
+
+// @route PUT /api/orders/:id/return  (order owner, delivered orders within the return window)  body: { reason }
+async function requestReturn(req, res, next) {
+  try {
+    const order = await orderModel.findOrderById(req.params.id);
+    if (!order) {
+      return res.status(404).json({ success: false, message: 'Order not found' });
+    }
+    if (order.user_id !== req.user.id) {
+      return res.status(403).json({ success: false, message: 'Access denied' });
+    }
+    if (order.status !== 'completed') {
+      return res.status(400).json({ success: false, message: 'Only delivered orders can be returned' });
+    }
+    if (order.return_request) {
+      return res.status(400).json({ success: false, message: 'A return has already been requested for this order' });
+    }
+    const deliveredAt = new Date(order.delivered_at || order.updated_at).getTime();
+    if (Date.now() - deliveredAt > RETURN_WINDOW_DAYS * 24 * 60 * 60 * 1000) {
+      return res.status(400).json({ success: false, message: `The ${RETURN_WINDOW_DAYS}-day return window has passed` });
+    }
+    const reason = req.body.reason?.trim();
+    if (!reason) {
+      return res.status(400).json({ success: false, message: 'Please tell us why you are returning this order' });
+    }
+
+    await orderModel.requestReturn(order.id, reason.slice(0, 255));
+    const updated = await orderModel.findOrderById(order.id);
+    res.json({ success: true, message: 'Return requested', order: withVisibleOtp(updated, req.user) });
+  } catch (err) {
+    next(err);
+  }
+}
+
+// @route PUT /api/orders/:id/return/resolve (admin)  body: { approve: boolean, note? }
+// Approving restocks the items and refunds the payment.
+async function resolveReturn(req, res, next) {
+  try {
+    const order = await orderModel.findOrderById(req.params.id);
+    if (!order) {
+      return res.status(404).json({ success: false, message: 'Order not found' });
+    }
+    if (order.return_request?.status !== 'requested') {
+      return res.status(400).json({ success: false, message: 'This order has no pending return request' });
+    }
+    const approve = req.body.approve === true;
+    if (approve) {
+      const items = await orderDetailModel.findDetailsByOrderId(order.id);
+      for (const item of items) {
+        await productModel.incrementStock(item.product_id, item.quantity);
+      }
+      await paymentModel.markRefunded(order.id);
+    }
+    await orderModel.resolveReturn(order.id, approve, req.body.note?.trim());
+    const updated = await orderModel.findOrderById(order.id);
+    res.json({
+      success: true,
+      message: approve ? 'Return approved and payment refunded' : 'Return rejected',
+      order: withVisibleOtp(updated, null),
+    });
+  } catch (err) {
+    next(err);
+  }
+}
+
 // Orders move forward one step at a time; they can only be cancelled before they ship.
 const ALLOWED_TRANSITIONS = {
   pending: ['paid', 'cancelled'],
@@ -263,6 +329,7 @@ const ALLOWED_TRANSITIONS = {
   shipped: ['completed'],
   completed: [],
   cancelled: [],
+  returned: [],
 };
 
 // @route PUT /api/orders/:id/status (admin)  body: { status, courier_name?, tracking_number?, assigned_to? }
@@ -350,6 +417,8 @@ module.exports = {
   downloadInvoice,
   getAllOrders,
   cancelOrder,
+  requestReturn,
+  resolveReturn,
   updateOrderStatus,
   assignOrder,
 };

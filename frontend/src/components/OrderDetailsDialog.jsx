@@ -28,6 +28,7 @@ const statusColors = {
   shipped: 'primary',
   completed: 'success',
   cancelled: 'error',
+  returned: 'default',
 };
 
 const money = (value) => `₹${Number(value).toFixed(2)}`;
@@ -103,6 +104,16 @@ export default function OrderDetailsDialog({ orderId, onClose }) {
               <Alert severity="error" sx={{ my: 1 }}>
                 Cancelled{order.cancelled_at ? ` on ${new Date(order.cancelled_at).toLocaleString('en-IN')}` : ''}
                 {order.cancel_reason ? ` — ${order.cancel_reason}` : ''}
+              </Alert>
+            )}
+
+            {order.return_request && (
+              <Alert
+                severity={{ requested: 'warning', approved: 'success', rejected: 'error' }[order.return_request.status]}
+                sx={{ my: 1 }}
+              >
+                Return {order.return_request.status} - {order.return_request.reason}
+                {order.return_request.admin_note ? ` (Admin: ${order.return_request.admin_note})` : ''}
               </Alert>
             )}
 

@@ -16,9 +16,10 @@ const statusColors = {
   shipped: 'primary',
   completed: 'success',
   cancelled: 'error',
+  returned: 'default',
 };
 
-const FILTERS = ['all', 'pending', 'paid', 'shipped', 'completed', 'cancelled'];
+const FILTERS = ['all', 'pending', 'paid', 'shipped', 'completed', 'returned', 'cancelled'];
 
 export default function ManageOrders() {
   const [orders, setOrders] = useState([]);
@@ -51,8 +52,40 @@ export default function ManageOrders() {
     }
   };
 
+  const resolveReturn = async (order, approve) => {
+    let note;
+    if (approve) {
+      if (!window.confirm(`Approve return of ${order.order_number}? Stock will be restored and the payment refunded.`)) return;
+    } else {
+      note = window.prompt(`Reason for rejecting the return of ${order.order_number} (shown to the customer):`);
+      if (note === null) return;
+    }
+    try {
+      await orderService.resolveReturn(order.id, approve, note);
+      toast.success(approve ? 'Return approved and refunded' : 'Return rejected');
+      loadOrders();
+    } catch (err) {
+      toast.error(err.response?.data?.message || 'Failed to resolve return');
+    }
+  };
+
   // Each status offers only its valid next step, so orders can't skip stages.
   const renderActions = ({ row }) => {
+    if (row.status === 'completed' && row.return_request) {
+      if (row.return_request.status === 'requested') {
+        return (
+          <>
+            <Button size="small" color="success" onClick={() => resolveReturn(row, true)}>
+              Approve Return
+            </Button>
+            <Button size="small" color="error" onClick={() => resolveReturn(row, false)}>
+              Reject
+            </Button>
+          </>
+        );
+      }
+      return <Typography variant="caption" color="text.secondary">Return {row.return_request.status}</Typography>;
+    }
     switch (row.status) {
       case 'pending':
         return (

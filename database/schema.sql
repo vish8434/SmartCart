@@ -101,7 +101,7 @@ CREATE TABLE orders (
   shipping_address TEXT, DECIMAL(10,2) NOT NULL DEFAULT 0.00,
   gst_amount DECIMAL(10,2) NOT NULL DEFAULT 0.00,
   grand_total DECIMAL(10,2) NOT NULL DEFAULT 0.00,
-  status ENUM('pending', 'paid', 'shipped', 'completed', 'cancelled') NOT NULL DEFAULT 'pending',
+  status ENUM('pending', 'paid', 'shipped', 'completed', 'cancelled', 'returned') NOT NULL DEFAULT 'pending',
   cancel_reason VARCHAR(255) DEFAULT NULL,
   cancelled_at TIMESTAMP NULL DEFAULT NULL,
   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
