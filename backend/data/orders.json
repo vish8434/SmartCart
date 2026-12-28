@@ -50,9 +50,9 @@
     "total_amount": 260,
     "gst_amount": 46.8,
     "grand_total": 306.8,
-    "status": "shipped",
+    "status": "completed",
     "created_at": "2026-11-28T08:58:30.306Z",
-    "updated_at": "2026-11-28T08:58:30.306Z",
+    "updated_at": "2026-12-28T18:24:10.180Z",
     "status_history": [
       {
         "status": "pending",
@@ -65,12 +65,16 @@
       {
         "status": "shipped",
         "at": "2026-11-28T10:58:30.306Z"
+      },
+      {
+        "status": "completed",
+        "at": "2026-12-28T18:24:10.180Z"
       }
     ],
     "courier_name": "Delhivery",
     "tracking_number": "DLV1015838",
     "shipped_at": "2026-11-28T10:58:30.306Z",
-    "assigned_to": 5,
+    "assigned_to": 6,
     "delivery_otp": "3152",
     "shipping_address": {
       "full_name": "Vishal Jadhav",
@@ -82,7 +86,9 @@
       "city": "Vadodara",
       "state": "Gujarat",
       "type": "Home"
-    }
+    },
+    "delivered_at": "2026-12-28T18:24:10.180Z",
+    "delivered_by": 6
   },
   {
     "id": 3,
@@ -323,9 +329,9 @@
     "total_amount": 1335,
     "gst_amount": 160.2,
     "grand_total": 1495.2,
-    "status": "paid",
+    "status": "returned",
     "created_at": "2026-12-09T12:42:17.180Z",
-    "updated_at": "2026-12-28T18:06:01.891Z",
+    "updated_at": "2026-12-28T18:40:53.400Z",
     "status_history": [
       {
         "status": "pending",
@@ -334,8 +340,39 @@
       {
         "status": "paid",
         "at": "2026-12-28T18:06:01.891Z"
+      },
+      {
+        "status": "shipped",
+        "at": "2026-12-28T18:21:37.689Z"
+      },
+      {
+        "status": "completed",
+        "at": "2026-12-28T18:22:13.314Z"
+      },
+      {
+        "status": "returned",
+        "at": "2026-12-28T18:40:53.400Z"
       }
-    ]
+    ],
+    "courier_name": "India Post",
+    "tracking_number": "123123213",
+    "shipped_at": "2026-12-28T18:21:37.689Z",
+    "delivery_otp": "9888",
+    "assigned_to": 6,
+    "delivered_at": "2026-12-28T18:22:13.314Z",
+    "delivered_by": 6,
+    "return_request": {
+      "status": "picked_up",
+      "reason": "Wrong Product",
+      "requested_at": "2026-12-28T18:24:26.542Z",
+      "admin_note": null,
+      "resolved_at": "2026-12-28T18:40:10.678Z",
+      "pickup_assigned_to": 6,
+      "pickup_otp": "6001",
+      "picked_up_at": "2026-12-28T18:40:53.400Z",
+      "picked_up_by": 6
+    },
+    "returned_at": "2026-12-28T18:40:53.400Z"
   },
   {
     "id": 10,

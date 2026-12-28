@@ -75,7 +75,7 @@
     "id": 9,
     "order_id": 9,
     "payment_method": "card",
-    "payment_status": "success",
+    "payment_status": "refunded",
     "transaction_id": "TXN-1796820137198",
     "amount": 1495.2,
     "created_at": "2026-12-09T12:42:17.200Z"
