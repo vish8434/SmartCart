@@ -8,6 +8,7 @@ import Loader from '../../components/Loader';
 import OrderDetailsDialog from '../../components/OrderDetailsDialog';
 import ShipOrderDialog from '../../components/ShipOrderDialog';
 import AssignDeliveryDialog from '../../components/AssignDeliveryDialog';
+import ReturnPickupDialog from '../../components/ReturnPickupDialog';
 import { orderService } from '../../services/orderService';
 
 const statusColors = {
@@ -27,6 +28,7 @@ export default function ManageOrders() {
   const [detailsId, setDetailsId] = useState(null);
   const [shipTarget, setShipTarget] = useState(null);
   const [assignTarget, setAssignTarget] = useState(null);
+  const [returnTarget, setReturnTarget] = useState(null);
   const [filter, setFilter] = useState('all');
 
   const loadOrders = () => {
@@ -53,16 +55,15 @@ export default function ManageOrders() {
   };
 
   const resolveReturn = async (order, approve) => {
-    let note;
     if (approve) {
-      if (!window.confirm(`Approve return of ${order.order_number}? Stock will be restored and the payment refunded.`)) return;
-    } else {
-      note = window.prompt(`Reason for rejecting the return of ${order.order_number} (shown to the customer):`);
-      if (note === null) return;
+      setReturnTarget(order);
+      return;
     }
+    const note = window.prompt(`Reason for rejecting the return of ${order.order_number} (shown to the customer):`);
+    if (note === null) return;
     try {
-      await orderService.resolveReturn(order.id, approve, note);
-      toast.success(approve ? 'Return approved and refunded' : 'Return rejected');
+      await orderService.resolveReturn(order.id, false, note);
+      toast.success('Return rejected');
       loadOrders();
     } catch (err) {
       toast.error(err.response?.data?.message || 'Failed to resolve return');
@@ -82,6 +83,13 @@ export default function ManageOrders() {
               Reject
             </Button>
           </>
+        );
+      }
+      if (row.return_request.status === 'approved') {
+        return (
+          <Typography variant="caption" color="text.secondary">
+            Pickup by {row.return_request.pickup_assigned_name || 'delivery staff'}
+          </Typography>
         );
       }
       return <Typography variant="caption" color="text.secondary">Return {row.return_request.status}</Typography>;
@@ -236,6 +244,14 @@ export default function ManageOrders() {
         onClose={() => setAssignTarget(null)}
         onSaved={() => {
           setAssignTarget(null);
+          loadOrders();
+        }}
+      />
+      <ReturnPickupDialog
+        order={returnTarget}
+        onClose={() => setReturnTarget(null)}
+        onSaved={() => {
+          setReturnTarget(null);
           loadOrders();
         }}
       />

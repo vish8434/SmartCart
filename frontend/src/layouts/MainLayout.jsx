@@ -1,9 +1,14 @@
 import React from 'react';
-import { Outlet, Link as RouterLink } from 'react-router-dom';
+import { Outlet, Link as RouterLink, Navigate } from 'react-router-dom';
 import { Box, Container, Typography } from '@mui/material';
 import Navbar from '../components/Navbar';
+import { useAuth } from '../hooks/useAuth';
 
 export default function MainLayout() {
+  const { user } = useAuth();
+  // Delivery staff only work inside their own module, never the customer storefront.
+  if (user?.role === 'delivery') return <Navigate to="/delivery" replace />;
+
   return (
     <Box display="flex" flexDirection="column" minHeight="100vh" bgcolor="background.default">
       <Navbar />

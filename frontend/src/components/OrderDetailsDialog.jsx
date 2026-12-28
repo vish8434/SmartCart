@@ -109,10 +109,10 @@ export default function OrderDetailsDialog({ orderId, onClose }) {
 
             {order.return_request && (
               <Alert
-                severity={{ requested: 'warning', approved: 'success', rejected: 'error' }[order.return_request.status]}
+                severity={{ requested: 'warning', approved: 'info', picked_up: 'success', rejected: 'error' }[order.return_request.status]}
                 sx={{ my: 1 }}
               >
-                Return {order.return_request.status} - {order.return_request.reason}
+                Return {order.return_request.status.replace('_', ' ')} - {order.return_request.reason}
                 {order.return_request.admin_note ? ` (Admin: ${order.return_request.admin_note})` : ''}
               </Alert>
             )}

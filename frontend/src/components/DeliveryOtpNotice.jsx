@@ -3,7 +3,7 @@ import { Box, Typography } from '@mui/material';
 import LockIcon from '@mui/icons-material/Lock';
 
 // Shown to the customer while an order is out for delivery. The delivery person must enter this code to complete it.
-export default function DeliveryOtpNotice({ otp }) {
+export default function DeliveryOtpNotice({ otp, label = 'Delivery OTP', hint = 'Share this code only with the delivery person when you receive your order.' }) {
   if (!otp) return null;
   return (
     <Box
@@ -22,10 +22,10 @@ export default function DeliveryOtpNotice({ otp }) {
       <LockIcon color="primary" />
       <Box>
         <Typography variant="body2">
-          Delivery OTP: <b style={{ fontSize: 20, letterSpacing: 4 }}>{otp}</b>
+          {label}: <b style={{ fontSize: 20, letterSpacing: 4 }}>{otp}</b>
         </Typography>
         <Typography variant="caption" color="text.secondary">
-          Share this code only with the delivery person when you receive your order.
+          {hint}
         </Typography>
       </Box>
     </Box>

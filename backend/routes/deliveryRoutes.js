@@ -9,5 +9,6 @@ router.use(protect, delivery);
 
 router.get('/orders', deliveryController.getMyDeliveries);
 router.put('/orders/:id/deliver', deliveryController.completeDelivery);
+router.put('/orders/:id/pickup', deliveryController.completeReturnPickup);
 
 module.exports = router;

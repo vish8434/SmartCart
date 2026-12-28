@@ -108,7 +108,9 @@ async function requestReturn(orderId, reason) {
   writeJSON(DATA_FILE, orders);
 }
 
-async function resolveReturn(orderId, approved, adminNote) {
+// Approving schedules a pickup: the assigned delivery person collects the item from the customer.
+// The order only becomes 'returned' once the pickup is confirmed with the customer's OTP.
+async function resolveReturn(orderId, approved, adminNote, pickupAssignedTo) {
   const orders = readJSON(DATA_FILE);
   const order = orders.find((o) => o.id === Number(orderId));
   if (!order) return;
@@ -120,12 +122,36 @@ async function resolveReturn(orderId, approved, adminNote) {
     resolved_at: now,
   };
   if (approved) {
-    order.status = 'returned';
-    order.status_history = [...(order.status_history || []), { status: 'returned', at: now }];
-    order.returned_at = now;
+    order.return_request.pickup_assigned_to = Number(pickupAssignedTo);
+    order.return_request.pickup_otp = String(1000 + Math.floor(Math.random() * 9000));
   }
   order.updated_at = now;
   writeJSON(DATA_FILE, orders);
+}
+
+async function completeReturnPickup(orderId, pickedUpBy) {
+  const orders = readJSON(DATA_FILE);
+  const order = orders.find((o) => o.id === Number(orderId));
+  if (!order) return;
+  const now = new Date().toISOString();
+  order.status = 'returned';
+  order.status_history = [...(order.status_history || []), { status: 'returned', at: now }];
+  order.returned_at = now;
+  order.return_request = { ...order.return_request, status: 'picked_up', picked_up_at: now, picked_up_by: Number(pickedUpBy) };
+  order.updated_at = now;
+  writeJSON(DATA_FILE, orders);
+}
+
+// Return pickups handed to a delivery person (pending and finished), newest first.
+async function listReturnPickups(userId) {
+  const rows = readJSON(DATA_FILE)
+    .filter(
+      (o) =>
+        o.return_request?.pickup_assigned_to === Number(userId) &&
+        ['approved', 'picked_up'].includes(o.return_request.status)
+    )
+    .sort(byNewest);
+  return Promise.all(rows.map(withCustomer));
 }
 
 async function findOrderById(id) {
@@ -195,6 +221,8 @@ module.exports = {
   markCancelled,
   requestReturn,
   resolveReturn,
+  completeReturnPickup,
+  listReturnPickups,
   findOrderById,
   findOrdersByUser,
   listAllOrders,

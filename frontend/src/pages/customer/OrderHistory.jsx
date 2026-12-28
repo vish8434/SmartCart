@@ -28,7 +28,12 @@ const canReturn = (o) =>
   !o.return_request &&
   Date.now() - new Date(o.delivered_at || o.updated_at).getTime() <= RETURN_WINDOW_DAYS * 24 * 60 * 60 * 1000;
 
-const returnLabel = { requested: 'Return requested', approved: 'Return approved - refunded', rejected: 'Return rejected' };
+const returnLabel = {
+  requested: 'Return requested - waiting for approval',
+  approved: 'Return approved - our delivery person will collect the item',
+  picked_up: 'Return picked up - payment refunded',
+  rejected: 'Return rejected',
+};
 
 const statusColors = {
   pending: 'warning',
@@ -163,6 +168,13 @@ export default function OrderHistory() {
                   ? ` - ${order.return_request.admin_note}`
                   : ''}
               </Typography>
+            )}
+            {order.return_request?.status === 'approved' && (
+              <DeliveryOtpNotice
+                otp={order.return_request.pickup_otp}
+                label="Return pickup OTP"
+                hint="Share this code only with the delivery person when you hand over the item."
+              />
             )}
 
             <Box mt={1}>
