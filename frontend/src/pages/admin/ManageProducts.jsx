@@ -15,6 +15,7 @@ import {
 } from '@mui/material';
 import { DataGrid } from '@mui/x-data-grid';
 import AddIcon from '@mui/icons-material/Add';
+import AddBoxIcon from '@mui/icons-material/AddBox';
 import EditIcon from '@mui/icons-material/Edit';
 import DeleteIcon from '@mui/icons-material/Delete';
 import CloseIcon from '@mui/icons-material/Close';
@@ -67,6 +68,30 @@ export default function ManageProducts() {
   const [editingId, setEditingId] = useState(null);
   const [form, setForm] = useState(emptyForm);
   const [qrDialog, setQrDialog] = useState(null);
+  const [stockTarget, setStockTarget] = useState(null);
+  const [stockQty, setStockQty] = useState('');
+  const [stockNote, setStockNote] = useState('');
+  const [stockSaving, setStockSaving] = useState(false);
+
+  const openStockDialog = (product) => {
+    setStockTarget(product);
+    setStockQty('');
+    setStockNote('');
+  };
+
+  const handleAddStock = async () => {
+    setStockSaving(true);
+    try {
+      const res = await productService.addStock(stockTarget.id, Number(stockQty), stockNote);
+      toast.success(res.message);
+      setStockTarget(null);
+      loadProducts();
+    } catch (err) {
+      toast.error(err.response?.data?.message || 'Failed to add stock');
+    } finally {
+      setStockSaving(false);
+    }
+  };
 
   const loadProducts = () => {
     setLoading(true);
@@ -186,7 +211,17 @@ export default function ManageProducts() {
         );
       },
     },
-    { field: 'stock', headerName: 'Stock', width: 90, type: 'number' },
+    {
+      field: 'stock',
+      headerName: 'Stock',
+      width: 90,
+      type: 'number',
+      renderCell: (params) => (
+        <span style={{ color: params.value <= 5 ? '#dc2626' : 'inherit', fontWeight: params.value <= 5 ? 700 : 400 }}>
+          {params.value}
+        </span>
+      ),
+    },
     {
       field: 'mrp',
       headerName: 'MRP',
@@ -213,10 +248,15 @@ export default function ManageProducts() {
     {
       field: 'actions',
       headerName: 'Actions',
-      width: 160,
+      width: 200,
       sortable: false,
       renderCell: (params) => (
         <Box>
+          <Tooltip title="Add stock">
+            <IconButton size="small" color="success" onClick={() => openStockDialog(params.row)}>
+              <AddBoxIcon fontSize="small" />
+            </IconButton>
+          </Tooltip>
           <Tooltip title="View QR Code">
             <IconButton size="small" onClick={() => setQrDialog(params.row.qr_code)}>
               <QrCode2Icon fontSize="small" />
@@ -258,6 +298,44 @@ export default function ManageProducts() {
           initialState={{ pagination: { paginationModel: { pageSize: 10 } } }}
         />
       </Box>
+
+      <Dialog open={Boolean(stockTarget)} onClose={() => setStockTarget(null)} fullWidth maxWidth="xs">
+        <DialogTitle>Add stock: {stockTarget?.name}</DialogTitle>
+        <DialogContent sx={{ display: 'flex', flexDirection: 'column', gap: 2, mt: 1 }}>
+          <Typography variant="body2" color="text.secondary">
+            Current stock: <b>{stockTarget?.stock}</b>
+            {Number(stockQty) > 0 ? ` → New stock: ${Number(stockTarget?.stock) + Number(stockQty)}` : ''}
+          </Typography>
+          <TextField
+            autoFocus
+            label="Quantity to add"
+            type="number"
+            value={stockQty}
+            onChange={(e) => setStockQty(e.target.value)}
+            inputProps={{ min: 1, step: 1 }}
+            onKeyDown={(e) => e.key === 'Enter' && Number(stockQty) > 0 && handleAddStock()}
+          />
+          <TextField
+            label="Note (optional, e.g. supplier invoice)"
+            value={stockNote}
+            onChange={(e) => setStockNote(e.target.value)}
+            inputProps={{ maxLength: 255 }}
+          />
+        </DialogContent>
+        <DialogActions>
+          <Button onClick={() => setStockTarget(null)} disabled={stockSaving}>
+            Cancel
+          </Button>
+          <Button
+            variant="contained"
+            disableElevation
+            onClick={handleAddStock}
+            disabled={!(Number(stockQty) >= 1 && Number.isInteger(Number(stockQty))) || stockSaving}
+          >
+            {stockSaving ? 'Adding...' : 'Add Stock'}
+          </Button>
+        </DialogActions>
+      </Dialog>
 
       <Dialog open={dialogOpen} onClose={() => setDialogOpen(false)} fullWidth maxWidth="sm">
         <DialogTitle>{editingId ? 'Edit Product' : 'Add Product'}</DialogTitle>

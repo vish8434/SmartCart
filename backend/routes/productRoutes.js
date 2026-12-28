@@ -48,6 +48,7 @@ router.put(
   upload.fields([{ name: 'image', maxCount: 1 }, { name: 'images', maxCount: 8 }]),
   productController.updateProduct
 );
+router.put('/:id/stock', protect, admin, productController.addStock);
 router.delete('/:id', protect, admin, productController.deleteProduct);
 
 module.exports = router;
